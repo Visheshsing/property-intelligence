@@ -35,3 +35,13 @@ def test_author_is_vishesh():
 def test_no_legacy_files():
     for name in ["notebooks", "setup.py", "src.egg-info", "tox.ini", "requirements.txt"]:
         assert not (ROOT / name).exists(), name
+
+
+def test_readme_numbers_match_metrics():
+    import json
+    metrics = json.loads((ROOT / "metrics.json").read_text(encoding="utf-8"))
+    best = metrics["models"][metrics["best_model"]]
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    for needle in (f"{best['test_mdape']:.1%}", f"{best['test_mae_cr']:.2f}", f"{metrics['baseline_mae_cr']:.2f}",
+                   f"{metrics['coverage_on_test']:.1%}", f"{metrics['baseline_mdape']:.1%}"):
+        assert needle in readme, needle

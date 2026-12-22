@@ -65,7 +65,7 @@ else:
                  labels={"median_price_per_sqft": "Typical price per sq ft (₹)", "sector": ""})
     fig.update_traces(hovertemplate="<b>%{y}</b><br>₹%{x:,.0f} per sq ft<br>typical price ₹%{customdata[0]:.2f} Cr<br>%{customdata[1]} listings<extra></extra>")
     fig.update_layout(height=520, margin=dict(l=0, r=0, t=10, b=0), clickmode="event+select")
-    event = st.plotly_chart(fig, on_select="rerun", selection_mode="points", use_container_width=True, key=f"sector_chart{n}")
+    event = st.plotly_chart(fig, on_select="rerun", selection_mode="points", width="stretch", key=f"sector_chart{n}")
     clicked = [p["y"] for p in event.selection.points] if event and event.selection else []
     st.caption("💡 Click one or more bars to filter every section below to those areas. Each area needs at least 5 listings to appear.")
 
@@ -88,7 +88,7 @@ by_bhk = f[f["bedrooms"] <= 6].groupby(["bedrooms", "property_type"])["price_cr"
 fig2 = px.bar(by_bhk, x="bedrooms", y="price_cr", color="property_type", barmode="group",
               labels={"bedrooms": "BHK (bedrooms)", "price_cr": "Typical price (₹ Cr)", "property_type": "Type"})
 fig2.update_layout(height=380, margin=dict(l=0, r=0, t=10, b=0))
-st.plotly_chart(fig2, use_container_width=True)
+st.plotly_chart(fig2, width="stretch")
 
 # ---------------- 3. Age ----------------
 st.header("3. Do newer properties cost more per sq ft?")
@@ -97,7 +97,7 @@ order = ["0-1 yrs", "1-5 yrs", "5-10 yrs", "10+ yrs", "under construction", "unk
 by_age = f.groupby("age")["price_per_sqft"].agg(["median", "size"]).reindex(order).dropna().reset_index()
 fig3 = px.bar(by_age, x="age", y="median", hover_data={"size": True}, labels={"age": "Age of property", "median": "Typical price per sq ft (₹)", "size": "listings"})
 fig3.update_layout(height=360, margin=dict(l=0, r=0, t=10, b=0))
-st.plotly_chart(fig3, use_container_width=True)
+st.plotly_chart(fig3, width="stretch")
 
 # ---------------- 4. Flats vs houses ----------------
 st.header("4. Where is the best value?")
@@ -109,14 +109,14 @@ else:
     figv = px.bar(best_value.iloc[::-1], x="median_price_per_sqft", y="sector", orientation="h", color_discrete_sequence=["#16A34A"],
                   labels={"median_price_per_sqft": "Typical price per sq ft (₹)", "sector": ""})
     figv.update_layout(height=320, margin=dict(l=0, r=0, t=10, b=0))
-    st.plotly_chart(figv, use_container_width=True)
+    st.plotly_chart(figv, width="stretch")
 
 st.header("5. Flats, houses and plots compared")
 takeaway(type_takeaway(f))
 cmp = f.groupby("property_type").agg(Listings=("price_cr", "size"), Typical_price_Cr=("price_cr", "median"),
                                       Typical_price_per_sqft=("price_per_sqft", "median"), Typical_size_sqft=("area_sqft", "median")).round(1)
 cmp.index = cmp.index.str.title()
-st.dataframe(cmp.rename(columns=lambda c: c.replace("_", " ")), use_container_width=True)
+st.dataframe(cmp.rename(columns=lambda c: c.replace("_", " ")), width="stretch")
 
 # ---------------- 5. Listings ----------------
 st.header("6. The listings behind these numbers")
@@ -124,6 +124,6 @@ st.caption("Click a column heading to sort. Click 'open' to see the listing on 9
 cols = ["city", "sector", "property_type", "bedrooms", "area_sqft", "price_cr", "price_per_sqft", "age", "link"]
 st.dataframe(f[cols].sort_values("price_cr").rename(columns={"city": "City", "sector": "Area", "property_type": "Type", "bedrooms": "BHK",
              "area_sqft": "Size (sq ft)", "price_cr": "Price (Cr)", "price_per_sqft": "Price per sq ft", "age": "Age", "link": "Listing"}),
-             hide_index=True, use_container_width=True, height=380,
+             hide_index=True, width="stretch", height=380,
              column_config={"Listing": st.column_config.LinkColumn(display_text="open"), "Size (sq ft)": st.column_config.NumberColumn(format="%d"),
                             "Price per sq ft": st.column_config.NumberColumn(format="%d"), "Price (Cr)": st.column_config.NumberColumn(format="%.2f")})

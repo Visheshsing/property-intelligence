@@ -1,0 +1,256 @@
+schema: '2.0'
+stages:
+  ingest:
+    cmd: python src/data/dataingetion.py
+    deps:
+    - path: data/external
+      hash: md5
+      md5: 63c8d97fccbe49f7cd50b7f80d31ab4e.dir
+      size: 10965914
+      nfiles: 4
+    - path: src/data/dataingetion.py
+      hash: md5
+      md5: ab660806ec03d63dccfc5fb3f349df11
+      size: 1549
+    - path: src/paths.py
+      hash: md5
+      md5: 5bad65c10b2c0025f1ec929cced9fe1d
+      size: 1281
+    params:
+      params.yaml:
+        data.sources:
+        - file: flats - flats.csv
+          property_type: flat
+        - file: independent-house - independent-house.csv
+          property_type: house
+        - file: residential-land - residential-land.csv
+          property_type: plot
+    outs:
+    - path: data/raw
+      hash: md5
+      md5: f1da05f803055c51f8e2528367f96b54.dir
+      size: 10770693
+      nfiles: 1
+  clean:
+    cmd: python src/data/datacleaning.py
+    deps:
+    - path: data/external
+      hash: md5
+      md5: 63c8d97fccbe49f7cd50b7f80d31ab4e.dir
+      size: 10965914
+      nfiles: 4
+    - path: data/raw
+      hash: md5
+      md5: f1da05f803055c51f8e2528367f96b54.dir
+      size: 10770693
+      nfiles: 1
+    - path: src/config.py
+      hash: md5
+      md5: 949b669a9b9551e4d607e51a4447d22a
+      size: 1761
+    - path: src/data/contract.py
+      hash: md5
+      md5: 43be49c8b150e089986ce31d15b5fb59
+      size: 910
+    - path: src/data/datacleaning.py
+      hash: md5
+      md5: fa7d902f30dbf60d0488a65da606ef2c
+      size: 12426
+    - path: src/data/projects.py
+      hash: md5
+      md5: da8b1146389fa1c47d5347aa44f07911
+      size: 2863
+    params:
+      params.yaml:
+        data:
+          default_city: gurgaon
+          sources:
+          - file: flats - flats.csv
+            property_type: flat
+          - file: independent-house - independent-house.csv
+            property_type: house
+          - file: residential-land - residential-land.csv
+            property_type: plot
+          projects_file: real_estate_data - real_estate_data.csv
+        split:
+          test_size: 0.15
+          calib_size: 0.15
+          seed: 42
+    outs:
+    - path: data/cleaned
+      hash: md5
+      md5: 7a4a62e82dbbc51fb67d0d4cfc11e130.dir
+      size: 1452895
+      nfiles: 2
+    - path: data/interim
+      hash: md5
+      md5: cc10ee71761c184ab1d7c5f15f0df6fd.dir
+      size: 1397629
+      nfiles: 3
+  quality:
+    cmd: python src/data/quality_stage.py
+    deps:
+    - path: data/cleaned
+      hash: md5
+      md5: 7a4a62e82dbbc51fb67d0d4cfc11e130.dir
+      size: 1452895
+      nfiles: 2
+    - path: src/data/quality_stage.py
+      hash: md5
+      md5: 59d31d3ccd47d1e3c2abbd79be1f3968
+      size: 791
+    - path: src/quality
+      hash: md5
+      md5: 54fbf21e017cad0fd2e704e5c2e7ea35.dir
+      size: 7912
+      nfiles: 4
+    outs:
+    - path: reports/data_quality.json
+      hash: md5
+      md5: 25adfad238d2679455fd8ffa15cf9d73
+      size: 2332
+  features:
+    cmd: python src/features/featureeng.py
+    deps:
+    - path: data/interim
+      hash: md5
+      md5: cc10ee71761c184ab1d7c5f15f0df6fd.dir
+      size: 1397629
+      nfiles: 3
+    - path: src/features
+      hash: md5
+      md5: c8b22036f0a93b6c617e7bbd9bd2594b.dir
+      size: 7320
+      nfiles: 5
+    outs:
+    - path: data/processed
+      hash: md5
+      md5: b850abf5bc15b2b3aed0ce90980b5a19.dir
+      size: 798152
+      nfiles: 3
+  train:
+    cmd: python src/models/train.py
+    deps:
+    - path: data/processed/train.csv
+      hash: md5
+      md5: b4045c526e6b7f5fdd64cee555015d54
+      size: 557532
+    - path: src/features/schema.py
+      hash: md5
+      md5: effeebaafd50ce08efe02c636f7520c3
+      size: 2398
+    - path: src/models/builders.py
+      hash: md5
+      md5: c2f4e8a3e038a1c65c82f1f960911585
+      size: 3114
+    - path: src/models/tracking.py
+      hash: md5
+      md5: 79d7f9bfdd09469f6c968ff77503aae6
+      size: 817
+    - path: src/models/train.py
+      hash: md5
+      md5: 30e56d0758cd5f93ad09578a799fdc4d
+      size: 4304
+    params:
+      params.yaml:
+        models:
+        - ridge
+        - lightgbm
+        - xgboost
+        - catboost
+        tuning:
+          n_trials: 30
+          cv_folds: 3
+          seed: 42
+    outs:
+    - path: models/best_params.json
+      hash: md5
+      md5: e4e2bf9853126e606c37ef197b92f8f4
+      size: 928
+    - path: models/catboost.joblib
+      hash: md5
+      md5: ced9102290417590ad840ca5749fc064
+      size: 420065
+    - path: models/lightgbm.joblib
+      hash: md5
+      md5: 6c16715b7ea314433ed3c08819913fca
+      size: 2151017
+    - path: models/ridge.joblib
+      hash: md5
+      md5: 081c12ffb6cceb804e9feb216342c50a
+      size: 20473
+    - path: models/xgboost.joblib
+      hash: md5
+      md5: 78345ac39969b3fb18d3f7469302857e
+      size: 2763223
+  evaluate:
+    cmd: python src/models/evaluation.py
+    deps:
+    - path: data/interim
+      hash: md5
+      md5: cc10ee71761c184ab1d7c5f15f0df6fd.dir
+      size: 1397629
+      nfiles: 3
+    - path: data/processed
+      hash: md5
+      md5: b850abf5bc15b2b3aed0ce90980b5a19.dir
+      size: 798152
+      nfiles: 3
+    - path: models/best_params.json
+      hash: md5
+      md5: e4e2bf9853126e606c37ef197b92f8f4
+      size: 928
+    - path: models/catboost.joblib
+      hash: md5
+      md5: ced9102290417590ad840ca5749fc064
+      size: 420065
+    - path: models/lightgbm.joblib
+      hash: md5
+      md5: 6c16715b7ea314433ed3c08819913fca
+      size: 2151017
+    - path: models/ridge.joblib
+      hash: md5
+      md5: 081c12ffb6cceb804e9feb216342c50a
+      size: 20473
+    - path: models/xgboost.joblib
+      hash: md5
+      md5: 78345ac39969b3fb18d3f7469302857e
+      size: 2763223
+    - path: src/analytics.py
+      hash: md5
+      md5: 169bee2f280e2e74cd04ea79e8b1c409
+      size: 4292
+    - path: src/models/builders.py
+      hash: md5
+      md5: c2f4e8a3e038a1c65c82f1f960911585
+      size: 3114
+    - path: src/models/conformal.py
+      hash: md5
+      md5: 2ba4f6e7a4f6f99660ecda115a1c7466
+      size: 1043
+    - path: src/models/evaluation.py
+      hash: md5
+      md5: 33dc4e207719226fcb196fd3909f1053
+      size: 6457
+    params:
+      params.yaml:
+        conformal:
+          coverage: 0.8
+        models:
+        - ridge
+        - lightgbm
+        - xgboost
+        - catboost
+    outs:
+    - path: metrics.json
+      hash: md5
+      md5: 6e7f5a3834bcd7e072d5671f24089bbb
+      size: 3281
+    - path: models/best_model.joblib
+      hash: md5
+      md5: 78345ac39969b3fb18d3f7469302857e
+      size: 2763223
+    - path: reports/model_card.json
+      hash: md5
+      md5: a448209c19df47bbd9e55ddbd3ec4f3c
+      size: 1244

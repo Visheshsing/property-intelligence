@@ -40,7 +40,7 @@ imp = global_importance(model, sample).head(8)
 fig = px.bar(imp.iloc[::-1], x="importance", y="label", orientation="h", color_discrete_sequence=["#4F46E5"],
              labels={"importance": "Average influence on the price", "label": ""})
 fig.update_layout(height=340, margin=dict(l=0, r=0, t=10, b=0))
-st.plotly_chart(fig, use_container_width=True)
+st.plotly_chart(fig, width="stretch")
 
 st.header("Where is it more or less accurate?")
 seg = pd.DataFrame(metrics.get("segments", []))
@@ -50,7 +50,7 @@ else:
     seg = seg.rename(columns={"property_type": "Type", "price_band": "Price band", "mae_cr": "Typical error (Cr)", "mape": "Typical error (%)", "n": "Listings"})
     seg["Type"] = seg["Type"].str.title()
     seg["Typical error (%)"] = (seg["Typical error (%)"] * 100).round(0)
-    st.dataframe(seg, hide_index=True, use_container_width=True)
+    st.dataframe(seg, hide_index=True, width="stretch")
     st.caption("Expensive properties and types with fewer listings are harder to estimate.")
 
 st.header("About the data")

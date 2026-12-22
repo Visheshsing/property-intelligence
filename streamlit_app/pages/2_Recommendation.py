@@ -45,7 +45,7 @@ with tab_listings:
         view = recs[["sector", "bedrooms", "bathrooms", "area_sqft", "price_cr", "fair_price_cr", "Deal", "age", "reason", "link"]].rename(
             columns={"sector": "Area", "bedrooms": "BHK", "bathrooms": "Baths", "area_sqft": "Size (sq ft)", "price_cr": "Asking price (Cr)",
                      "fair_price_cr": "Fair price (Cr)", "age": "Age", "reason": "Why it matches", "link": "Listing"})
-        st.dataframe(view, hide_index=True, use_container_width=True, column_config={
+        st.dataframe(view, hide_index=True, width="stretch", column_config={
             "Listing": st.column_config.LinkColumn(display_text="open"), "Size (sq ft)": st.column_config.NumberColumn(format="%d"),
             "Asking price (Cr)": st.column_config.NumberColumn(format="%.2f"), "Fair price (Cr)": st.column_config.NumberColumn(format="%.2f")})
         st.caption("Fair price is what the model thinks a similar property should cost. A good deal is asking at least 10% below it.")
@@ -66,4 +66,4 @@ with tab_launches:
                                    Size=lambda d: d.apply(lambda r: f"{r.area_min_sqft:,.0f} – {r.area_max_sqft:,.0f} sq ft", axis=1))
             st.dataframe(view[["project", "sector", "bhk", "Size", "Price", "fit", "link"]].rename(
                 columns={"project": "Project", "sector": "Area", "bhk": "BHK", "fit": "Fit with your budget", "link": "Details"}),
-                hide_index=True, use_container_width=True, column_config={"Details": st.column_config.LinkColumn(display_text="open")})
+                hide_index=True, width="stretch", column_config={"Details": st.column_config.LinkColumn(display_text="open")})

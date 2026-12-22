@@ -1,43 +1,53 @@
 {
-  "rows": 3652,
+  "rows": 5346,
   "missing": [
     {
+      "column": "open_sides",
+      "missing": 3410,
+      "pct": 63.79
+    },
+    {
       "column": "furnish_items",
-      "missing": 942,
-      "pct": 25.79
+      "missing": 2878,
+      "pct": 53.83
     },
     {
       "column": "floor",
-      "missing": 827,
-      "pct": 22.65
-    },
-    {
-      "column": "feature_count",
-      "missing": 631,
-      "pct": 17.28
-    },
-    {
-      "column": "society",
-      "missing": 489,
-      "pct": 13.39
+      "missing": 2833,
+      "pct": 52.99
     },
     {
       "column": "balconies",
-      "missing": 193,
-      "pct": 5.28
+      "missing": 2210,
+      "pct": 41.34
     },
     {
       "column": "total_floors",
-      "missing": 19,
-      "pct": 0.52
+      "missing": 2040,
+      "pct": 38.16
     },
     {
-      "column": "property_type",
-      "missing": 0,
-      "pct": 0.0
+      "column": "bedrooms",
+      "missing": 2022,
+      "pct": 37.82
     },
     {
-      "column": "area_sqft",
+      "column": "bathrooms",
+      "missing": 2022,
+      "pct": 37.82
+    },
+    {
+      "column": "society",
+      "missing": 1431,
+      "pct": 26.77
+    },
+    {
+      "column": "feature_count",
+      "missing": 955,
+      "pct": 17.86
+    },
+    {
+      "column": "area_kind",
       "missing": 0,
       "pct": 0.0
     },
@@ -47,7 +57,7 @@
       "pct": 0.0
     },
     {
-      "column": "sector",
+      "column": "area_sqft",
       "missing": 0,
       "pct": 0.0
     },
@@ -57,22 +67,17 @@
       "pct": 0.0
     },
     {
+      "column": "property_type",
+      "missing": 0,
+      "pct": 0.0
+    },
+    {
       "column": "property_id",
       "missing": 0,
       "pct": 0.0
     },
     {
-      "column": "bedrooms",
-      "missing": 0,
-      "pct": 0.0
-    },
-    {
-      "column": "bathrooms",
-      "missing": 0,
-      "pct": 0.0
-    },
-    {
-      "column": "area_kind",
+      "column": "sector",
       "missing": 0,
       "pct": 0.0
     },
@@ -118,13 +123,13 @@
     }
   ],
   "outliers_price_cr": {
-    "iqr": 390,
-    "zscore": 90,
-    "isolation": 74
+    "iqr": 371,
+    "zscore": 102,
+    "isolation": 107
   },
   "flat_vs_house": {
     "test": "mannwhitneyu",
-    "statistic": 490453.5,
-    "p_value": 7.288149482301468e-142
+    "statistic": 433517.0,
+    "p_value": 1.7156194423085736e-133
   }
 }

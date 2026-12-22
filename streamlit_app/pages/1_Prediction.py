@@ -26,7 +26,9 @@ with st.container(border=True):
     if not sectors:
         empty_state("We don't have enough listings of this type in this city yet.", "Try another property type.")
         st.stop()
-    sector = f3.selectbox("Area / sector", sectors, key="sector")
+    busiest = listings[(listings["city"] == city) & (listings["property_type"] == ptype)]["sector"].value_counts()
+    busiest = next((x for x in busiest.index if x in sectors), sectors[0])  # default to the area with the most listings
+    sector = f3.selectbox("Area / sector", sectors, index=sectors.index(busiest), key="sector")
     area = f4.number_input("Area (sq ft)", 100, 200000, 1500 if ptype != "plot" else 2000, step=50, key="area")
     budget = f5.number_input("Your budget (₹ Cr)", 0.1, 500.0, 2.0, step=0.1, key="budget")
     bhk = None
@@ -78,7 +80,7 @@ with right:
         fig.update_layout(height=260, margin=dict(l=0, r=40, t=5, b=0), xaxis_title="Effect on the price (₹ Cr)", yaxis_title="",
                           plot_bgcolor="white")
         fig.add_vline(x=0, line_color="#9CA3AF")
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
         top = est.drivers[0]
         takeaway(f"{top['label']} is the biggest factor here: it {'adds about' if top['direction'] == 'up' else 'takes off about'} "
                  f"₹{abs(top['effect_cr']):.2f} Cr compared with a typical property.")
@@ -95,7 +97,7 @@ else:
     view = recs[["sector", "bedrooms", "area_sqft", "price_cr", "Deal", "reason", "link"]].rename(columns={
         "sector": "Area", "bedrooms": "BHK", "area_sqft": "Size (sq ft)", "price_cr": "Asking price (Cr)", "reason": "Why it matches",
         "link": "Listing"})
-    st.dataframe(view, hide_index=True, use_container_width=True, column_config={
+    st.dataframe(view, hide_index=True, width="stretch", column_config={
         "Listing": st.column_config.LinkColumn(display_text="open"), "Size (sq ft)": st.column_config.NumberColumn(format="%d"),
         "Asking price (Cr)": st.column_config.NumberColumn(format="%.2f"), "BHK": st.column_config.NumberColumn(format="%d")})
     st.caption("🟢 Good deal = asking price at least 10% below the model's fair price. 🔴 Above market = more than 10% above it.")

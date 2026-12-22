@@ -1,43 +1,71 @@
 # Property Intelligence
 
-_By Vishesh Singh._
+_Built by Vishesh Singh._
 
-Estimate what a flat or independent house should cost, then see real listings that fit your budget.
-Built on 99acres listings (flats + independent houses). The data currently supplied is for Gurgaon (~3,650 usable rows after cleaning); the code is city-neutral: add another city's files to `data/external/`, list them under `data.sources` in `params.yaml`, and rerun the pipeline.
+Estimate what a flat, independent house or plot should cost, understand **why**, and see real listings that fit your budget.
+An end-to-end, reproducible ML project: data cleaning and validation, tuned models, calibrated price ranges, SHAP
+explanations, a local prediction API and a Streamlit app.
 
-## What's in the app (`streamlit run streamlit_app/Home.py`)
-- **Prediction** – enter sector, property type, BHK, area and budget: get an estimated price with a likely range, how your budget compares, and real listings to consider.
-- **Recommendation** – browse listings filtered/ranked by budget, BHK, sector and area.
-- **Analytics** – price per sq ft by sector, price by BHK and age, best-value sectors for a 3 BHK, flats vs houses.
+## What you can do in the app
+- **Price estimate**: choose city, property type, area, size and budget. Get a price, a likely range, a plain-language
+  "what drives this estimate" chart, a budget check, and recommended listings that follow the same filters.
+- **Find listings**: real listings ranked by fit, each labelled _Good deal_, _Fair price_ or _Above market_ against the
+  model's fair price, plus a **New launches** tab for projects whose price range fits your budget.
+- **Market insights**: clickable filters; each chart has a one-line takeaway (costliest areas, price per extra bedroom,
+  effect of age, best-value areas, flats vs houses vs plots).
+- **How accurate is this?**: error versus a simple baseline, range reliability, accuracy by segment, what matters most.
 
 The budget never feeds the price model; it only filters and ranks listings.
 
-## Data
-Put the 99acres CSVs in `data/external/` and list them in `params.yaml` under `data.sources` (currently `flats - flats.csv` and
-`independent-house - independent-house.csv`; land and project files are not used). Override the folder with `HOUSE_DATA_DIR`. The city is read from each listing's address.
+## Results (held-out test split, `metrics.json`)
+| | Typical % error | Average error (₹ Cr) |
+|---|---|---|
+| **XGBoost (best by cross-validation)** | **11.9%** | **0.66** |
+| Simple baseline (area's median ₹/sq ft × size) | 11.7% | 0.74 |
 
-## Run the pipeline
-```bash
-pip install -r requirements.txt
-python src/data/dataingetion.py      # merge raw files        -> data/raw
-python src/data/datacleaning.py      # parse + split 80/20    -> data/cleaned, data/interim
-python src/features/featureeng.py    # model columns only     -> data/processed
-python src/models/train.py           # fit models in params.yaml -> models/
-python src/models/evaluation.py      # metrics.json, models/best_model.joblib
-streamlit run streamlit_app/Home.py
-pytest                               # unit tests
+- The "likely range" covers **80.8%** of unseen listings (target 80%): split-conformal prediction, calibrated on its own split.
+- Models compared (CV error / test error, ₹ Cr): Ridge 0.99 / 0.98, LightGBM 0.69 / 0.66, **XGBoost 0.67 / 0.66**, CatBoost 0.77 / 0.71.
+- Honest reading: for a _typical_ listing the model is about as close as a strong area-average baseline. It is better on
+  unusual and expensive properties (11% lower average error), and it adds a reliable range and the reasons behind each
+  estimate. Listing prices are **asking prices**, which limits how accurate any model can be on this data.
+
+## Quick start (Windows PowerShell shown; use `venv/bin` on Linux/macOS)
+```powershell
+python -m venv venv
+venv\Scripts\python -m pip install -e ".[dev]"
+venv\Scripts\python -m dvc repro            # or: make pipeline   (ingest -> clean -> quality -> features -> train -> evaluate)
+venv\Scripts\python -m streamlit run streamlit_app/Home.py    # make app
+venv\Scripts\python -m uvicorn api.main:app --reload          # make api  (docs at /docs)
+venv\Scripts\python -m mlflow ui --backend-store-uri sqlite:///mlflow.db   # make mlflow-ui
+venv\Scripts\python -m pytest -q            # make test
 ```
-Or run all stages with `dvc repro`.
+Put the 99acres CSVs in `data/external/` and list them in `params.yaml` (`data.sources`). Everything runs locally; there
+is no deployment, container or paid service. Set `PROPERTY_FAST=1` for a quick 2-model, 2-trial run.
 
-## Honest accuracy
-Test-set results are in `metrics.json` (best model chosen by cross-validation on the training split, not the test set).
-`price_per_sqft` and the price itself are never model inputs; the saved model is one scikit-learn pipeline
-(imputation + encoding + regressor), so training and the app transform data identically.
-Typical error is roughly ±₹0.5 Cr; listing prices are asking prices, not sale prices.
+## How it works
+See [docs/architecture.md](docs/architecture.md) for the diagram.
 
-## Optional experiment tracking
-Set `DAGSHUB_REPO_OWNER` and `DAGSHUB_REPO_NAME` (see `.env.example`) to log runs to your own DagsHub/MLflow.
+| Stage | What it does |
+|---|---|
+| ingest | merges flats, houses and plots into one table |
+| clean | parses messy text (prices, sq.ft/sq.yd areas, floors), validates with pandera, removes near-duplicates, splits 70/15/15 |
+| quality | writes `reports/data_quality.json` (missing values, outliers, flat-vs-house test) |
+| features | adds size, room and floor ratios; never uses price or ₹/sq ft as input |
+| train | Optuna tuning (cross-validation on train only) of Ridge, LightGBM, XGBoost, CatBoost; runs logged to MLflow |
+| evaluate | picks the best by CV, calibrates the price range, scores the test split once, writes `metrics.json` and a model card |
+
+Design choices worth knowing: one scikit-learn `Pipeline` is the saved model, so training, API and app transform data
+identically; the best model is chosen by CV, not by the test set; near-duplicate listings are removed before splitting so the
+test score is not inflated; SHAP values are grouped into friendly factors.
+
+## Limits
+Asking prices, not sale prices. Only the cities in the training data. Areas with few listings (the app warns) give rougher
+estimates. Plots and 5 Cr+ houses are the hardest to estimate (see the accuracy page).
 
 ## Layout
-`src/data` cleaning · `src/features/schema.py` feature list · `src/models` train/evaluate · `src/recommend.py` ·
-`src/predict.py` app helpers · `streamlit_app/` pages · `tests/` · `helpercode/` legacy exploration helpers (not used by the pipeline).
+`src/data` cleaning, validation, projects · `src/features` schema · `src/models` builders, tuning, evaluation, conformal ·
+`src/explain.py` SHAP · `src/predict.py`, `src/recommend.py`, `src/analytics.py` app logic · `streamlit_app/` UI ·
+`api/` FastAPI · `tests/` · `dvc.yaml`, `params.yaml` pipeline.
+
+## License
+MIT, © 2026 Vishesh Singh.

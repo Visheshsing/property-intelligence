@@ -33,7 +33,8 @@ stages:
       - src/quality
       - data/cleaned
     outs:
-      - reports/data_quality.json
+      - reports/data_quality.json:
+          cache: false
 
   features:
     cmd: python src/features/featureeng.py
@@ -80,7 +81,8 @@ stages:
       - conformal
     outs:
       - models/best_model.joblib
-      - reports/model_card.json
+      - reports/model_card.json:
+          cache: false
     metrics:
       - metrics.json:
           cache: false
