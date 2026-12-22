@@ -1,0 +1,48 @@
+{
+  "model": "xgboost",
+  "trained_at": "2026-12-22T09:56:24+00:00",
+  "intended_use": "Estimate the asking price of a property from its location, size and features, with a likely range.",
+  "features": [
+    "area_sqft",
+    "bedrooms",
+    "bathrooms",
+    "balconies",
+    "floor",
+    "total_floors",
+    "furnish_items",
+    "feature_count",
+    "open_sides",
+    "has_servant_room",
+    "has_study_room",
+    "has_pooja_room",
+    "has_store_room",
+    "log_area",
+    "floor_ratio",
+    "bath_per_bed",
+    "room_density",
+    "city",
+    "property_type",
+    "sector",
+    "society",
+    "area_kind",
+    "age",
+    "facing"
+  ],
+  "rows": {
+    "train": 3742,
+    "calibration": 802,
+    "test": 802
+  },
+  "test_mae_cr": 0.6555536985397339,
+  "test_r2": 0.8027777671813965,
+  "test_mdape": 0.11902980151630582,
+  "baseline_mae_cr": 0.7399431044481423,
+  "baseline_mdape": 0.11655642590716128,
+  "range_coverage_target": 0.8,
+  "range_coverage_on_test": 0.8079800498753117,
+  "limitations": [
+    "Trained on asking prices from listings, not final sale prices.",
+    "Covers only the cities present in the training data.",
+    "Areas with few listings give less reliable estimates."
+  ]
+}

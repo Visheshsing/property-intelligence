@@ -34,3 +34,9 @@ def test_split_sizes_must_leave_room_for_training():
     raw["split"]["calib_size"] = 0.5
     with pytest.raises(ValidationError):
         Config.model_validate(raw)
+
+
+def test_fast_mode_shrinks_the_run(monkeypatch):
+    monkeypatch.setenv("PROPERTY_FAST", "1")
+    cfg = load_config()
+    assert cfg.models == ["ridge", "lightgbm"] and cfg.tuning.n_trials == 2 and cfg.tuning.cv_folds == 2

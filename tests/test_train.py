@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from src.features.schema import CATEGORICAL, FEATURES, NUMERIC, make_X_and_y
+from src.features.schema import CATEGORICAL, NUMERIC, make_X_and_y
 from src.models.tracking import track
 from src.models.train import build_model, tune
 

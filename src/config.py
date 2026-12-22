@@ -1,4 +1,5 @@
 """Typed access to params.yaml: bad values fail early with a clear message."""
+import os
 from typing import Literal
 
 import yaml
@@ -51,4 +52,9 @@ class Config(BaseModel):
 
 
 def load_config() -> Config:
-    return Config.model_validate(yaml.safe_load((ROOT / "params.yaml").read_text(encoding="utf-8")))
+    """Read params.yaml. PROPERTY_FAST=1 selects a small, quick setup (2 models, 2 trials) for smoke tests."""
+    raw = yaml.safe_load((ROOT / "params.yaml").read_text(encoding="utf-8"))
+    if os.environ.get("PROPERTY_FAST"):
+        raw["models"] = raw["models"][:2]
+        raw["tuning"] = {**raw.get("tuning", {}), "n_trials": 2, "cv_folds": 2}
+    return Config.model_validate(raw)
