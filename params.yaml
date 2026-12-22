@@ -1,0 +1,17 @@
+data:
+  # City assumed for listings whose address does not name one (the supplied files cover one city).
+  default_city: gurgaon
+  # Listing files in data/external. To cover another city, add its files here.
+  sources:
+    - {file: "flats - flats.csv", property_type: flat}
+    - {file: "independent-house - independent-house.csv", property_type: house}
+
+models:
+  - name: ridge
+  - name: rf
+  - name: gradreg
+  - name: xgboostreg
+  - name: lgmreg
+
+evaluation:
+  cv_folds: 5

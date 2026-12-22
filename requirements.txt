@@ -1,0 +1,23 @@
+# local package
+-e .
+
+# data + modelling
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+xgboost>=2.0
+lightgbm>=4.0
+joblib
+pyyaml
+
+# app
+streamlit>=1.40
+plotly>=5.18
+
+# pipeline / tracking (optional)
+dvc
+mlflow>=2.9
+dagshub
+
+# dev
+pytest

@@ -1,0 +1,58 @@
+stages:
+  dataingetion:
+    cmd: python src/data/dataingetion.py
+    deps:
+    - src/data/dataingetion.py
+    - data/external
+    outs:
+    - data/raw
+
+  datacleaning:
+    cmd: python src/data/datacleaning.py
+    deps:
+    - data/raw
+    - src/data/datacleaning.py
+    outs:
+    - data/cleaned
+    - data/interim
+
+  featureeng:
+    cmd: python src/features/featureeng.py
+    deps:
+    - data/interim
+    - src/features/featureeng.py
+    - src/features/schema.py
+    outs:
+    - data/processed
+
+  model_building:
+    cmd: python src/models/train.py
+    deps:
+    - data/processed
+    - src/models/train.py
+    - src/features/schema.py
+    params:
+    - models
+    outs:
+    - models/
+
+  evaluation:
+    cmd: python src/models/evaluation.py
+    deps:
+    - data/processed
+    - data/interim
+    - models/
+    - src/models/evaluation.py
+    params:
+    - evaluation
+    outs:
+    - run_information.json
+    metrics:
+    - metrics.json:
+        cache: false
+
+  model_register:
+    cmd: python src/models/resister_model.py
+    deps:
+    - run_information.json
+    - src/models/resister_model.py
