@@ -5,13 +5,13 @@ import plotly.express as px
 import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from common import load_listings  # noqa: E402
-from src.analytics import BHK_OPTIONS, BUDGET_BANDS, filter_listings, sector_table, summarize  # noqa: E402
+from common import load_listings, setup  # noqa: E402
+from src.analytics import (BHK_OPTIONS, BUDGET_BANDS, age_takeaway, bhk_takeaway, filter_listings, sector_table,  # noqa: E402
+                           sector_takeaway, summarize, type_takeaway, value_sectors)
+from streamlit_app.ui import hero, takeaway  # noqa: E402
 
-st.set_page_config(page_title="Market analytics", layout="wide")
-st.title("📊 Market analytics")
-st.write("See where properties are cheap or expensive, and what affects the price. "
-         "**Click the buttons to narrow things down. Click a bar in the first chart to focus on that area.**")
+setup("Market insights", "📊")
+hero("Market insights", "See where properties are cheap or expensive and what moves the price. Click the filters to narrow things down.")
 
 df = load_listings()
 st.session_state.setdefault("reset_n", 0)
@@ -28,7 +28,7 @@ with st.container(border=True):
     cities_all = sorted(df["city"].unique())
     f1, f2 = st.columns([1, 1])
     cities = f1.pills("City", cities_all, selection_mode="multi", format_func=str.title, key=f"city{n}") if len(cities_all) > 1 else cities_all
-    ptype = f2.segmented_control("Property type", ["All", "Flat", "House"], default="All", key=f"ptype{n}") or "All"
+    ptype = f2.segmented_control("Property type", ["All", "Flat", "House", "Plot"], default="All", key=f"ptype{n}") or "All"
     f3, f4 = st.columns([1, 1])
     bhks = f3.pills("BHK (bedrooms)", BHK_OPTIONS, selection_mode="multi", key=f"bhk{n}")
     bands = f4.pills("Budget", list(BUDGET_BANDS), selection_mode="multi", key=f"bands{n}")
@@ -43,6 +43,7 @@ cards = st.container()  # filled in after the sector chart tells us which areas 
 
 # ---------------- 1. Where is it expensive? (click a bar) ----------------
 st.header("1. Which areas cost the most?")
+takeaway(sector_takeaway(sector_table(base, top=1), base))
 sort = st.segmented_control("Show", ["Most expensive", "Cheapest", "Most listings"], default="Most expensive", key=f"sort{n}") or "Most expensive"
 table = sector_table(base, sort=sort, top=20)
 clicked: list[str] = []
@@ -71,6 +72,7 @@ with cards:
 
 # ---------------- 2. BHK ----------------
 st.header("2. What does each BHK size cost?")
+takeaway(bhk_takeaway(f))
 by_bhk = f[f["bedrooms"] <= 6].groupby(["bedrooms", "property_type"])["price_cr"].median().reset_index()
 fig2 = px.bar(by_bhk, x="bedrooms", y="price_cr", color="property_type", barmode="group",
               labels={"bedrooms": "BHK (bedrooms)", "price_cr": "Typical price (₹ Cr)", "property_type": "Type"})
@@ -79,6 +81,7 @@ st.plotly_chart(fig2, use_container_width=True)
 
 # ---------------- 3. Age ----------------
 st.header("3. Do newer properties cost more per sq ft?")
+takeaway(age_takeaway(f))
 order = ["0-1 yrs", "1-5 yrs", "5-10 yrs", "10+ yrs", "under construction", "unknown"]
 by_age = f.groupby("age")["price_per_sqft"].agg(["median", "size"]).reindex(order).dropna().reset_index()
 fig3 = px.bar(by_age, x="age", y="median", hover_data={"size": True}, labels={"age": "Age of property", "median": "Typical price per sq ft (₹)", "size": "listings"})
@@ -86,14 +89,26 @@ fig3.update_layout(height=360, margin=dict(l=0, r=0, t=10, b=0))
 st.plotly_chart(fig3, use_container_width=True)
 
 # ---------------- 4. Flats vs houses ----------------
-st.header("4. Flats compared with independent houses")
+st.header("4. Where is the best value?")
+best_value = value_sectors(f, top=8, min_listings=10)
+if best_value.empty:
+    st.info("Not enough listings per area to rank value with these filters (an area needs at least 10).")
+else:
+    takeaway(f"{best_value.iloc[0]['sector']} is the cheapest area per sq ft (₹{best_value.iloc[0]['median_price_per_sqft']:,.0f}) among areas with 10+ listings.")
+    figv = px.bar(best_value.iloc[::-1], x="median_price_per_sqft", y="sector", orientation="h", color_discrete_sequence=["#16A34A"],
+                  labels={"median_price_per_sqft": "Typical price per sq ft (₹)", "sector": ""})
+    figv.update_layout(height=320, margin=dict(l=0, r=0, t=10, b=0))
+    st.plotly_chart(figv, use_container_width=True)
+
+st.header("5. Flats, houses and plots compared")
+takeaway(type_takeaway(f))
 cmp = f.groupby("property_type").agg(Listings=("price_cr", "size"), Typical_price_Cr=("price_cr", "median"),
                                       Typical_price_per_sqft=("price_per_sqft", "median"), Typical_size_sqft=("area_sqft", "median")).round(1)
 cmp.index = cmp.index.str.title()
 st.dataframe(cmp.rename(columns=lambda c: c.replace("_", " ")), use_container_width=True)
 
 # ---------------- 5. Listings ----------------
-st.header("5. The listings behind these numbers")
+st.header("6. The listings behind these numbers")
 st.caption("Click a column heading to sort. Click 'open' to see the listing on 99acres.")
 cols = ["city", "sector", "property_type", "bedrooms", "area_sqft", "price_cr", "price_per_sqft", "age", "link"]
 st.dataframe(f[cols].sort_values("price_cr").rename(columns={"city": "City", "sector": "Area", "property_type": "Type", "bedrooms": "BHK",

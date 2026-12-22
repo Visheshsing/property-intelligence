@@ -52,3 +52,22 @@ def test_recommend_adds_deal_label_when_fair_prices_given():
 def test_empty_listings_safe_and_top_n_respected():
     assert recommend(_listings().iloc[0:0], 1.0, 2).empty
     assert len(recommend(_listings(), 5.0, 3, top_n=2)) == 2
+
+
+def _projects():
+    return pd.DataFrame({"project": ["A", "B", "C", "D"], "sector": ["sector 1"] * 4, "bhk": [3, 3, 3, 2],
+                         "area_min_sqft": [1500] * 4, "area_max_sqft": [1700] * 4,
+                         "price_min_cr": [1.0, 1.8, 3.0, 0.9], "price_max_cr": [1.5, 2.6, 4.0, 1.2], "link": list("abcd")})
+
+
+def test_new_launches_match_bhk_and_budget_and_explain_fit():
+    from src.recommend import new_launches
+    out = new_launches(_projects(), budget_cr=2.0, bhk=3)
+    assert out["project"].tolist() == ["B", "A"]  # B's range contains the budget; A is comfortably below it; C/D excluded
+    assert out["fit"].tolist() == ["Budget falls in the price range", "Comfortably within budget"]
+
+
+def test_new_launches_empty_when_nothing_fits_and_safe_on_empty_input():
+    from src.recommend import new_launches
+    assert new_launches(_projects(), budget_cr=0.2, bhk=3).empty
+    assert new_launches(_projects().iloc[0:0], budget_cr=2.0, bhk=3).empty

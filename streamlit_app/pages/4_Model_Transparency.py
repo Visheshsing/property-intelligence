@@ -1,0 +1,61 @@
+import sys
+from pathlib import Path
+
+import pandas as pd
+import plotly.express as px
+import streamlit as st
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from common import load_json, load_listings, load_metrics, load_model, setup  # noqa: E402
+from src.explain import global_importance  # noqa: E402
+from src.features.schema import FEATURES, add_engineered  # noqa: E402
+from streamlit_app.ui import hero, show_cards, takeaway  # noqa: E402
+
+setup("How accurate is this?", "🔍")
+hero("How accurate is this?", "What the estimate is based on, how far off it can be, and where to be careful.")
+
+metrics, model, listings = load_metrics(), load_model(), load_listings()
+best = metrics["models"][metrics["best_model"]]
+base = metrics["baseline_mae_cr"]
+better = (1 - best["test_mae_cr"] / base) * 100
+
+show_cards([
+    ("Typical error", f"± ₹{best['test_mae_cr']:.2f} Cr", "average gap between estimate and asking price on unseen listings"),
+    ("Simple guess", f"± ₹{base:.2f} Cr", "just using the area's average price per sq ft"),
+    ("Better than the guess by", f"{better:.0f}%", f"model: {metrics['best_model']}"),
+    ("Range reliability", f"{metrics['coverage_on_test']:.0%}", f"aimed for {metrics['conformal']['coverage']:.0%}; measured on unseen listings"),
+])
+takeaway(f"On listings the model never saw, its estimates were off by about ₹{best['test_mae_cr']:.2f} Cr on average, versus ₹{base:.2f} Cr for a simple area-average guess.")
+
+st.header("What matters most for the price")
+sample = add_engineered(listings.sample(min(300, len(listings)), random_state=0))[FEATURES]
+imp = global_importance(model, sample).head(8)
+fig = px.bar(imp.iloc[::-1], x="importance", y="label", orientation="h", color_discrete_sequence=["#4F46E5"],
+             labels={"importance": "Average influence on the price", "label": ""})
+fig.update_layout(height=340, margin=dict(l=0, r=0, t=10, b=0))
+st.plotly_chart(fig, use_container_width=True)
+
+st.header("Where is it more or less accurate?")
+seg = pd.DataFrame(metrics.get("segments", []))
+if seg.empty:
+    st.info("Detailed accuracy by property type and price band isn't available yet.")
+else:
+    seg = seg.rename(columns={"property_type": "Type", "price_band": "Price band", "mae_cr": "Typical error (Cr)", "mape": "Typical error (%)", "n": "Listings"})
+    seg["Type"] = seg["Type"].str.title()
+    seg["Typical error (%)"] = (seg["Typical error (%)"] * 100).round(0)
+    st.dataframe(seg, hide_index=True, use_container_width=True)
+    st.caption("Expensive properties and types with fewer listings are harder to estimate.")
+
+st.header("About the data")
+quality = load_json("data_quality.json")
+card = load_json("model_card.json")
+c1, c2 = st.columns(2)
+c1.markdown(f"- **{len(listings):,}** cleaned listings\n- **{metrics['n_train']:,}** used to train, **{metrics['n_calibration']:,}** to calibrate the range, "
+            f"**{metrics['n_test']:,}** kept aside to test")
+if quality:
+    worst = [m for m in quality["missing"] if m["pct"] > 10][:3]
+    c2.markdown("Most-often-missing details: " + (", ".join(f"{m['column'].replace('_', ' ')} ({m['pct']:.0f}%)" for m in worst) or "none"))
+
+st.header("Things to keep in mind")
+for line in card.get("limitations", ["Prices are asking prices from listings, not final sale prices."]):
+    st.markdown(f"- {line}")

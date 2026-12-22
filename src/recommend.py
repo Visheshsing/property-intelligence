@@ -80,3 +80,21 @@ def recommend(listings: pd.DataFrame, budget_cr: float, bhk: int, area_sqft: flo
     top = pool.nsmallest(top_n, "score").copy()
     top["reason"] = top.apply(_reason, axis=1, bhk=bhk, sector=sector)
     return top.drop(columns="sector_gap").reset_index(drop=True)
+
+
+def new_launches(projects: pd.DataFrame, budget_cr: float, bhk: int, sector: str | None = None, top_n: int = 10,
+                 tolerance: float = 0.10) -> pd.DataFrame:
+    """New-launch projects offering this BHK whose entry price fits the budget, best match first.
+    Project data holds price ranges, so this matches on budget and BHK only."""
+    if projects.empty:
+        return projects.assign(fit=pd.Series(dtype=str))
+    df = projects[(projects["bhk"] == bhk) & (projects["price_min_cr"] <= budget_cr * (1 + tolerance))].copy()
+    if df.empty:
+        return df.assign(fit=pd.Series(dtype=str))
+    df["fit"] = np.select([budget_cr >= df["price_max_cr"], budget_cr >= df["price_min_cr"]],
+                          ["Comfortably within budget", "Budget falls in the price range"], "Slightly above budget")
+    df["rank"] = np.select([df["fit"] == "Budget falls in the price range", df["fit"] == "Comfortably within budget"], [0, 1], 2)
+    if sector:
+        df["rank"] = df["rank"] + np.where(df["sector"] == sector, 0.0, 0.5)
+    df["closeness"] = (df["price_max_cr"] - budget_cr).abs()
+    return df.sort_values(["rank", "closeness"]).head(top_n).drop(columns=["rank", "closeness"]).reset_index(drop=True)

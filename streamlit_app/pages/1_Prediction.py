@@ -1,61 +1,101 @@
 import sys
 from pathlib import Path
 
+import plotly.graph_objects as go
 import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from common import load_listings, load_metrics, load_model, sector_options  # noqa: E402
-from src.predict import AGES, FACINGS, FURNISH_LEVELS, budget_message, build_input_row, estimate_with_range  # noqa: E402
+from common import (listing_fair_prices, load_listings, load_metrics, load_model, sector_options,  # noqa: E402
+                    setup)
+from src.predict import AGES, FACINGS, FURNISH_LEVELS, budget_message, estimate  # noqa: E402
 from src.recommend import recommend  # noqa: E402
+from streamlit_app.ui import GOOD, PRIMARY, BAD, deal_badge, empty_state, friendly_error, hero, takeaway  # noqa: E402
 
-st.set_page_config(page_title="Price estimate", layout="wide")
-st.title("🔮 Price estimate and options")
-st.write("Change any value and the estimate and options update straight away.")
+setup("Price estimate", "🔮")
+hero("Price estimate", "Tell us about the property. Everything below updates as you change it.")
 
 listings, model, metrics = load_listings(), load_model(), load_metrics()
+fair = listing_fair_prices(model, listings)
 
-c0, c1, c2, c3, c4 = st.columns(5)
-city = c0.selectbox("City", sorted(listings["city"].unique()), format_func=str.title)
-sectors = sector_options(listings, city)
-if not sectors:
-    st.warning("Not enough listings in this city to estimate prices yet.")
+with st.container(border=True):
+    st.markdown("**1. What are you looking for?**")
+    f1, f2, f3, f4, f5 = st.columns([1, 1, 1.3, 1, 1])
+    city = f1.selectbox("City", sorted(listings["city"].unique()), format_func=str.title, key="city")
+    ptype = f2.selectbox("Property type", ["flat", "house", "plot"], format_func=str.title, key="ptype")
+    sectors = sector_options(listings, city, ptype)
+    if not sectors:
+        empty_state("We don't have enough listings of this type in this city yet.", "Try another property type.")
+        st.stop()
+    sector = f3.selectbox("Area / sector", sectors, key="sector")
+    area = f4.number_input("Area (sq ft)", 100, 200000, 1500 if ptype != "plot" else 2000, step=50, key="area")
+    budget = f5.number_input("Your budget (₹ Cr)", 0.1, 500.0, 2.0, step=0.1, key="budget")
+    bhk = None
+    if ptype != "plot":
+        bhk = st.select_slider("Bedrooms (BHK)", options=[1, 2, 3, 4, 5, 6], value=3, key="bhk")
+    with st.expander("More options (optional)"):
+        e1, e2, e3, e4 = st.columns(4)
+        extras = {}
+        if ptype == "plot":
+            extras["open_sides"] = e1.selectbox("Open sides", [1, 2, 3, 4])
+        else:
+            extras["floor"] = e1.number_input("Floor", 0, 60, 5) if ptype == "flat" else None
+            extras["total_floors"] = e2.number_input("Total floors in building", 1, 60, 10 if ptype == "flat" else 3)
+            extras["furnishing"] = e3.selectbox("Furnishing", list(FURNISH_LEVELS))
+            extras["age"] = e4.selectbox("Age of property", AGES, index=1)
+            extras["facing"] = e1.selectbox("Facing", FACINGS, format_func=str.title)
+            extras["bathrooms"] = e2.number_input("Bathrooms", 1, 10, int(bhk))
+            extras["balconies"] = e3.number_input("Balconies", 0, 5, 1)
+            extras["servant_room"] = e4.checkbox("Servant room")
+
+try:
+    est = estimate(model, metrics, city=city, sector=sector, property_type=ptype, area_sqft=float(area), bhk=bhk, **extras)
+except ValueError as exc:
+    friendly_error(f"Please check your inputs: {exc}")
     st.stop()
-sector = c1.selectbox("Sector / locality", sectors)
-ptype = c2.selectbox("Property type", ["flat", "house"])
-bhk = c3.selectbox("BHK", [1, 2, 3, 4, 5, 6], index=2)
-area = c4.number_input("Area (sq ft)", 100, 20000, 1500, step=50)
-budget = st.number_input("Your budget (₹ Cr)", 0.1, 100.0, 2.0, step=0.1)
 
-with st.expander("More options"):
-    e1, e2, e3, e4 = st.columns(4)
-    floor = e1.number_input("Floor (flats)", 0, 60, 5) if ptype == "flat" else None
-    total_floors = e2.number_input("Total floors", 1, 60, 10 if ptype == "flat" else 3)
-    furnishing = e3.selectbox("Furnishing", list(FURNISH_LEVELS))
-    age = e4.selectbox("Age of property", AGES, index=1)
-    facing = e1.selectbox("Facing", FACINGS)
-    bathrooms = e2.number_input("Bathrooms", 1, 10, int(bhk))
-    balconies = e3.number_input("Balconies", 0, 5, 1)
-    servant = e4.checkbox("Servant room")
+st.markdown("**2. Your estimate**")
+left, right = st.columns([1, 1.2])
+with left:
+    with st.container(border=True):
+        st.markdown(f'<div class="price">₹ {est.price_cr:.2f} Cr</div>', unsafe_allow_html=True)
+        st.markdown(f"Likely range: **₹ {est.low_cr:.2f} – {est.high_cr:.2f} Cr**")
+        st.caption(f"About {metrics['conformal']['coverage']:.0%} of similar listings the model had not seen fell inside a range like this.")
+        st.info(budget_message(budget, est.price_cr))
+        for warning in est.warnings:
+            st.warning(warning)
+        n_area = int((listings["sector"] == sector).sum())
+        if n_area < 10:
+            st.warning(f"We only have {n_area} listings in this area, so treat the estimate as a rough guide.")
+with right:
+    st.markdown("**What drives this estimate**")
+    if est.drivers:
+        rows = est.drivers[::-1]
+        fig = go.Figure(go.Bar(
+            x=[d["effect_cr"] for d in rows], y=[d["label"] for d in rows], orientation="h",
+            marker_color=[GOOD if d["direction"] == "up" else BAD for d in rows],
+            text=[f"{'+' if d['effect_cr'] > 0 else '−'}₹{abs(d['effect_cr']):.2f} Cr" for d in rows], textposition="outside",
+            hovertemplate="%{y}: %{text}<extra></extra>"))
+        fig.update_layout(height=260, margin=dict(l=0, r=40, t=5, b=0), xaxis_title="Effect on the price (₹ Cr)", yaxis_title="",
+                          plot_bgcolor="white")
+        fig.add_vline(x=0, line_color="#9CA3AF")
+        st.plotly_chart(fig, use_container_width=True)
+        top = est.drivers[0]
+        takeaway(f"{top['label']} is the biggest factor here: it {'adds about' if top['direction'] == 'up' else 'takes off about'} "
+                 f"₹{abs(top['effect_cr']):.2f} Cr compared with a typical property.")
 
-row = build_input_row(city=city, sector=sector, property_type=ptype, bhk=bhk, area_sqft=area, bathrooms=bathrooms,
-                      balconies=balconies, floor=floor, total_floors=total_floors, furnishing=furnishing,
-                      age=age, facing=facing, servant_room=servant)
-est, low, high = estimate_with_range(model, row, metrics)
-st.subheader(f"Estimated market price: ₹ {est:.2f} Cr")
-st.write(f"Likely range ₹ {low:.2f} – {high:.2f} Cr (based on the model's error on unseen listings).")
-st.info(budget_message(budget, est))
-st.caption("What moves the estimate most: **area and sector**. BHK, age and furnishing have a smaller effect in this data, because size already reflects the number of rooms.")
-
+st.markdown("**3. Recommended for you** (same filters)")
 pool = listings[(listings["property_type"] == ptype) & (listings["city"] == city)]
-recs = recommend(pool, budget, bhk, area, sector, top_n=6)
-st.subheader("Options for your budget (real listings)")
+recs = recommend(pool, budget, bhk or 3, area, sector, top_n=6, fair_price=fair)
 if recs.empty:
-    st.warning("No listings found.")
+    empty_state("No listings found for these filters.")
 else:
     if not recs["within_budget"].any():
-        st.warning("Nothing fits this budget. These are the cheapest matching listings.")
-    view = recs[["sector", "bedrooms", "area_sqft", "price_cr", "reason", "link"]].rename(columns={
-        "sector": "Sector", "bedrooms": "BHK", "area_sqft": "Area (sqft)", "price_cr": "Price (Cr)", "reason": "Why", "link": "Listing"})
-    st.dataframe(view, hide_index=True, use_container_width=True,
-                 column_config={"Listing": st.column_config.LinkColumn(display_text="open"),
-                                "Area (sqft)": st.column_config.NumberColumn(format="%d")})
+        st.warning("Nothing fits this budget right now. These are the closest matches, shown above your budget.")
+    recs["Deal"] = recs["deal_label"].map(deal_badge)
+    view = recs[["sector", "bedrooms", "area_sqft", "price_cr", "Deal", "reason", "link"]].rename(columns={
+        "sector": "Area", "bedrooms": "BHK", "area_sqft": "Size (sq ft)", "price_cr": "Asking price (Cr)", "reason": "Why it matches",
+        "link": "Listing"})
+    st.dataframe(view, hide_index=True, use_container_width=True, column_config={
+        "Listing": st.column_config.LinkColumn(display_text="open"), "Size (sq ft)": st.column_config.NumberColumn(format="%d"),
+        "Asking price (Cr)": st.column_config.NumberColumn(format="%.2f"), "BHK": st.column_config.NumberColumn(format="%d")})
+    st.caption("🟢 Good deal = asking price at least 10% below the model's fair price. 🔴 Above market = more than 10% above it.")

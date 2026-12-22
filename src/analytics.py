@@ -48,3 +48,48 @@ def sector_table(df: pd.DataFrame, sort: str = "Most expensive", top: int = 20, 
     else:
         g = g.sort_values("median_price_per_sqft", ascending=False)
     return g.head(top).reset_index()
+
+
+def value_sectors(df: pd.DataFrame, top: int = 5, min_listings: int = 10) -> pd.DataFrame:
+    """The cheapest areas per sq ft that still have enough listings to trust the number."""
+    return sector_table(df, sort="Cheapest", top=top, min_listings=min_listings)
+
+
+def _pct(a: float, b: float) -> int:
+    return int(round((a / b - 1) * 100))
+
+
+def sector_takeaway(table: pd.DataFrame, df: pd.DataFrame) -> str:
+    if table.empty or df.empty:
+        return ""
+    top = table.iloc[0]
+    typical = df["price_per_sqft"].median()
+    gap = _pct(top["median_price_per_sqft"], typical)
+    word = "more" if gap >= 0 else "less"
+    return f"{top['sector']} costs about {abs(gap)}% {word} per sq ft than the typical area (₹{typical:,.0f})."
+
+
+def bhk_takeaway(df: pd.DataFrame) -> str:
+    med = df[(df["bedrooms"] >= 1) & (df["bedrooms"] <= 6)].groupby("bedrooms")["price_cr"].median().sort_index()
+    if len(med) < 2:
+        return ""
+    step = med.diff().dropna().mean()
+    return f"On average each extra BHK adds about ₹{step:.2f} Cr to the typical price ({int(med.index[0])} BHK ≈ ₹{med.iloc[0]:.2f} Cr, {int(med.index[-1])} BHK ≈ ₹{med.iloc[-1]:.2f} Cr)."
+
+
+def age_takeaway(df: pd.DataFrame) -> str:
+    med = df.groupby("age")["price_per_sqft"].median()
+    if "0-1 yrs" not in med or "10+ yrs" not in med:
+        return ""
+    gap = _pct(med["0-1 yrs"], med["10+ yrs"])
+    word = "more" if gap >= 0 else "less"
+    return f"Properties under 1 year old cost about {abs(gap)}% {word} per sq ft than ones over 10 years old."
+
+
+def type_takeaway(df: pd.DataFrame) -> str:
+    med = df.groupby("property_type")["price_per_sqft"].median()
+    if "flat" not in med or "house" not in med:
+        return ""
+    gap = _pct(med["house"], med["flat"])
+    word = "more" if gap >= 0 else "less"
+    return f"Independent houses cost about {abs(gap)}% {word} per sq ft than flats (flats ₹{med['flat']:,.0f}, houses ₹{med['house']:,.0f})."
