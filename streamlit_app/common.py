@@ -34,7 +34,7 @@ def _require(path: Path) -> Path:
 def setup(title: str, icon: str) -> None:
     """Page title and styles. Under the top navigation (app.py) the entry script already did both."""
     if not st.session_state.get("_in_nav"):
-        st.set_page_config(page_title=f"{title} · Property Intelligence", page_icon=icon, layout="wide")
+        st.set_page_config(page_title=f"{title} · PropIQ", page_icon=icon, layout="wide")
         inject_css()
 
 

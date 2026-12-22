@@ -16,7 +16,7 @@ METRICS_PATH = ROOT / "metrics.json"
 LISTINGS_PATH = CLEANED_DIR / "listings_cleaned.csv"
 NOT_READY = "Run the pipeline first: `make pipeline` (or `dvc repro`)."
 
-app = FastAPI(title="Property Intelligence API", version="1.0.0")
+app = FastAPI(title="PropIQ API", version="1.0.0")
 
 
 def get_artifacts():

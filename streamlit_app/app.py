@@ -7,7 +7,7 @@ import streamlit as st
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from streamlit_app.ui import inject_css  # noqa: E402
 
-st.set_page_config(page_title="Property Intelligence", page_icon="🏠", layout="wide")
+st.set_page_config(page_title="PropIQ · Property intelligence", page_icon="🏠", layout="wide")
 inject_css()
 st.session_state["_in_nav"] = True
 

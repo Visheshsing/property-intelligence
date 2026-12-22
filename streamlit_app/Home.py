@@ -11,7 +11,22 @@ from streamlit_app.art import hero_art, property_art  # noqa: E402
 from streamlit_app.ui import hero_banner, listing_card, show_cards  # noqa: E402
 
 setup("Home", "🏠")
-hero_banner("Know what a property is really worth",
+df_all = load_listings()
+areas = df_all["sector"].value_counts()
+areas = areas[(areas >= 3) & (areas.index != "other")]
+chosen = st.selectbox("🔎 Search a location", sorted(areas.index), index=None, key="home_search",
+                      placeholder="Search an area, e.g. sector 56",
+                      format_func=lambda a: f"{a.title()}  ·  {areas[a]} listings")
+if chosen:
+    here = df_all[df_all["sector"] == chosen]
+    c1, c2, c3 = st.columns(3)
+    c1.metric("Typical price", f"₹ {here['price_cr'].median():.2f} Cr")
+    c2.metric("Typical price per sq ft", f"₹ {here['price_per_sqft'].median():,.0f}")
+    c3.metric("Listings", f"{len(here):,}", ", ".join(f"{n} {t}" for t, n in here["property_type"].value_counts().items()))
+    if st.button(f"🔮 Estimate a price in {chosen.title()}", key="search_go", type="primary"):
+        st.session_state["sector"] = chosen
+        st.switch_page("pages/1_Prediction.py")
+hero_banner("PropIQ: know what a property is really worth",
             "Get a price estimate with a likely range and the reasons behind it, compare nearby areas, "
             "and find real listings that fit your budget.", hero_art())
 st.page_link("pages/1_Prediction.py", label="🔮 Estimate a price", icon=None)

@@ -1,4 +1,6 @@
-# Property Intelligence
+# PropIQ
+
+**Property intelligence for smarter home decisions.**
 
 _Built by Vishesh Singh._
 

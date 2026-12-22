@@ -102,3 +102,16 @@ def test_prediction_shows_nearby_areas(artifacts):
 def test_top_navigation_entry_runs(artifacts):
     at = AppTest.from_file(str(REPO / "streamlit_app/app.py"), default_timeout=120).run()
     assert not at.exception, [e.value for e in at.exception]
+
+
+def test_home_search_shows_area_summary(artifacts):
+    at = AppTest.from_file(str(REPO / "streamlit_app/Home.py"), default_timeout=90).run()
+    before = len(at.metric)
+    at.selectbox(key="home_search").set_value("sector 2")
+    at.run()
+    assert not at.exception and len(at.metric) == before + 3
+    assert any("Typical price per sq ft" == m.label for m in at.metric)
+
+
+def test_product_is_named_propiq(artifacts):
+    assert "PropIQ" in _all_text(AppTest.from_file(str(REPO / "streamlit_app/Home.py"), default_timeout=90).run())

@@ -27,6 +27,8 @@ with st.container(border=True):
     if not sectors:
         empty_state("We don't have enough listings of this type in this city yet.", "Try another property type.")
         st.stop()
+    if st.session_state.get("sector") not in sectors:  # a search on the home page may have set it for another type
+        st.session_state.pop("sector", None)
     busiest = listings[(listings["city"] == city) & (listings["property_type"] == ptype)]["sector"].value_counts()
     busiest = next((x for x in busiest.index if x in sectors), sectors[0])  # default to the area with the most listings
     sector = f3.selectbox("Area / sector", sectors, index=sectors.index(busiest), key="sector")

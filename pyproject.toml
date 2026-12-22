@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "property-intelligence"
 version = "1.0.0"
-description = "Property price estimator, listing recommender and market analytics with a reproducible ML pipeline."
+description = "PropIQ: property price estimates, nearby-area comparison, listing recommendations and market analytics."
 readme = "README.md"
 requires-python = ">=3.13"
 license = { file = "LICENSE" }
