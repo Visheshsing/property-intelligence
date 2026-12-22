@@ -82,3 +82,8 @@ def test_estimate_endpoint_returns_lac_nearby_and_recommendations(client, monkey
     out = r.json()
     assert out["low_lac"] < out["price_lac"] < out["high_lac"]
     assert out["recommendations"] and "art" in out["recommendations"][0]
+
+
+def test_predict_returns_a_tighter_core_range_inside_the_wide_one(client):
+    out = client.post("/predict", json=BODY).json()
+    assert out["low_cr"] < out["core_low_cr"] < out["price_cr"] < out["core_high_cr"] < out["high_cr"]

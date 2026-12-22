@@ -66,3 +66,5 @@ td.num,th.num{text-align:right}.up{color:var(--bad)}.down{color:var(--good)}
 .place b{display:block;margin-bottom:4px}.place ul{margin:0;padding-left:18px;color:var(--muted);font-size:.92rem}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.chip{background:#EEF2FF;color:var(--brand-dark);border-radius:999px;padding:3px 10px;font-size:.82rem}
 .dist{font-size:.85rem;white-space:nowrap}.dist b{color:var(--brand-dark)}
+.meta-label{font-weight:700;color:var(--muted);text-transform:uppercase;font-size:.78rem;letter-spacing:.04em}
+.big{font-size:2.2rem}

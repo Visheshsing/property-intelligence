@@ -81,6 +81,9 @@ def main() -> None:
     best = select_best(results)
     best_model = joblib.load(MODELS_DIR / f"{best}.joblib")
     conformal = fit_conformal(y_ca, best_model.predict(X_ca), cfg.conformal.coverage)
+    conformal_core = fit_conformal(y_ca, best_model.predict(X_ca), cfg.conformal.core_coverage)
+    core_bounds = np.array([interval(p, conformal_core) for p in preds[best]])
+    core_coverage = float(((y_te.to_numpy() >= core_bounds[:, 0]) & (y_te.to_numpy() <= core_bounds[:, 1])).mean())
     bounds = np.array([interval(p, conformal) for p in preds[best]])
     coverage = float(((y_te.to_numpy() >= bounds[:, 0]) & (y_te.to_numpy() <= bounds[:, 1])).mean())
     segments = segment_metrics(interim_te, preds[best])
@@ -90,6 +93,7 @@ def main() -> None:
     shutil.copy(MODELS_DIR / f"{best}.joblib", MODELS_DIR / "best_model.joblib")
     metrics = {"best_model": best, "baseline_mae_cr": baseline, "baseline_mdape": baseline_mdape, "n_train": n_train, "n_calibration": len(X_ca),
                "n_test": len(X_te), "models": results, "conformal": conformal, "coverage_on_test": coverage,
+               "conformal_core": conformal_core, "core_coverage_on_test": core_coverage,
                "segments": segments.round(4).to_dict("records")}
     (ROOT / "metrics.json").write_text(json.dumps(metrics, indent=2), encoding="utf-8")
     REPORTS_DIR.mkdir(exist_ok=True)

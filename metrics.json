@@ -38,6 +38,13 @@
     "n_calibration": 802
   },
   "coverage_on_test": 0.8079800498753117,
+  "conformal_core": {
+    "q_low": -0.1544383022655745,
+    "q_high": 0.10206590985265969,
+    "coverage": 0.5,
+    "n_calibration": 802
+  },
+  "core_coverage_on_test": 0.516209476309227,
   "segments": [
     {
       "property_type": "flat",

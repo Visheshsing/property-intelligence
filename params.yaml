@@ -22,4 +22,5 @@ tuning:
 models: [ridge, lightgbm, xgboost, catboost]
 
 conformal:
-  coverage: 0.8
+  coverage: 0.8        # wide range: how often a listing lands inside
+  core_coverage: 0.5   # tighter "most likely" range shown first

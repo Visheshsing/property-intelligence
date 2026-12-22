@@ -161,8 +161,11 @@ function renderEstimate(r, b) {
     <p class="sub">Nearby means a close sector number. It is not exact distance.</p>`;
   })() : empty("No nearby areas to compare for this location.", "Nearby areas are found by sector number, so named localities have none.");
   return `<h2>2. Your estimate</h2><div class="grid g2">
-    <div class="card"><div class="big">${lac(r.price_lac)}</div><p>Likely range: <b>${lac(r.low_lac)} – ${lac(r.high_lac).replace("₹ ", "")}</b></p>
-      <p class="sub">About ${Math.round(r.coverage * 100)}% of similar listings the model had not seen fell inside a range like this.</p>
+    <div class="card"><div class="meta-label">Most likely price range</div>
+      <div class="big">${lac(r.core_low_lac ?? r.low_lac)} – ${lac(r.core_high_lac ?? r.high_lac).replace("₹ ", "")}</div>
+      <p class="sub">${r.core_coverage ? `About ${Math.round(r.core_coverage * 100)}% of similar listings the model had not seen priced inside a range like this.` : ""}</p>
+      <p>Wider range: <b>${lac(r.low_lac)} – ${lac(r.high_lac).replace("₹ ", "")}</b> <span class="sub">(about ${Math.round(r.coverage * 100)}% of similar listings)</span></p>
+      <p class="sub">Centre of the estimate: about ${lac(r.price_lac)}. Real asking prices vary a lot, so use the range, not one number.</p>
       <div class="note">${esc(r.budget_message)}</div>${r.warnings.map(w => `<div class="note warn">${esc(w)}</div>`).join("")}</div>
     <div class="card"><b>What drives this estimate</b>${bars(r.drivers, d => d.label, d => d.effect_lac, d => `${d.effect_lac > 0 ? "+" : "−"}${money(Math.abs(d.effect_lac))}`, d => d.direction === "up" ? "pos" : "neg")}
       ${top ? `<div class="note">${esc(top.label)} is the biggest factor here: it ${top.direction === "up" ? "adds about" : "takes off about"} ${lac(Math.abs(top.effect_lac))} compared with a typical property.</div>` : ""}</div></div>

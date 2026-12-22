@@ -125,6 +125,8 @@ def estimate_price(req: EstimateRequest, listings: pd.DataFrame = Depends(get_li
     recs = recommend(pool, budget, req.bhk or 3, req.area_sqft, req.sector, top_n=6, fair_price=_fair(model, listings))
     return {
         "price_lac": _lac(est.price_cr), "low_lac": _lac(est.low_cr), "high_lac": _lac(est.high_cr),
+        "core_low_lac": _lac(est.core_low_cr), "core_high_lac": _lac(est.core_high_cr),
+        "core_coverage": metrics.get("conformal_core", {}).get("coverage"),
         "coverage": metrics["conformal"]["coverage"], "budget_message": budget_message(budget, est.price_cr),
         "warnings": warnings, "landmarks": _places(req.sector),
         "drivers": [{"label": d["label"], "effect_lac": _lac(d["effect_cr"]), "direction": d["direction"]} for d in est.drivers],

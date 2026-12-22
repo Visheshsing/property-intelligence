@@ -21,6 +21,8 @@ class Estimate:
     high_cr: float
     drivers: list[dict] = field(default_factory=list)
     warnings: list[str] = field(default_factory=list)
+    core_low_cr: float | None = None  # tighter "most likely" range (lower coverage than low_cr..high_cr)
+    core_high_cr: float | None = None
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -75,7 +77,8 @@ def estimate(model, metrics: dict, **inputs) -> Estimate:
     price = float(model.predict(row)[0])
     low, high = interval(price, metrics["conformal"])
     warning = unusual_combination(inputs.get("bhk"), inputs["area_sqft"]) if inputs["property_type"] != "plot" else None
-    return Estimate(price_cr=price, low_cr=low, high_cr=high, drivers=top_drivers(model, row), warnings=[warning] if warning else [])
+    core = interval(price, metrics["conformal_core"]) if "conformal_core" in metrics else (None, None)
+    return Estimate(price_cr=price, low_cr=low, high_cr=high, core_low_cr=core[0], core_high_cr=core[1], drivers=top_drivers(model, row), warnings=[warning] if warning else [])
 
 
 def budget_message(budget_cr: float, estimate_cr: float) -> str:

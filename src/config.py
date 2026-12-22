@@ -40,7 +40,8 @@ class TuningCfg(BaseModel):
 
 
 class ConformalCfg(BaseModel):
-    coverage: float = Field(0.8, gt=0, lt=1)
+    coverage: float = Field(0.8, gt=0, lt=1)  # the wide range
+    core_coverage: float = Field(0.5, gt=0, lt=1)  # the tighter "most likely" range
 
 
 class Config(BaseModel):

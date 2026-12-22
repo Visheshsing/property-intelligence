@@ -28,7 +28,7 @@ def tiny_model(name="lightgbm"):
 
 CONFORMAL = {"q_low": -0.3, "q_high": 0.3, "coverage": 0.8, "n_calibration": 100}
 METRICS = {"best_model": "lightgbm", "baseline_mae_cr": 0.8, "baseline_mdape": 0.12, "n_train": 10, "n_calibration": 10, "n_test": 10,
-           "models": {"lightgbm": {"test_mae_cr": 0.5, "test_mdape": 0.12, "test_r2": 0.8, "cv_mae_cr": 0.5}}, "conformal": CONFORMAL,
+           "models": {"lightgbm": {"test_mae_cr": 0.5, "test_mdape": 0.12, "test_r2": 0.8, "cv_mae_cr": 0.5}}, "conformal": CONFORMAL, "conformal_core": {**CONFORMAL, "q_low": -0.1, "q_high": 0.1, "coverage": 0.5},
            "coverage_on_test": 0.79, "segments": []}
 
 

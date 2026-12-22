@@ -14,8 +14,8 @@ stages:
       size: 1549
     - path: src/paths.py
       hash: md5
-      md5: 5bad65c10b2c0025f1ec929cced9fe1d
-      size: 1281
+      md5: 8f538c6088f3538d03a6f5457521ca6f
+      size: 1247
     params:
       params.yaml:
         data.sources:
@@ -46,16 +46,16 @@ stages:
       nfiles: 1
     - path: src/config.py
       hash: md5
-      md5: 949b669a9b9551e4d607e51a4447d22a
-      size: 1761
+      md5: 7640ac47d82ab6af122d1ce516f2db0e
+      size: 1865
     - path: src/data/contract.py
       hash: md5
-      md5: 43be49c8b150e089986ce31d15b5fb59
-      size: 910
+      md5: 0002ad352196d6fd6ecdbb85761a86e0
+      size: 889
     - path: src/data/datacleaning.py
       hash: md5
-      md5: fa7d902f30dbf60d0488a65da606ef2c
-      size: 12426
+      md5: b64e80b480de035f4cb9c69b63ec4b30
+      size: 12152
     - path: src/data/projects.py
       hash: md5
       md5: da8b1146389fa1c47d5347aa44f07911
@@ -101,7 +101,7 @@ stages:
       size: 791
     - path: src/quality
       hash: md5
-      md5: 54fbf21e017cad0fd2e704e5c2e7ea35.dir
+      md5: 415aeb0964db6c0d45525d0db5c97f25.dir
       size: 7912
       nfiles: 4
     outs:
@@ -119,8 +119,8 @@ stages:
       nfiles: 3
     - path: src/features
       hash: md5
-      md5: c8b22036f0a93b6c617e7bbd9bd2594b.dir
-      size: 7320
+      md5: 701b186ffee206b3c6c421eae176d684.dir
+      size: 7289
       nfiles: 5
     outs:
     - path: data/processed
@@ -141,16 +141,16 @@ stages:
       size: 2398
     - path: src/models/builders.py
       hash: md5
-      md5: c2f4e8a3e038a1c65c82f1f960911585
-      size: 3114
+      md5: b80e52d1d209265133b1c89b2f7937ce
+      size: 3050
     - path: src/models/tracking.py
       hash: md5
-      md5: 79d7f9bfdd09469f6c968ff77503aae6
-      size: 817
+      md5: f6f7317b6543636f029d23bd5c28ce2a
+      size: 799
     - path: src/models/train.py
       hash: md5
-      md5: 30e56d0758cd5f93ad09578a799fdc4d
-      size: 4304
+      md5: e7d5f1206138c5ee353952e9be552714
+      size: 4220
     params:
       params.yaml:
         models:
@@ -169,7 +169,7 @@ stages:
       size: 928
     - path: models/catboost.joblib
       hash: md5
-      md5: ced9102290417590ad840ca5749fc064
+      md5: 309dd0ee308d2efff19eeaa1a0357f07
       size: 420065
     - path: models/lightgbm.joblib
       hash: md5
@@ -202,7 +202,7 @@ stages:
       size: 928
     - path: models/catboost.joblib
       hash: md5
-      md5: ced9102290417590ad840ca5749fc064
+      md5: 309dd0ee308d2efff19eeaa1a0357f07
       size: 420065
     - path: models/lightgbm.joblib
       hash: md5
@@ -218,24 +218,25 @@ stages:
       size: 2763223
     - path: src/analytics.py
       hash: md5
-      md5: e52f0a3bbdf160674ae814d4e50b9353
-      size: 4454
+      md5: a0709a6c03d297997b8935000151d46f
+      size: 4357
     - path: src/models/builders.py
       hash: md5
-      md5: c2f4e8a3e038a1c65c82f1f960911585
-      size: 3114
+      md5: b80e52d1d209265133b1c89b2f7937ce
+      size: 3050
     - path: src/models/conformal.py
       hash: md5
       md5: 2ba4f6e7a4f6f99660ecda115a1c7466
       size: 1043
     - path: src/models/evaluation.py
       hash: md5
-      md5: 33dc4e207719226fcb196fd3909f1053
-      size: 6457
+      md5: 74df5c3b4030c44339692888aa636553
+      size: 6841
     params:
       params.yaml:
         conformal:
           coverage: 0.8
+          core_coverage: 0.5
         models:
         - ridge
         - lightgbm
@@ -244,15 +245,15 @@ stages:
     outs:
     - path: metrics.json
       hash: md5
-      md5: d34845cc5596f6d71998dc8f84567bfc
-      size: 3344
+      md5: 60514fa7f4e45c78802f09c03083f345
+      size: 3539
     - path: models/best_model.joblib
       hash: md5
       md5: 78345ac39969b3fb18d3f7469302857e
       size: 2763223
     - path: reports/model_card.json
       hash: md5
-      md5: d296a53d7b8d81bebc9095d2d972271d
+      md5: 5be6f9a08183156a6d91b6362989bf76
       size: 1244
   landmarks:
     cmd: python src/data/landmarks_stage.py
@@ -274,12 +275,12 @@ stages:
       nfiles: 1
     - path: src/data/landmarks_stage.py
       hash: md5
-      md5: 9585cd290bce7de192958360d964ad69
-      size: 1212
+      md5: 986211739fb1bc4cab7ab64baba64f04
+      size: 1185
     - path: src/landmarks.py
       hash: md5
-      md5: 312afdc5dd62e80095bb5c4f08141691
-      size: 4430
+      md5: ca09cbbd72f597e3fe2375f7f1c57013
+      size: 4366
     params:
       params.yaml:
         data.projects_file: real_estate_data - real_estate_data.csv
