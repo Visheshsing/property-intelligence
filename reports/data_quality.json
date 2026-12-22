@@ -1,0 +1,135 @@
+{
+  "rows": 5346,
+  "missing": [
+    {
+      "column": "open_sides",
+      "missing": 3410,
+      "pct": 63.79
+    },
+    {
+      "column": "furnish_items",
+      "missing": 2878,
+      "pct": 53.83
+    },
+    {
+      "column": "floor",
+      "missing": 2833,
+      "pct": 52.99
+    },
+    {
+      "column": "balconies",
+      "missing": 2210,
+      "pct": 41.34
+    },
+    {
+      "column": "total_floors",
+      "missing": 2040,
+      "pct": 38.16
+    },
+    {
+      "column": "bedrooms",
+      "missing": 2022,
+      "pct": 37.82
+    },
+    {
+      "column": "bathrooms",
+      "missing": 2022,
+      "pct": 37.82
+    },
+    {
+      "column": "society",
+      "missing": 1431,
+      "pct": 26.77
+    },
+    {
+      "column": "feature_count",
+      "missing": 955,
+      "pct": 17.86
+    },
+    {
+      "column": "area_kind",
+      "missing": 0,
+      "pct": 0.0
+    },
+    {
+      "column": "price_cr",
+      "missing": 0,
+      "pct": 0.0
+    },
+    {
+      "column": "area_sqft",
+      "missing": 0,
+      "pct": 0.0
+    },
+    {
+      "column": "city",
+      "missing": 0,
+      "pct": 0.0
+    },
+    {
+      "column": "property_type",
+      "missing": 0,
+      "pct": 0.0
+    },
+    {
+      "column": "property_id",
+      "missing": 0,
+      "pct": 0.0
+    },
+    {
+      "column": "sector",
+      "missing": 0,
+      "pct": 0.0
+    },
+    {
+      "column": "age",
+      "missing": 0,
+      "pct": 0.0
+    },
+    {
+      "column": "price_per_sqft",
+      "missing": 0,
+      "pct": 0.0
+    },
+    {
+      "column": "facing",
+      "missing": 0,
+      "pct": 0.0
+    },
+    {
+      "column": "has_servant_room",
+      "missing": 0,
+      "pct": 0.0
+    },
+    {
+      "column": "has_study_room",
+      "missing": 0,
+      "pct": 0.0
+    },
+    {
+      "column": "has_pooja_room",
+      "missing": 0,
+      "pct": 0.0
+    },
+    {
+      "column": "has_store_room",
+      "missing": 0,
+      "pct": 0.0
+    },
+    {
+      "column": "link",
+      "missing": 0,
+      "pct": 0.0
+    }
+  ],
+  "outliers_price_cr": {
+    "iqr": 371,
+    "zscore": 102,
+    "isolation": 107
+  },
+  "flat_vs_house": {
+    "test": "mannwhitneyu",
+    "statistic": 433517.0,
+    "p_value": 1.7156194423085736e-133
+  }
+}

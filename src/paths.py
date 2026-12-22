@@ -1,8 +1,10 @@
 """Shared paths and logger factory."""
 import logging
+import os
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+# PROPERTY_ROOT lets tests and experiments run the whole pipeline in a scratch folder.
+ROOT = Path(os.environ.get("PROPERTY_ROOT") or Path(__file__).resolve().parent.parent)
 LOG_DIR = ROOT / "src" / "log"
 EXTERNAL_DIR = ROOT / "data" / "external"
 RAW_DIR = ROOT / "data" / "raw"
@@ -10,6 +12,7 @@ CLEANED_DIR = ROOT / "data" / "cleaned"
 INTERIM_DIR = ROOT / "data" / "interim"
 PROCESSED_DIR = ROOT / "data" / "processed"
 MODELS_DIR = ROOT / "models"
+REPORTS_DIR = ROOT / "reports"
 
 
 def make_logger(name: str, log_file: str) -> logging.Logger:

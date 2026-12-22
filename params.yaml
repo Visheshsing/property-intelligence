@@ -1,17 +1,25 @@
 data:
-  # City assumed for listings whose address does not name one (the supplied files cover one city).
+  # City assumed for listings whose address does not name one.
   default_city: gurgaon
-  # Listing files in data/external. To cover another city, add its files here.
+  # Listing files in data/external. Add a city's files here to extend coverage.
   sources:
     - {file: "flats - flats.csv", property_type: flat}
     - {file: "independent-house - independent-house.csv", property_type: house}
+    - {file: "residential-land - residential-land.csv", property_type: plot}
+  # New-launch projects: price range per BHK. Shown as "New launches"; never used to train the model.
+  projects_file: "real_estate_data - real_estate_data.csv"
 
-models:
-  - name: ridge
-  - name: rf
-  - name: gradreg
-  - name: xgboostreg
-  - name: lgmreg
+split:
+  test_size: 0.15
+  calib_size: 0.15
+  seed: 42
 
-evaluation:
-  cv_folds: 5
+tuning:
+  n_trials: 30
+  cv_folds: 3
+  seed: 42
+
+models: [ridge, lightgbm, xgboost, catboost]
+
+conformal:
+  coverage: 0.8

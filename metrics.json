@@ -1,43 +1,148 @@
 {
-  "best_model": "xgboostreg",
-  "baseline_sector_median_mae_cr": 0.755216386719467,
-  "n_train": 2921,
-  "n_test": 731,
+  "best_model": "xgboost",
+  "baseline_mae_cr": 0.7399431044481423,
+  "baseline_mdape": 0.11655642590716128,
+  "n_train": 3742,
+  "n_calibration": 802,
+  "n_test": 802,
   "models": {
     "ridge": {
-      "test_mae_cr": 0.663879687505353,
-      "test_r2": 0.7216427009312736,
-      "cv_mae_cr": 0.7060786360983486,
-      "log_ratio_p10": -0.43692858267607015,
-      "log_ratio_p90": 0.385537949885294
+      "test_mae_cr": 0.9827438132034562,
+      "test_r2": 0.6372451225980498,
+      "test_mdape": 0.21531458894662497,
+      "cv_mae_cr": 0.9919102249955305
     },
-    "rf": {
-      "test_mae_cr": 0.5661549229464122,
-      "test_r2": 0.764449429036869,
-      "cv_mae_cr": 0.5697798036630761,
-      "log_ratio_p10": -0.30814208617682354,
-      "log_ratio_p90": 0.28588872336992377
+    "lightgbm": {
+      "test_mae_cr": 0.6554166937923992,
+      "test_r2": 0.7777360648858932,
+      "test_mdape": 0.11884792391950608,
+      "cv_mae_cr": 0.6860964823772838
     },
-    "gradreg": {
-      "test_mae_cr": 0.6308602527430618,
-      "test_r2": 0.757204580589232,
-      "cv_mae_cr": 0.6021542189561169,
-      "log_ratio_p10": -0.4210227469400988,
-      "log_ratio_p90": 0.3296688166563277
+    "xgboost": {
+      "test_mae_cr": 0.6555536985397339,
+      "test_r2": 0.8027777671813965,
+      "test_mdape": 0.11902980151630582,
+      "cv_mae_cr": 0.6729539632797241
     },
-    "xgboostreg": {
-      "test_mae_cr": 0.5612899335399372,
-      "test_r2": 0.7964473775338691,
-      "cv_mae_cr": 0.5561014262779646,
-      "log_ratio_p10": -0.34380071244159394,
-      "log_ratio_p90": 0.2813648619544003
-    },
-    "lgmreg": {
-      "test_mae_cr": 0.6260173621988505,
-      "test_r2": 0.7423528795541818,
-      "cv_mae_cr": 0.5903587085790182,
-      "log_ratio_p10": -0.37906281721115453,
-      "log_ratio_p90": 0.3108373605055891
+    "catboost": {
+      "test_mae_cr": 0.7057336632644006,
+      "test_r2": 0.785700007865869,
+      "test_mdape": 0.15264699436066065,
+      "cv_mae_cr": 0.7649890229797661
     }
-  }
+  },
+  "conformal": {
+    "q_low": -0.36028610174738873,
+    "q_high": 0.2772050719998929,
+    "coverage": 0.8,
+    "n_calibration": 802
+  },
+  "coverage_on_test": 0.8079800498753117,
+  "segments": [
+    {
+      "property_type": "flat",
+      "price_band": "100-200 Lac",
+      "mae_cr": 0.186,
+      "mape": 0.131,
+      "n": 160
+    },
+    {
+      "property_type": "flat",
+      "price_band": "200-300 Lac",
+      "mae_cr": 0.2159,
+      "mape": 0.0909,
+      "n": 62
+    },
+    {
+      "property_type": "flat",
+      "price_band": "300-500 Lac",
+      "mae_cr": 0.686,
+      "mape": 0.1874,
+      "n": 28
+    },
+    {
+      "property_type": "flat",
+      "price_band": "500 Lac+",
+      "mae_cr": 1.5705,
+      "mape": 0.234,
+      "n": 15
+    },
+    {
+      "property_type": "flat",
+      "price_band": "Under 100 Lac",
+      "mae_cr": 0.1222,
+      "mape": 0.2372,
+      "n": 113
+    },
+    {
+      "property_type": "house",
+      "price_band": "100-200 Lac",
+      "mae_cr": 1.0018,
+      "mape": 0.8562,
+      "n": 12
+    },
+    {
+      "property_type": "house",
+      "price_band": "200-300 Lac",
+      "mae_cr": 0.6688,
+      "mape": 0.2827,
+      "n": 10
+    },
+    {
+      "property_type": "house",
+      "price_band": "300-500 Lac",
+      "mae_cr": 0.9472,
+      "mape": 0.2445,
+      "n": 24
+    },
+    {
+      "property_type": "house",
+      "price_band": "500 Lac+",
+      "mae_cr": 2.3878,
+      "mape": 0.2413,
+      "n": 49
+    },
+    {
+      "property_type": "house",
+      "price_band": "Under 100 Lac",
+      "mae_cr": 0.2863,
+      "mape": 0.5282,
+      "n": 23
+    },
+    {
+      "property_type": "plot",
+      "price_band": "100-200 Lac",
+      "mae_cr": 0.3407,
+      "mape": 0.2414,
+      "n": 56
+    },
+    {
+      "property_type": "plot",
+      "price_band": "200-300 Lac",
+      "mae_cr": 0.5995,
+      "mape": 0.2496,
+      "n": 41
+    },
+    {
+      "property_type": "plot",
+      "price_band": "300-500 Lac",
+      "mae_cr": 0.6356,
+      "mape": 0.1645,
+      "n": 72
+    },
+    {
+      "property_type": "plot",
+      "price_band": "500 Lac+",
+      "mae_cr": 1.5205,
+      "mape": 0.1536,
+      "n": 101
+    },
+    {
+      "property_type": "plot",
+      "price_band": "Under 100 Lac",
+      "mae_cr": 0.5003,
+      "mape": 1.8711,
+      "n": 36
+    }
+  ]
 }

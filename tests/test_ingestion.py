@@ -1,5 +1,6 @@
 import pandas as pd
 import pytest
+
 from src.data.dataingetion import load_raw
 
 SRC = [{'file': 'f.csv', 'property_type': 'flat'}, {'file': 'h.csv', 'property_type': 'house'}]
