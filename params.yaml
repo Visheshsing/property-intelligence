@@ -5,6 +5,9 @@ data:
   sources:
     - {file: "flats - flats.csv", property_type: flat}
     - {file: "independent-house - independent-house.csv", property_type: house}
+    - {file: "residential-land - residential-land.csv", property_type: plot}
+  # New-launch projects: price range per BHK. Shown as "New launches"; never used to train the model.
+  projects_file: "real_estate_data - real_estate_data.csv"
 
 split:
   test_size: 0.15
