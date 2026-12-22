@@ -1,5 +1,7 @@
+import numpy as np
 import pandas as pd
-from src.recommend import recommend
+import pytest
+from src.recommend import deal_label, recommend
 
 
 def _listings():
@@ -20,9 +22,31 @@ def test_same_bhk_and_sector_ranked_first():
     assert "same sector" in out.loc[0, "reason"]
 
 
-def test_budget_too_low_returns_closest_flagged():
+def test_budget_too_low_still_returns_flagged_options():
     out = recommend(_listings(), budget_cr=0.5, bhk=3, top_n=2)
-    assert len(out) == 2 and not out["within_budget"].any() and out["price_cr"].iloc[0] == 1.2
+    assert len(out) == 2 and not out["within_budget"].any()
+    assert out["reason"].str.contains("above your budget").all()
+
+
+def test_impossible_budget_ranks_best_fit_above_cheaper_bad_fit():
+    listings = pd.DataFrame({"sector": ["sector 1", "sector 1"], "bedrooms": [1, 3], "area_sqft": [500, 1500],
+                             "price_cr": [0.9, 1.1]})
+    out = recommend(listings, budget_cr=0.3, bhk=3, area_sqft=1500, top_n=2)
+    assert out.loc[0, "bedrooms"] == 3 and out.loc[0, "price_cr"] == 1.1
+
+
+@pytest.mark.parametrize("asking,fair,label", [(0.85, 1.0, "Good deal"), (1.0, 1.0, "Fair price"),
+                                               (1.2, 1.0, "Above market"), (1.0, np.nan, ""), (1.0, 0.0, "")])
+def test_deal_label(asking, fair, label):
+    assert deal_label(asking, fair) == label
+
+
+def test_recommend_adds_deal_label_when_fair_prices_given():
+    listings = _listings()
+    fair = pd.Series([2.5, 1.95, 1.8, 1.2, 3.5], index=listings.index)
+    out = recommend(listings, 2.0, 3, 1500, "sector 56", top_n=5, fair_price=fair)
+    row = out[out["price_cr"] == 1.9].iloc[0]
+    assert row["deal_label"] == "Good deal" and row["fair_price_cr"] == 2.5
 
 
 def test_empty_listings_safe_and_top_n_respected():
