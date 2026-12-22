@@ -14,7 +14,7 @@ def test_no_selection_means_no_filter():
 
 
 def test_filters_combine():
-    out = filter_listings(_df(), cities=["a"], property_type="Flat", bhks=["3"], bands=["1-2 Cr"])
+    out = filter_listings(_df(), cities=["a"], property_type="Flat", bhks=["3"], bands=["100-200 Lac"])
     assert list(out["price_cr"]) == [1.5]
 
 
@@ -23,7 +23,7 @@ def test_six_plus_bhk_includes_larger():
 
 
 def test_empty_result_is_safe():
-    out = filter_listings(_df(), bands=["Under 1 Cr"], property_type="House")
+    out = filter_listings(_df(), bands=["Under 100 Lac"], property_type="House")
     assert out.empty and summarize(out)["listings"] == 0 and summarize(out)["median_price_cr"] is None
     assert sector_table(out).empty
 

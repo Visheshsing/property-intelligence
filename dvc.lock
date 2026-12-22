@@ -218,8 +218,8 @@ stages:
       size: 2763223
     - path: src/analytics.py
       hash: md5
-      md5: 169bee2f280e2e74cd04ea79e8b1c409
-      size: 4292
+      md5: e52f0a3bbdf160674ae814d4e50b9353
+      size: 4454
     - path: src/models/builders.py
       hash: md5
       md5: c2f4e8a3e038a1c65c82f1f960911585
@@ -244,13 +244,13 @@ stages:
     outs:
     - path: metrics.json
       hash: md5
-      md5: 6e7f5a3834bcd7e072d5671f24089bbb
-      size: 3281
+      md5: d34845cc5596f6d71998dc8f84567bfc
+      size: 3344
     - path: models/best_model.joblib
       hash: md5
       md5: 78345ac39969b3fb18d3f7469302857e
       size: 2763223
     - path: reports/model_card.json
       hash: md5
-      md5: a448209c19df47bbd9e55ddbd3ec4f3c
+      md5: d296a53d7b8d81bebc9095d2d972271d
       size: 1244

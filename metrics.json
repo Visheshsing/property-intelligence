@@ -41,105 +41,105 @@
   "segments": [
     {
       "property_type": "flat",
-      "price_band": "1-2 Cr",
+      "price_band": "100-200 Lac",
       "mae_cr": 0.186,
       "mape": 0.131,
       "n": 160
     },
     {
       "property_type": "flat",
-      "price_band": "2-3 Cr",
+      "price_band": "200-300 Lac",
       "mae_cr": 0.2159,
       "mape": 0.0909,
       "n": 62
     },
     {
       "property_type": "flat",
-      "price_band": "3-5 Cr",
+      "price_band": "300-500 Lac",
       "mae_cr": 0.686,
       "mape": 0.1874,
       "n": 28
     },
     {
       "property_type": "flat",
-      "price_band": "5 Cr+",
+      "price_band": "500 Lac+",
       "mae_cr": 1.5705,
       "mape": 0.234,
       "n": 15
     },
     {
       "property_type": "flat",
-      "price_band": "Under 1 Cr",
+      "price_band": "Under 100 Lac",
       "mae_cr": 0.1222,
       "mape": 0.2372,
       "n": 113
     },
     {
       "property_type": "house",
-      "price_band": "1-2 Cr",
+      "price_band": "100-200 Lac",
       "mae_cr": 1.0018,
       "mape": 0.8562,
       "n": 12
     },
     {
       "property_type": "house",
-      "price_band": "2-3 Cr",
+      "price_band": "200-300 Lac",
       "mae_cr": 0.6688,
       "mape": 0.2827,
       "n": 10
     },
     {
       "property_type": "house",
-      "price_band": "3-5 Cr",
+      "price_band": "300-500 Lac",
       "mae_cr": 0.9472,
       "mape": 0.2445,
       "n": 24
     },
     {
       "property_type": "house",
-      "price_band": "5 Cr+",
+      "price_band": "500 Lac+",
       "mae_cr": 2.3878,
       "mape": 0.2413,
       "n": 49
     },
     {
       "property_type": "house",
-      "price_band": "Under 1 Cr",
+      "price_band": "Under 100 Lac",
       "mae_cr": 0.2863,
       "mape": 0.5282,
       "n": 23
     },
     {
       "property_type": "plot",
-      "price_band": "1-2 Cr",
+      "price_band": "100-200 Lac",
       "mae_cr": 0.3407,
       "mape": 0.2414,
       "n": 56
     },
     {
       "property_type": "plot",
-      "price_band": "2-3 Cr",
+      "price_band": "200-300 Lac",
       "mae_cr": 0.5995,
       "mape": 0.2496,
       "n": 41
     },
     {
       "property_type": "plot",
-      "price_band": "3-5 Cr",
+      "price_band": "300-500 Lac",
       "mae_cr": 0.6356,
       "mape": 0.1645,
       "n": 72
     },
     {
       "property_type": "plot",
-      "price_band": "5 Cr+",
+      "price_band": "500 Lac+",
       "mae_cr": 1.5205,
       "mape": 0.1536,
       "n": 101
     },
     {
       "property_type": "plot",
-      "price_band": "Under 1 Cr",
+      "price_band": "Under 100 Lac",
       "mae_cr": 0.5003,
       "mape": 1.8711,
       "n": 36

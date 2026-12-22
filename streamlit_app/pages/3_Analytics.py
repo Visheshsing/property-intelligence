@@ -19,6 +19,7 @@ from src.analytics import (
     type_takeaway,
     value_sectors,
 )
+from src.money import fmt_lac
 from streamlit_app.ui import hero, takeaway
 
 setup("Market insights", "📊")
@@ -61,9 +62,9 @@ clicked: list[str] = []
 if table.empty:
     st.info("Too few listings per area to compare with these filters (an area needs at least 5 listings).")
 else:
-    fig = px.bar(table.iloc[::-1], x="median_price_per_sqft", y="sector", orientation="h", custom_data=["median_price_cr", "listings"],
+    fig = px.bar(table.assign(median_price_lac=table["median_price_cr"] * 100).iloc[::-1], x="median_price_per_sqft", y="sector", orientation="h", custom_data=["median_price_lac", "listings"],
                  labels={"median_price_per_sqft": "Typical price per sq ft (₹)", "sector": ""})
-    fig.update_traces(hovertemplate="<b>%{y}</b><br>₹%{x:,.0f} per sq ft<br>typical price ₹%{customdata[0]:.2f} Cr<br>%{customdata[1]} listings<extra></extra>")
+    fig.update_traces(hovertemplate="<b>%{y}</b><br>₹%{x:,.0f} per sq ft<br>typical price ₹%{customdata[0]:,.0f} Lac<br>%{customdata[1]} listings<extra></extra>")
     fig.update_layout(height=520, margin=dict(l=0, r=0, t=10, b=0), clickmode="event+select")
     event = st.plotly_chart(fig, on_select="rerun", selection_mode="points", width="stretch", key=f"sector_chart{n}")
     clicked = [p["y"] for p in event.selection.points] if event and event.selection else []
@@ -77,16 +78,16 @@ with cards:
     s = summarize(f)
     c1, c2, c3, c4 = st.columns(4)
     c1.metric("Listings", f"{s['listings']:,}")
-    c2.metric("Typical price", f"₹ {s['median_price_cr']:.2f} Cr", help="The middle price: half of the listings cost less, half cost more.")
+    c2.metric("Typical price", fmt_lac(s["median_price_cr"]), help="The middle price: half of the listings cost less, half cost more.")
     c3.metric("Typical price per sq ft", f"₹ {s['median_price_per_sqft']:,.0f}")
     c4.metric("Typical size", f"{s['median_area_sqft']:,.0f} sq ft")
 
 # ---------------- 2. BHK ----------------
 st.header("2. What does each BHK size cost?")
 takeaway(bhk_takeaway(f))
-by_bhk = f[f["bedrooms"] <= 6].groupby(["bedrooms", "property_type"])["price_cr"].median().reset_index()
+by_bhk = f[f["bedrooms"] <= 6].groupby(["bedrooms", "property_type"])["price_cr"].median().mul(100).reset_index()
 fig2 = px.bar(by_bhk, x="bedrooms", y="price_cr", color="property_type", barmode="group",
-              labels={"bedrooms": "BHK (bedrooms)", "price_cr": "Typical price (₹ Cr)", "property_type": "Type"})
+              labels={"bedrooms": "BHK (bedrooms)", "price_cr": "Typical price (₹ Lac)", "property_type": "Type"})
 fig2.update_layout(height=380, margin=dict(l=0, r=0, t=10, b=0))
 st.plotly_chart(fig2, width="stretch")
 
@@ -113,7 +114,7 @@ else:
 
 st.header("5. Flats, houses and plots compared")
 takeaway(type_takeaway(f))
-cmp = f.groupby("property_type").agg(Listings=("price_cr", "size"), Typical_price_Cr=("price_cr", "median"),
+cmp = f.groupby("property_type").agg(Listings=("price_cr", "size"), Typical_price_Lac=("price_cr", lambda s: s.median() * 100),
                                       Typical_price_per_sqft=("price_per_sqft", "median"), Typical_size_sqft=("area_sqft", "median")).round(1)
 cmp.index = cmp.index.str.title()
 st.dataframe(cmp.rename(columns=lambda c: c.replace("_", " ")), width="stretch")
@@ -122,8 +123,8 @@ st.dataframe(cmp.rename(columns=lambda c: c.replace("_", " ")), width="stretch")
 st.header("6. The listings behind these numbers")
 st.caption("Click a column heading to sort. Click 'open' to see the listing on 99acres.")
 cols = ["city", "sector", "property_type", "bedrooms", "area_sqft", "price_cr", "price_per_sqft", "age", "link"]
-st.dataframe(f[cols].sort_values("price_cr").rename(columns={"city": "City", "sector": "Area", "property_type": "Type", "bedrooms": "BHK",
-             "area_sqft": "Size (sq ft)", "price_cr": "Price (Cr)", "price_per_sqft": "Price per sq ft", "age": "Age", "link": "Listing"}),
+st.dataframe(f[cols].sort_values("price_cr").assign(price_cr=lambda d: d["price_cr"] * 100).rename(columns={"city": "City", "sector": "Area", "property_type": "Type", "bedrooms": "BHK",
+             "area_sqft": "Size (sq ft)", "price_cr": "Price (Lac)", "price_per_sqft": "Price per sq ft", "age": "Age", "link": "Listing"}),
              hide_index=True, width="stretch", height=380,
              column_config={"Listing": st.column_config.LinkColumn(display_text="open"), "Size (sq ft)": st.column_config.NumberColumn(format="%d"),
-                            "Price per sq ft": st.column_config.NumberColumn(format="%d"), "Price (Cr)": st.column_config.NumberColumn(format="%.2f")})
+                            "Price per sq ft": st.column_config.NumberColumn(format="%d"), "Price (Lac)": st.column_config.NumberColumn(format="%.0f")})

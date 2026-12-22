@@ -7,6 +7,7 @@ import streamlit as st
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from common import listing_fair_prices, load_listings, load_metrics, load_model, sector_options, setup
 
+from src.money import cr_to_lac, fmt_lac, lac_to_cr
 from src.nearby import nearby_estimates
 from src.predict import AGES, FACINGS, FURNISH_LEVELS, budget_message, estimate
 from src.recommend import recommend
@@ -33,7 +34,8 @@ with st.container(border=True):
     busiest = next((x for x in busiest.index if x in sectors), sectors[0])  # default to the area with the most listings
     sector = f3.selectbox("Area / sector", sectors, index=sectors.index(busiest), key="sector")
     area = f4.number_input("Area (sq ft)", 100, 200000, 1500 if ptype != "plot" else 2000, step=50, key="area")
-    budget = f5.number_input("Your budget (₹ Cr)", 0.1, 500.0, 2.0, step=0.1, key="budget")
+    budget_lac = f5.number_input("Your budget (₹ Lac)", 10, 50000, 200, step=10, key="budget")
+    budget = lac_to_cr(budget_lac)
     bhk = None
     if ptype != "plot":
         bhk = st.select_slider("Bedrooms (BHK)", options=[1, 2, 3, 4, 5, 6], value=3, key="bhk")
@@ -75,8 +77,8 @@ st.markdown("**2. Your estimate**")
 left, right = st.columns([1, 1.2])
 with left:
     with st.container(border=True):
-        st.markdown(f'<div class="price">₹ {est.price_cr:.2f} Cr</div>', unsafe_allow_html=True)
-        st.markdown(f"Likely range: **₹ {est.low_cr:.2f} – {est.high_cr:.2f} Cr**")
+        st.markdown(f'<div class="price">{fmt_lac(est.price_cr)}</div>', unsafe_allow_html=True)
+        st.markdown(f"Likely range: **₹ {cr_to_lac(est.low_cr):,.0f} – {cr_to_lac(est.high_cr):,.0f} Lac**")
         st.caption(f"About {metrics['conformal']['coverage']:.0%} of similar listings the model had not seen fell inside a range like this.")
         st.info(budget_message(budget, est.price_cr))
         for warning in est.warnings:
@@ -89,17 +91,17 @@ with right:
     if est.drivers:
         rows = est.drivers[::-1]
         fig = go.Figure(go.Bar(
-            x=[d["effect_cr"] for d in rows], y=[d["label"] for d in rows], orientation="h",
+            x=[cr_to_lac(d["effect_cr"]) for d in rows], y=[d["label"] for d in rows], orientation="h",
             marker_color=[GOOD if d["direction"] == "up" else BAD for d in rows],
-            text=[f"{'+' if d['effect_cr'] > 0 else '−'}₹{abs(d['effect_cr']):.2f} Cr" for d in rows], textposition="outside",
+            text=[f"{'+' if d['effect_cr'] > 0 else '−'}₹{cr_to_lac(abs(d['effect_cr'])):,.0f} Lac" for d in rows], textposition="outside",
             hovertemplate="%{y}: %{text}<extra></extra>"))
-        fig.update_layout(height=260, margin=dict(l=0, r=40, t=5, b=0), xaxis_title="Effect on the price (₹ Cr)", yaxis_title="",
+        fig.update_layout(height=260, margin=dict(l=0, r=40, t=5, b=0), xaxis_title="Effect on the price (₹ Lac)", yaxis_title="",
                           plot_bgcolor="white")
         fig.add_vline(x=0, line_color="#9CA3AF")
         st.plotly_chart(fig, width="stretch")
         top = est.drivers[0]
         takeaway(f"{top['label']} is the biggest factor here: it {'adds about' if top['direction'] == 'up' else 'takes off about'} "
-                 f"₹{abs(top['effect_cr']):.2f} Cr compared with a typical property.")
+                 f"{fmt_lac(abs(top['effect_cr']))} compared with a typical property.")
 
 st.markdown("**3. Nearby areas** (same property, same size)")
 nearby = nearby_estimates(model, listings, inputs, est.price_cr)
@@ -109,9 +111,9 @@ else:
     cheaper = nearby.loc[nearby["diff_pct"].idxmin()]
     if cheaper["diff_pct"] < -3:
         takeaway(f"{cheaper['sector'].title()} is about {abs(cheaper['diff_pct']):.0f}% cheaper for the same property.")
-    st.dataframe(nearby.rename(columns={"sector": "Area", "price_cr": "Estimated price (Cr)", "diff_pct": "Compared with your area (%)",
+    st.dataframe(nearby.assign(price_cr=lambda d: cr_to_lac(d["price_cr"])).rename(columns={"sector": "Area", "price_cr": "Estimated price (Lac)", "diff_pct": "Compared with your area (%)",
                                         "listings": "Listings"}), hide_index=True, width="stretch",
-                 column_config={"Estimated price (Cr)": st.column_config.NumberColumn(format="%.2f"),
+                 column_config={"Estimated price (Lac)": st.column_config.NumberColumn(format="%.0f"),
                                 "Compared with your area (%)": st.column_config.NumberColumn(format="%+.0f%%")})
     st.caption("Nearby means a close sector number. It is not exact distance.")
 
@@ -124,10 +126,10 @@ else:
     if not recs["within_budget"].any():
         st.warning("Nothing fits this budget right now. These are the closest matches, shown above your budget.")
     recs["Deal"] = recs["deal_label"].map(deal_badge)
-    view = recs[["sector", "bedrooms", "area_sqft", "price_cr", "Deal", "reason", "link"]].rename(columns={
-        "sector": "Area", "bedrooms": "BHK", "area_sqft": "Size (sq ft)", "price_cr": "Asking price (Cr)", "reason": "Why it matches",
+    view = recs.assign(price_cr=lambda d: cr_to_lac(d["price_cr"]))[["sector", "bedrooms", "area_sqft", "price_cr", "Deal", "reason", "link"]].rename(columns={
+        "sector": "Area", "bedrooms": "BHK", "area_sqft": "Size (sq ft)", "price_cr": "Asking price (Lac)", "reason": "Why it matches",
         "link": "Listing"})
     st.dataframe(view, hide_index=True, width="stretch", column_config={
         "Listing": st.column_config.LinkColumn(display_text="open"), "Size (sq ft)": st.column_config.NumberColumn(format="%d"),
-        "Asking price (Cr)": st.column_config.NumberColumn(format="%.2f"), "BHK": st.column_config.NumberColumn(format="%d")})
+        "Asking price (Lac)": st.column_config.NumberColumn(format="%.0f"), "BHK": st.column_config.NumberColumn(format="%d")})
     st.caption("🟢 Good deal = asking price at least 10% below the model's fair price. 🔴 Above market = more than 10% above it.")

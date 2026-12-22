@@ -10,6 +10,7 @@ from common import load_json, load_listings, load_metrics, load_model, setup
 
 from src.explain import global_importance
 from src.features.schema import FEATURES, add_engineered
+from src.money import fmt_lac
 from streamlit_app.ui import hero, show_cards, takeaway
 
 setup("How accurate is this?", "🔍")
@@ -24,7 +25,7 @@ cards = []
 if pct is not None and base_pct is not None:
     cards += [("Typical error", f"~{pct:.0%}", "of the asking price, on listings the model never saw"),
               ("Simple area-average guess", f"~{base_pct:.0%}", "same measure, using only the area's average price per sq ft")]
-cards += [("Average error", f"± ₹{best['test_mae_cr']:.2f} Cr", f"the simple guess averages ± ₹{base:.2f} Cr"),
+cards += [("Average error", f"± {fmt_lac(best['test_mae_cr'])}", f"the simple guess averages ± {fmt_lac(base)}"),
           ("Range reliability", f"{metrics['coverage_on_test']:.0%}", f"aimed for {metrics['conformal']['coverage']:.0%}; measured on unseen listings")]
 show_cards(cards)
 better = (1 - best["test_mae_cr"] / base) * 100
@@ -32,7 +33,7 @@ if pct is not None and base_pct is not None and pct >= base_pct - 0.005:
     takeaway(f"For a typical listing the model and a simple area-average guess are about equally close (~{pct:.0%} off). "
              f"The model does better on unusual and expensive properties (average error {better:.0f}% lower), and adds a reliable price range and the reasons behind each estimate.")
 else:
-    takeaway(f"On listings the model never saw, its estimates were off by about ₹{best['test_mae_cr']:.2f} Cr on average, versus ₹{base:.2f} Cr for a simple area-average guess.")
+    takeaway(f"On listings the model never saw, its estimates were off by about {fmt_lac(best['test_mae_cr'])} on average, versus {fmt_lac(base)} for a simple area-average guess.")
 
 st.header("What matters most for the price")
 sample = add_engineered(listings.sample(min(300, len(listings)), random_state=0))[FEATURES]
@@ -47,8 +48,9 @@ seg = pd.DataFrame(metrics.get("segments", []))
 if seg.empty:
     st.info("Detailed accuracy by property type and price band isn't available yet.")
 else:
-    seg = seg.rename(columns={"property_type": "Type", "price_band": "Price band", "mae_cr": "Typical error (Cr)", "mape": "Typical error (%)", "n": "Listings"})
+    seg = seg.rename(columns={"property_type": "Type", "price_band": "Price band", "mae_cr": "Typical error (Lac)", "mape": "Typical error (%)", "n": "Listings"})
     seg["Type"] = seg["Type"].str.title()
+    seg["Typical error (Lac)"] = (seg["Typical error (Lac)"] * 100).round(0)
     seg["Typical error (%)"] = (seg["Typical error (%)"] * 100).round(0)
     st.dataframe(seg, hide_index=True, width="stretch")
     st.caption("Expensive properties and types with fewer listings are harder to estimate.")

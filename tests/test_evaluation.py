@@ -13,7 +13,7 @@ def test_segment_metrics_one_row_per_group_and_counts_sum():
     df = pd.DataFrame({"property_type": ["flat", "flat", "house", "plot"], "price_cr": [0.8, 1.5, 4.0, 6.0]})
     out = segment_metrics(df, pd.Series([1.0, 1.5, 3.0, 6.0]).to_numpy())
     assert out["n"].sum() == 4 and len(out) == 4
-    flat_low = out[(out["property_type"] == "flat") & (out["price_band"] == "Under 1 Cr")].iloc[0]
+    flat_low = out[(out["property_type"] == "flat") & (out["price_band"] == "Under 100 Lac")].iloc[0]
     assert flat_low["mae_cr"] == pytest.approx(0.2) and flat_low["mape"] == pytest.approx(0.25)
 
 

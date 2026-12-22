@@ -65,7 +65,7 @@ def write_artifacts(root):
     X, y = make_X_and_y(df)
     (root / "models").mkdir()
     joblib.dump(build_model("lightgbm", {"n_estimators": 60, "min_child_samples": 2}).fit(X, y), root / "models" / "best_model.joblib")
-    metrics = {**METRICS, "segments": [{"property_type": "flat", "price_band": "1-2 Cr", "mae_cr": 0.3, "mape": 0.2, "n": 10}]}
+    metrics = {**METRICS, "segments": [{"property_type": "flat", "price_band": "100-200 Lac", "mae_cr": 0.3, "mape": 0.2, "n": 10}]}
     (root / "metrics.json").write_text(json.dumps(metrics), encoding="utf-8")
     (root / "reports").mkdir()
     (root / "reports" / "model_card.json").write_text(json.dumps({"limitations": ["Asking prices, not sale prices."]}), encoding="utf-8")

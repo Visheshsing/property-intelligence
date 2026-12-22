@@ -6,6 +6,7 @@ import streamlit as st
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import listing_fair_prices, load_listings, load_metrics, load_model, setup  # noqa: E402
 
+from src.money import fmt_lac
 from src.recommend import deal_label, featured_listings  # noqa: E402
 from streamlit_app.art import hero_art, property_art  # noqa: E402
 from streamlit_app.ui import hero_banner, listing_card, show_cards  # noqa: E402
@@ -20,7 +21,7 @@ chosen = st.selectbox("🔎 Search a location", sorted(areas.index), index=None,
 if chosen:
     here = df_all[df_all["sector"] == chosen]
     c1, c2, c3 = st.columns(3)
-    c1.metric("Typical price", f"₹ {here['price_cr'].median():.2f} Cr")
+    c1.metric("Typical price", fmt_lac(here["price_cr"].median()))
     c2.metric("Typical price per sq ft", f"₹ {here['price_per_sqft'].median():,.0f}")
     c3.metric("Listings", f"{len(here):,}", ", ".join(f"{n} {t}" for t, n in here["property_type"].value_counts().items()))
     if st.button(f"🔮 Estimate a price in {chosen.title()}", key="search_go", type="primary"):
@@ -36,7 +37,7 @@ best = metrics["models"][metrics["best_model"]]
 show_cards([
     ("Listings analysed", f"{len(df):,}", "flats, houses and plots"),
     ("Areas covered", f"{df['sector'].nunique():,}", f"{df['city'].nunique()} city" if df["city"].nunique() == 1 else f"{df['city'].nunique()} cities"),
-    ("Typical price error", f"~{best['test_mdape']:.0%}" if "test_mdape" in best else f"± ₹{best['test_mae_cr']:.2f} Cr",
+    ("Typical price error", f"~{best['test_mdape']:.0%}" if "test_mdape" in best else f"± {fmt_lac(best['test_mae_cr'])}",
      "of the asking price on listings the model never saw"),
     ("Range reliability", f"{metrics['coverage_on_test']:.0%}", "of unseen listings fell inside the shown range"),
 ])
@@ -54,7 +55,7 @@ else:
             beds = "" if str(r["property_type"]) == "plot" else f"{int(r['bedrooms'])} BHK · "
             card = listing_card(property_art(r["property_type"], seed=i),
                                 f"{labels.get(r['property_type'], 'Property')} in {str(r['sector']).title()}",
-                                f"₹ {r['price_cr']:.2f} Cr", f"{beds}{r['area_sqft']:,.0f} sq ft · fair price ₹{r['fair_price_cr']:.2f} Cr",
+                                fmt_lac(r["price_cr"]), f"{beds}{r['area_sqft']:,.0f} sq ft · fair price {fmt_lac(r['fair_price_cr'])}",
                                 deal_label(r["price_cr"], r["fair_price_cr"]), r["link"])
             col.markdown(card, unsafe_allow_html=True)
 

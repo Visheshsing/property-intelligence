@@ -42,6 +42,6 @@ def test_readme_numbers_match_metrics():
     metrics = json.loads((ROOT / "metrics.json").read_text(encoding="utf-8"))
     best = metrics["models"][metrics["best_model"]]
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    for needle in (f"{best['test_mdape']:.1%}", f"{best['test_mae_cr']:.2f}", f"{metrics['baseline_mae_cr']:.2f}",
+    for needle in (f"{best['test_mdape']:.1%}", f"{best['test_mae_cr'] * 100:.0f}", f"{metrics['baseline_mae_cr'] * 100:.0f}",
                    f"{metrics['coverage_on_test']:.1%}", f"{metrics['baseline_mdape']:.1%}"):
         assert needle in readme, needle

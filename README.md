@@ -22,13 +22,13 @@ The home page has a drawn banner and a catalog of featured listings; the pages s
 The budget never feeds the price model; it only filters and ranks listings.
 
 ## Results (held-out test split, `metrics.json`)
-| | Typical % error | Average error (₹ Cr) |
+| | Typical % error | Average error (₹ Lac) |
 |---|---|---|
-| **XGBoost (best by cross-validation)** | **11.9%** | **0.66** |
-| Simple baseline (area's median ₹/sq ft × size) | 11.7% | 0.74 |
+| **XGBoost (best by cross-validation)** | **11.9%** | **66** |
+| Simple baseline (area's median ₹/sq ft × size) | 11.7% | 74 |
 
 - The "likely range" covers **80.8%** of unseen listings (target 80%): split-conformal prediction, calibrated on its own split.
-- Models compared (CV error / test error, ₹ Cr): Ridge 0.99 / 0.98, LightGBM 0.69 / 0.66, **XGBoost 0.67 / 0.66**, CatBoost 0.77 / 0.71.
+- Models compared (CV error / test error, ₹ Lac): Ridge 99 / 98, LightGBM 69 / 66, **XGBoost 67 / 66**, CatBoost 77 / 71. Prices are shown in Lac (1 Cr = 100 Lac) throughout the app.
 - Honest reading: for a _typical_ listing the model is about as close as a strong area-average baseline. It is better on
   unusual and expensive properties (11% lower average error), and it adds a reliable range and the reasons behind each
   estimate. Listing prices are **asking prices**, which limits how accurate any model can be on this data.

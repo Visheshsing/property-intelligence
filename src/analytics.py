@@ -2,7 +2,9 @@
 import numpy as np
 import pandas as pd
 
-BUDGET_BANDS = {"Under 1 Cr": (0, 1), "1-2 Cr": (1, 2), "2-3 Cr": (2, 3), "3-5 Cr": (3, 5), "5 Cr+": (5, np.inf)}
+from src.money import fmt_lac
+
+BUDGET_BANDS = {"Under 100 Lac": (0, 1), "100-200 Lac": (1, 2), "200-300 Lac": (2, 3), "300-500 Lac": (3, 5), "500 Lac+": (5, np.inf)}  # bounds in Cr
 BHK_OPTIONS = ["1", "2", "3", "4", "5", "6+"]
 
 
@@ -74,7 +76,7 @@ def bhk_takeaway(df: pd.DataFrame) -> str:
     if len(med) < 2:
         return ""
     step = med.diff().dropna().mean()
-    return f"On average each extra BHK adds about ₹{step:.2f} Cr to the typical price ({int(med.index[0])} BHK ≈ ₹{med.iloc[0]:.2f} Cr, {int(med.index[-1])} BHK ≈ ₹{med.iloc[-1]:.2f} Cr)."
+    return f"On average each extra BHK adds about {fmt_lac(step)} to the typical price ({int(med.index[0])} BHK ≈ {fmt_lac(med.iloc[0])}, {int(med.index[-1])} BHK ≈ {fmt_lac(med.iloc[-1])})."
 
 
 def age_takeaway(df: pd.DataFrame) -> str:
