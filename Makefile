@@ -14,7 +14,7 @@ api:
 	$(PY) -m uvicorn api.main:app --reload
 
 mlflow-ui:
-	$(PY) -m mlflow ui --backend-store-uri ./mlruns
+	$(PY) -m mlflow ui --backend-store-uri sqlite:///mlflow.db
 
 test:
 	$(PY) -m pytest -q

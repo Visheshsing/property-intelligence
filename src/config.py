@@ -33,8 +33,8 @@ class SplitCfg(BaseModel):
 
 
 class TuningCfg(BaseModel):
-    n_trials: int = Field(40, ge=1)
-    cv_folds: int = Field(5, ge=2)
+    n_trials: int = Field(30, ge=1)
+    cv_folds: int = Field(3, ge=2)
     seed: int = 42
 
 

@@ -6,8 +6,8 @@ from src.config import Config, load_config
 
 def test_defaults_from_params_yaml():
     cfg = load_config()
-    assert cfg.tuning.n_trials == 40
-    assert cfg.tuning.cv_folds == 5
+    assert cfg.tuning.n_trials == 30
+    assert cfg.tuning.cv_folds == 3
     assert cfg.split.test_size == 0.15 and cfg.split.calib_size == 0.15
     assert cfg.models == ["ridge", "lightgbm", "xgboost", "catboost"]
     assert cfg.conformal.coverage == 0.8
