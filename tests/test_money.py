@@ -9,13 +9,13 @@ def test_conversions_round_trip():
     assert lac_to_cr(cr_to_lac(3.3)) == pytest.approx(3.3)
 
 
-@pytest.mark.parametrize("cr,text", [(1.78, "₹ 178 Lac"), (0.455, "₹ 46 Lac"), (12.5, "₹ 1,250 Lac"), (0.05, "₹ 5 Lac")])
-def test_fmt_lac(cr, text):
+@pytest.mark.parametrize("cr,text", [(1.78, "₹ 1.78 Cr"), (0.455, "₹ 46 Lac"), (12.5, "₹ 12.5 Cr"), (0.05, "₹ 5 Lac"), (1.0, "₹ 1 Cr"), (0.999, "₹ 1 Cr"), (2.0, "₹ 2 Cr")])
+def test_fmt_switches_to_crore_at_100_lac(cr, text):
     assert fmt_lac(cr) == text
 
 
 def test_fmt_lac_decimals_and_missing():
-    assert fmt_lac(1.784, decimals=1) == "₹ 178.4 Lac"
+    assert fmt_lac(0.784, decimals=1) == "₹ 78.4 Lac"
     assert fmt_lac(float("nan")) == "–" and fmt_lac(None) == "–"
 
 

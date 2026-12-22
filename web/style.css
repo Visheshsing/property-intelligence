@@ -65,3 +65,4 @@ td.num,th.num{text-align:right}.up{color:var(--bad)}.down{color:var(--good)}
 .place{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
 .place b{display:block;margin-bottom:4px}.place ul{margin:0;padding-left:18px;color:var(--muted);font-size:.92rem}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.chip{background:#EEF2FF;color:var(--brand-dark);border-radius:999px;padding:3px 10px;font-size:.82rem}
+.dist{font-size:.85rem;white-space:nowrap}.dist b{color:var(--brand-dark)}

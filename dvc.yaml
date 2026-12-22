@@ -43,8 +43,13 @@ stages:
       - src/landmarks.py
       - data/raw
       - data/cleaned
+      - data/external
+    params:
+      - data.projects_file
     outs:
       - reports/landmarks.json:
+          cache: false
+      - reports/project_distances.json:
           cache: false
 
   features:

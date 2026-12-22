@@ -3,7 +3,9 @@ const $app = document.getElementById("app");
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
 const cap = s => String(s).replace(/\b\w/g, c => c.toUpperCase());
 const title = s => esc(String(s).replace(/\b\w/g, c => c.toUpperCase()));
-const lac = v => v == null ? "–" : `₹ ${Math.round(v).toLocaleString("en-IN")} Lac`;
+// 100 Lac reads as 1 Cr: below 100 Lac show Lac, from 100 Lac up show Cr (up to 2 decimals)
+const money = v => { const r = Math.round(v); return r < 100 ? `${r} Lac` : `${+(v / 100).toFixed(2)} Cr`; };
+const lac = v => v == null ? "–" : `₹ ${money(v)}`;
 const num = v => Math.round(v).toLocaleString("en-IN");
 const cache = {};
 
@@ -40,6 +42,8 @@ function places(l, sector) {
   return `<div class="places">${e.map(([k, v]) => `<div class="place"><b>${ICONS[k] || "📍"} ${esc(k)}</b><ul>${v.map(p => `<li>${esc(p)}</li>`).join("")}</ul></div>`).join("")}</div>
     <p class="sub">Places sellers list as nearby. Distances aren't in the data.</p>`;
 }
+
+const near = d => Object.entries(d || {}).map(([k, v]) => `<div class="dist">${ICONS[k] || "📍"} ${esc(v.place)} <b>${esc(v.distance)}</b></div>`).join("") || "–";
 
 /* ---------- Home ---------- */
 async function home() {
@@ -111,7 +115,7 @@ async function estimate() {
     <label class="f">Property type<select id="ptype">${opt(o.property_types, "flat")}</select></label>
     <label class="f">Area / sector<select id="sector"></select></label>
     <label class="f">Area (sq ft)<input id="area" type="number" min="100" max="200000" step="50" value="1500"></label>
-    <label class="f">Your budget (₹ Lac)<input id="budget" type="number" min="10" max="50000" step="10" value="200"></label>
+    <label class="f">Your budget (₹ Lac, 100 = 1 Cr)<input id="budget" type="number" min="10" max="50000" step="10" value="200"></label>
     <label class="f" id="bhkw">Bedrooms (BHK)<select id="bhk">${opt([1, 2, 3, 4, 5, 6], 3, v => v)}</select></label></div>
     <details><summary>More options (optional)</summary><div class="filters" id="more" style="margin-top:12px"></div></details>
     <p><button type="submit">🔮 Predict price</button></p></form><div id="out">${empty("Choose your filters above, then click <b>Predict price</b>.")}</div>`;
@@ -160,7 +164,7 @@ function renderEstimate(r, b) {
     <div class="card"><div class="big">${lac(r.price_lac)}</div><p>Likely range: <b>${lac(r.low_lac)} – ${lac(r.high_lac).replace("₹ ", "")}</b></p>
       <p class="sub">About ${Math.round(r.coverage * 100)}% of similar listings the model had not seen fell inside a range like this.</p>
       <div class="note">${esc(r.budget_message)}</div>${r.warnings.map(w => `<div class="note warn">${esc(w)}</div>`).join("")}</div>
-    <div class="card"><b>What drives this estimate</b>${bars(r.drivers, d => d.label, d => d.effect_lac, d => `${d.effect_lac > 0 ? "+" : "−"}${num(Math.abs(d.effect_lac))} Lac`, d => d.direction === "up" ? "pos" : "neg")}
+    <div class="card"><b>What drives this estimate</b>${bars(r.drivers, d => d.label, d => d.effect_lac, d => `${d.effect_lac > 0 ? "+" : "−"}${money(Math.abs(d.effect_lac))}`, d => d.direction === "up" ? "pos" : "neg")}
       ${top ? `<div class="note">${esc(top.label)} is the biggest factor here: it ${top.direction === "up" ? "adds about" : "takes off about"} ${lac(Math.abs(top.effect_lac))} compared with a typical property.</div>` : ""}</div></div>
     <h2>3. Nearby landmarks <small>(metro, railway, airport and more)</small></h2>${places(r.landmarks, b.sector)}
     <h2>4. Nearby areas <small>(same property, same size)</small></h2>${near}
@@ -178,7 +182,7 @@ async function listings() {
     <label class="f">City<select id="city">${opt(o.cities, o.cities[0])}</select></label>
     <label class="f">Property type<select id="ptype">${opt(o.property_types, "flat")}</select></label>
     <label class="f">Area / sector<select id="sector"></select></label>
-    <label class="f">Budget (₹ Lac)<input id="budget" type="number" min="10" max="100000" step="10" value="200"></label>
+    <label class="f">Budget (₹ Lac, 100 = 1 Cr)<input id="budget" type="number" min="10" max="100000" step="10" value="200"></label>
     <label class="f">BHK<select id="bhk">${opt([1, 2, 3, 4, 5, 6], 3, v => v)}</select></label>
     <label class="f check"><input id="nearby" type="checkbox"> Nearby areas only</label>
     <button type="submit">Show listings</button></div></form><div id="out"></div>`;
@@ -195,8 +199,8 @@ async function listings() {
       $("out").innerHTML = `<div class="tabs"><button type="button" class="on" data-t="l">Listings (${r.listings.length})</button><button type="button" data-t="n">New launches (${r.launches.length})</button></div>
         <div id="tl">${r.nothing_in_budget ? `<div class="note warn">Nothing fits this budget right now. These are the closest matches, shown above your budget.</div>` : ""}
         <div class="grid g3">${r.listings.map(listingCard).join("") || empty("No listings found for these filters.")}</div></div>
-        <div id="tn" hidden>${r.launches.length ? `<table><tr><th>Project</th><th>Area</th><th>BHK</th><th class="num">Price range</th><th>Fit</th><th></th></tr>
-        ${r.launches.map(l => `<tr><td>${esc(l.project)}</td><td>${title(l.sector || "")}</td><td>${l.bhk}</td><td class="num">${lac(l.min_lac)} – ${lac(l.max_lac).replace("₹ ", "")}</td><td>${esc(l.fit)}</td><td>${l.link ? `<a href="${esc(l.link)}" target="_blank" rel="noopener">open</a>` : ""}</td></tr>`).join("")}</table>` : empty("No new launches match this budget and BHK.")}</div>`;
+        <div id="tn" hidden>${r.launches.length ? `<table><tr><th>Project</th><th>Area</th><th>BHK</th><th class="num">Price range</th><th>Fit</th><th>Nearest places</th><th></th></tr>
+        ${r.launches.map(l => `<tr><td>${esc(l.project)}</td><td>${title(l.sector || "")}</td><td>${l.bhk}</td><td class="num">${lac(l.min_lac)} – ${lac(l.max_lac).replace("₹ ", "")}</td><td>${esc(l.fit)}</td><td>${near(l.distances)}</td><td>${l.link ? `<a href="${esc(l.link)}" target="_blank" rel="noopener">open</a>` : ""}</td></tr>`).join("")}</table>` : empty("No new launches match this budget and BHK.")}</div>`;
       $("out").querySelectorAll(".tabs button").forEach(b => b.onclick = () => {
         $("out").querySelectorAll(".tabs button").forEach(x => x.classList.toggle("on", x === b));
         $("tl").hidden = b.dataset.t !== "l"; $("tn").hidden = b.dataset.t !== "n";
@@ -234,8 +238,8 @@ async function modelPage() {
     ["Average error", "± " + lac(m.mae_lac), `the simple guess averages ± ${lac(m.baseline_mae_lac)}`], ["Range reliability", Math.round(m.coverage * 100) + "%", `aimed for ${Math.round(m.coverage_target * 100)}%; measured on unseen listings`]]
     .map(([l, v, t]) => `<div class="card stat-card"><div class="l">${l}</div><div class="v">${v}</div><div class="d">${t}</div></div>`).join("")}</div>
   <h2>What matters most for the price</h2><div class="card">${bars(m.importance, r => r.label, r => r.importance, r => "")}</div>
-  <h2>Where is it more or less accurate?</h2>${m.segments.length ? `<table><tr><th>Type</th><th>Price band</th><th class="num">Typical error (Lac)</th><th class="num">Typical error (%)</th><th class="num">Listings</th></tr>
-    ${m.segments.map(s => `<tr><td>${title(s.type)}</td><td>${esc(s.band)}</td><td class="num">${num(s.mae_lac)}</td><td class="num">${Math.round(s.mape * 100)}%</td><td class="num">${s.n}</td></tr>`).join("")}</table>` : empty("Detailed accuracy isn't available yet.")}
+  <h2>Where is it more or less accurate?</h2>${m.segments.length ? `<table><tr><th>Type</th><th>Price band</th><th class="num">Typical error</th><th class="num">Typical error (%)</th><th class="num">Listings</th></tr>
+    ${m.segments.map(s => `<tr><td>${title(s.type)}</td><td>${esc(s.band)}</td><td class="num">${lac(s.mae_lac)}</td><td class="num">${Math.round(s.mape * 100)}%</td><td class="num">${s.n}</td></tr>`).join("")}</table>` : empty("Detailed accuracy isn't available yet.")}
   <h2>About the data</h2><div class="card"><ul><li><b>${num(m.data.listings)}</b> cleaned listings</li><li><b>${num(m.data.train)}</b> used to train, <b>${num(m.data.calibration)}</b> to calibrate the range, <b>${num(m.data.test)}</b> kept aside to test</li>
     ${m.data.missing.length ? `<li>Most-often-missing details: ${m.data.missing.map(x => `${esc(x.column.replace(/_/g, " "))} (${Math.round(x.pct)}%)`).join(", ")}</li>` : ""}</ul></div>
   <h2>Things to keep in mind</h2><div class="card"><ul>${m.limitations.map(l => `<li>${esc(l)}</li>`).join("")}</ul></div>`;

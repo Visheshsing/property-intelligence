@@ -1,0 +1,5160 @@
+{
+ "Smartworld One DXP": {
+  "Metro": {
+   "place": "Dwarka Sector 21, Metro Station",
+   "distance": "7.2 km"
+  },
+  "Railway": {
+   "place": "Palam Vihar Halt",
+   "distance": "2.5 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "14.7 km"
+  },
+  "Mall": {
+   "place": "Pacific D21 Mall",
+   "distance": "7.4 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "3.1 km"
+  },
+  "College": {
+   "place": "The NorthCap University",
+   "distance": "5.4 km"
+  },
+  "Leisure": {
+   "place": "Hamoni Golf Camp",
+   "distance": "6.2 km"
+  }
+ },
+ "M3M Crown": {
+  "Metro": {
+   "place": "Dwarka Sector 21 Metro Station",
+   "distance": "8.1 km"
+  },
+  "Railway": {
+   "place": "Palam Vihar Halt Railway Station",
+   "distance": "1.2 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "14.1 km"
+  },
+  "Mall": {
+   "place": "Pacific D21 Mall",
+   "distance": "8.2 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital, Palam Vihar",
+   "distance": "1.4 km"
+  },
+  "College": {
+   "place": "The NorthCap University",
+   "distance": "4.4 km"
+  },
+  "Leisure": {
+   "place": "Hamoni Golf Camp",
+   "distance": "5 km"
+  }
+ },
+ "Adani Brahma Samsara Vilasa": {
+  "Metro": {
+   "place": "Rapid Metro Station Sector 56",
+   "distance": "3.8 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "21.1 km"
+  },
+  "Mall": {
+   "place": "Paras Trinity Mall Sector 63",
+   "distance": "3.5 km"
+  },
+  "Hospital": {
+   "place": "CK Birla Hospital",
+   "distance": "2.5 km"
+  },
+  "School": {
+   "place": "Heritage Xperiential Learning School",
+   "distance": "2 km"
+  },
+  "Leisure": {
+   "place": "TERI Golf Course",
+   "distance": "8.7 km"
+  }
+ },
+ "Sobha City": {
+  "Airport": {
+   "place": "IGI Airport",
+   "distance": "19.3 km"
+  },
+  "Hospital": {
+   "place": "Rions Hospital",
+   "distance": "5.6 km"
+  },
+  "School": {
+   "place": "The Shikshiyan School",
+   "distance": "2.9 km"
+  },
+  "College": {
+   "place": "The NorthCap University",
+   "distance": "9.2 km"
+  },
+  "Leisure": {
+   "place": "BSF Golf Course",
+   "distance": "4.7 km"
+  }
+ },
+ "Signature Global City 93": {
+  "Airport": {
+   "place": "IGI Airport",
+   "distance": "31 km"
+  },
+  "Mall": {
+   "place": "Sapphire 83 Mall",
+   "distance": "6.3 km"
+  },
+  "Hospital": {
+   "place": "Krishna Hospital",
+   "distance": "2.3 km"
+  },
+  "School": {
+   "place": "Pranavananda Int. School",
+   "distance": "450 m"
+  },
+  "Leisure": {
+   "place": "Manesar Golf Course",
+   "distance": "7.3 km"
+  }
+ },
+ "Whiteland The Aspen": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "25.9 km"
+  },
+  "Mall": {
+   "place": "Sapphire 83 Mall",
+   "distance": "3.7 km"
+  },
+  "Hospital": {
+   "place": "Miracles Apollo Cradle Hospital",
+   "distance": "6 km"
+  },
+  "School": {
+   "place": "Vega Schools NH-8",
+   "distance": "650 m"
+  },
+  "Leisure": {
+   "place": "Golden Greens Golf & Resorts Limited",
+   "distance": "9.2 km"
+  }
+ },
+ "Bestech Altura": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "31 km"
+  },
+  "Mall": {
+   "place": "Sapphire 83 Mall",
+   "distance": "5.4 km"
+  },
+  "Hospital": {
+   "place": "Miracles Apollo Hospital",
+   "distance": "4.8 km"
+  },
+  "School": {
+   "place": "Mount Olympus Junior School",
+   "distance": "1 km"
+  },
+  "College": {
+   "place": "Amity University Gurugram",
+   "distance": "12 km"
+  },
+  "Leisure": {
+   "place": "Golden Greens Golf & Resorts",
+   "distance": "8.2 km"
+  }
+ },
+ "Elan The Presidential": {
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "3.2 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "17.8 km"
+  },
+  "Hospital": {
+   "place": "Jai Sai Ram Hospital",
+   "distance": "2.4 km"
+  },
+  "School": {
+   "place": "Euro International School, Sector- 109",
+   "distance": "1.9 km"
+  },
+  "College": {
+   "place": "The NorthCap University",
+   "distance": "7.2 km"
+  }
+ },
+ "Signature Global City 92": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "32.5 km"
+  },
+  "Mall": {
+   "place": "Iris Broadway Mall",
+   "distance": "4.8 km"
+  },
+  "Hospital": {
+   "place": "Aarvy Healthcare Hospital",
+   "distance": "4 km"
+  },
+  "School": {
+   "place": "RPS International School",
+   "distance": "3.8 km"
+  }
+ },
+ "Emaar Digihomes": {
+  "Metro": {
+   "place": "Sector 55-56 Metro Station",
+   "distance": "3.9 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "24.8 km"
+  },
+  "Mall": {
+   "place": "Omaxe Gurgaon Mall",
+   "distance": "5.8 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "5.5 km"
+  },
+  "School": {
+   "place": "Heritage School",
+   "distance": "1.3 km"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "3.6 km"
+  }
+ },
+ "Signature Global City 79B": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "32.1 km"
+  },
+  "School": {
+   "place": "Ompee International School",
+   "distance": "7.9 km"
+  },
+  "College": {
+   "place": "Sushant University",
+   "distance": "19.7 km"
+  },
+  "Leisure": {
+   "place": "Naurangpur Cricket Stadium",
+   "distance": "850 m"
+  }
+ },
+ "DLF The Arbour": {
+  "Metro": {
+   "place": "Sector 55-56 Metro Station",
+   "distance": "5.3 km"
+  },
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "15.6 km"
+  },
+  "Airport": {
+   "place": "IGI Airport",
+   "distance": "22.7 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "5.8 km"
+  },
+  "School": {
+   "place": "The Shriram Millennium School",
+   "distance": "3 km"
+  },
+  "College": {
+   "place": "Sushant University",
+   "distance": "6.9 km"
+  },
+  "Leisure": {
+   "place": "Tau DeviLal Sports Complex",
+   "distance": "9.6 km"
+  }
+ },
+ "M3M Antalya Hills": {
+  "Airport": {
+   "place": "Indira Gandhi Int. Airport",
+   "distance": "31.4 km"
+  },
+  "Mall": {
+   "place": "Vatika Town Square-INXT Mall",
+   "distance": "5.8 km"
+  },
+  "Hospital": {
+   "place": "Miracles Apollo Cradle Hospital",
+   "distance": "5.7 km"
+  },
+  "School": {
+   "place": "Bal Bharati Public School",
+   "distance": "6.8 km"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "16.1 km"
+  },
+  "Leisure": {
+   "place": "Nakhrola Stadium",
+   "distance": "6 km"
+  }
+ },
+ "Signature Global City 81": {
+  "Mall": {
+   "place": "Ambience Mall New",
+   "distance": "2.3 km"
+  },
+  "School": {
+   "place": "St. Xavier's High School",
+   "distance": "0.9 km"
+  },
+  "Leisure": {
+   "place": "Nakhrola Stadium",
+   "distance": "2.3 km"
+  }
+ },
+ "SS Linden Floors": {
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "13.9 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "27.7 km"
+  },
+  "Mall": {
+   "place": "Elan Miracle Mall",
+   "distance": "1.5 km"
+  },
+  "Hospital": {
+   "place": "Miracles Apollo Cradle Spectra Hospital",
+   "distance": "2.9 km"
+  },
+  "School": {
+   "place": "Delhi Public School",
+   "distance": "650 m"
+  }
+ },
+ "Mahindra Luminare": {
+  "Metro": {
+   "place": "Sector 55-56 Metro Station",
+   "distance": "2.7 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "20.6 km"
+  },
+  "Hospital": {
+   "place": "W Pratiksha Hospital",
+   "distance": "2.6 km"
+  },
+  "School": {
+   "place": "Unicosmos School",
+   "distance": "3.9 km"
+  },
+  "College": {
+   "place": "Sushant University",
+   "distance": "4.4 km"
+  }
+ },
+ "M3M Golf Hills": {
+  "Hospital": {
+   "place": "Medanta Hospital",
+   "distance": "15 min"
+  }
+ },
+ "Suncity Vatsal Valley": {
+  "Metro": {
+   "place": "Sector 55-56 Metro Station",
+   "distance": "6.6 km"
+  },
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "19.5 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "21.3 km"
+  },
+  "Mall": {
+   "place": "Central Plaza Mall",
+   "distance": "8.9 km"
+  },
+  "Hospital": {
+   "place": "Paras Hospitals, Gurgaon",
+   "distance": "8.9 km"
+  },
+  "School": {
+   "place": "Unicosmos School",
+   "distance": "5.7 km"
+  },
+  "College": {
+   "place": "Sushant University",
+   "distance": "6.5 km"
+  }
+ },
+ "Whiteland Blissville": {
+  "Metro": {
+   "place": "Huda Metro Station",
+   "distance": "16 km"
+  },
+  "Airport": {
+   "place": "IGI Airport",
+   "distance": "27.9 km"
+  },
+  "Hospital": {
+   "place": "Aatish Hospital",
+   "distance": "2.1 km"
+  },
+  "School": {
+   "place": "Vega School",
+   "distance": "650 m"
+  }
+ },
+ "Trump Tower": {
+  "Metro": {
+   "place": "Sector 55/56 Metro Station",
+   "distance": "6.5 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "25.2 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "4.4 km"
+  },
+  "School": {
+   "place": "Global Ways School",
+   "distance": "3.5 km"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "5.2 km"
+  }
+ },
+ "Tulip Monsella": {
+  "Metro": {
+   "place": "Sector 53-54 Metro Station",
+   "distance": "1.3 km"
+  },
+  "Mall": {
+   "place": "Central Plaza Mall",
+   "distance": "1 km"
+  },
+  "Hospital": {
+   "place": "Sanar International Hospital",
+   "distance": "500 m"
+  },
+  "School": {
+   "place": "The Banyan Tree World School",
+   "distance": "2 km"
+  },
+  "College": {
+   "place": "IILM University, Gurugram",
+   "distance": "1.6 km"
+  },
+  "Leisure": {
+   "place": "DLF Golf and Country Club",
+   "distance": "4.6 km"
+  }
+ },
+ "Krisumi Waterfall Residences": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "25.3 km"
+  },
+  "Mall": {
+   "place": "Elan Miracle Mall",
+   "distance": "6 km"
+  },
+  "Hospital": {
+   "place": "Aarvy Hospital",
+   "distance": "8.8 km"
+  },
+  "School": {
+   "place": "Delhi Public School, Sector 84",
+   "distance": "3.1 km"
+  },
+  "College": {
+   "place": "DPG Degree College",
+   "distance": "7.6 km"
+  },
+  "Leisure": {
+   "place": "Tau DeviLal Sports Complex",
+   "distance": "9.7 km"
+  }
+ },
+ "M3M Capital": {
+  "Metro": {
+   "place": "Phase 2 Metro Station",
+   "distance": "11.5 km"
+  },
+  "Railway": {
+   "place": "Bijwasan Railway Station",
+   "distance": "4.5 km"
+  },
+  "Airport": {
+   "place": "IGI Airport",
+   "distance": "16.5 km"
+  },
+  "Mall": {
+   "place": "Global Foyer Mall",
+   "distance": "4.2 km"
+  },
+  "Hospital": {
+   "place": "Kutumbh Hospital",
+   "distance": "1 km"
+  },
+  "School": {
+   "place": "Shivani public school",
+   "distance": "1.8 km"
+  },
+  "College": {
+   "place": "Baghera University",
+   "distance": "2.7 km"
+  }
+ },
+ "Godrej Meridien": {
+  "Metro": {
+   "place": "Metro Hospital, Palam Vihar",
+   "distance": "4.8 km"
+  },
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "1.6 km"
+  },
+  "Mall": {
+   "place": "Gurgaon Dreamz Mall",
+   "distance": "3.8 km"
+  },
+  "School": {
+   "place": "Euro International School, Sector- 109",
+   "distance": "2.1 km"
+  },
+  "College": {
+   "place": "The NorthCap University",
+   "distance": "7.1 km"
+  }
+ },
+ "La Vida by Tata Housing": {
+  "Railway": {
+   "place": "Bijwasan Railway Station",
+   "distance": "4.5 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "15.6 km"
+  },
+  "Mall": {
+   "place": "Pacific D21 Mall",
+   "distance": "7.5 km"
+  },
+  "Hospital": {
+   "place": "Rion's Hospital",
+   "distance": "3.1 km"
+  },
+  "School": {
+   "place": "Euro International School, Sector- 109.",
+   "distance": "6.1 km"
+  },
+  "College": {
+   "place": "The NorthCap University",
+   "distance": "6.7 km"
+  }
+ },
+ "Birla Navya": {
+  "Metro": {
+   "place": "Sector 54 Chowk Metro Station",
+   "distance": "4.1 km"
+  },
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "17.2 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "20.4 km"
+  },
+  "Hospital": {
+   "place": "W Pratiksha Hospital",
+   "distance": "3 km"
+  },
+  "College": {
+   "place": "Sushant University",
+   "distance": "4.6 km"
+  }
+ },
+ "Signature Global City": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "26.6 km"
+  },
+  "Mall": {
+   "place": "Sapphire 83 Mall Sector 83",
+   "distance": "8.6 km"
+  },
+  "Hospital": {
+   "place": "Genesis Hospital Sector 84",
+   "distance": "7.1 km"
+  },
+  "College": {
+   "place": "DPGITM Engineering College Sector 34",
+   "distance": "8.4 km"
+  }
+ },
+ "Godrej 101": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "30.1 km"
+  },
+  "School": {
+   "place": "Euro International School",
+   "distance": "7.4 km"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "16.5 km"
+  },
+  "Leisure": {
+   "place": "Nakhrola Stadium",
+   "distance": "4.6 km"
+  }
+ },
+ "M3M Soulitude": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "28 km"
+  },
+  "Hospital": {
+   "place": "Genesis Hospital",
+   "distance": "1.5 km"
+  },
+  "School": {
+   "place": "Euro International School",
+   "distance": "2.6 km"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "15.7 km"
+  }
+ },
+ "BPTP Terra": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "24.3 km"
+  },
+  "Mall": {
+   "place": "Airia Mall",
+   "distance": "15.8 km"
+  },
+  "Hospital": {
+   "place": "Amma Hospital",
+   "distance": "1 km"
+  },
+  "School": {
+   "place": "Euro International School",
+   "distance": "0.53 km"
+  }
+ },
+ "M3M Skycity": {
+  "Metro": {
+   "place": "Sector 55 Metro Station",
+   "distance": "6.1 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "22.9 km"
+  },
+  "Hospital": {
+   "place": "CK Birla Hospital",
+   "distance": "4 km"
+  },
+  "College": {
+   "place": "Narayana Junior College",
+   "distance": "3.1 km"
+  }
+ },
+ "MRG The Crown": {
+  "Metro": {
+   "place": "Dwarka Sector 21 Metro Station",
+   "distance": "11.3 km"
+  },
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "4 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "19.5 km"
+  },
+  "Hospital": {
+   "place": "Rion's Hospital",
+   "distance": "4.9 km"
+  },
+  "School": {
+   "place": "Euro International School, Sector- 109",
+   "distance": "2.3 km"
+  },
+  "College": {
+   "place": "The NorthCap University",
+   "distance": "9.1 km"
+  },
+  "Leisure": {
+   "place": "Nehru Stadium",
+   "distance": "8.1 km"
+  }
+ },
+ "Godrej Nature Plus Serenity": {
+  "School": {
+   "place": "GD Goenka World School",
+   "distance": "1.8 km"
+  },
+  "College": {
+   "place": "KR Mangalam University",
+   "distance": "1 km"
+  }
+ },
+ "SS The Leaf": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "29.9 km"
+  },
+  "Mall": {
+   "place": "Sapphire 83 Mall",
+   "distance": "2.6 km"
+  },
+  "Hospital": {
+   "place": "Genesis Hospital Sector 84",
+   "distance": "0.7 km"
+  },
+  "School": {
+   "place": "Delhi Public School Sector 84",
+   "distance": "0.65 km"
+  },
+  "Leisure": {
+   "place": "Nakhrola Stadium Sector 81A",
+   "distance": "5.3 km"
+  }
+ },
+ "Eldeco Acclaim": {
+  "Mall": {
+   "place": "Airia Mall",
+   "distance": "18.4 km"
+  },
+  "Hospital": {
+   "place": "Vardaan Hospital",
+   "distance": "1.7 km"
+  },
+  "School": {
+   "place": "GD Goenka World School",
+   "distance": "1.7 km"
+  },
+  "College": {
+   "place": "G D Goenka University",
+   "distance": "1 km"
+  }
+ },
+ "Emaar Gurgaon Greens": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "25.7 km"
+  },
+  "Mall": {
+   "place": "JMS Marine Square Mall",
+   "distance": "1.5 km"
+  },
+  "Hospital": {
+   "place": "Vibrant Hospital",
+   "distance": "1.6 km"
+  },
+  "School": {
+   "place": "Prime Scholars Int. School",
+   "distance": "2.5 km"
+  }
+ },
+ "Oxirich Chintamanis": {
+  "Metro": {
+   "place": "Huda Metro Station",
+   "distance": "11 km"
+  },
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "2.5 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "20.8 km"
+  },
+  "Mall": {
+   "place": "The Esplanade Mall",
+   "distance": "5.5 km"
+  },
+  "Hospital": {
+   "place": "Shree Krishna Hospital",
+   "distance": "4.5 km"
+  },
+  "School": {
+   "place": "GEMS International School",
+   "distance": "5.7 km"
+  },
+  "College": {
+   "place": "The NorthCap University",
+   "distance": "8.8 km"
+  }
+ },
+ "DLF Garden City Floors": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "32.4 km"
+  },
+  "Mall": {
+   "place": "Sapphire 83 Mall",
+   "distance": "7.7 km"
+  },
+  "Hospital": {
+   "place": "Greenway Hospital",
+   "distance": "3 km"
+  },
+  "School": {
+   "place": "Pranavananda International School",
+   "distance": "2 km"
+  }
+ },
+ "Anant Raj Estates": {
+  "Metro": {
+   "place": "Sector 55-56 Metro Station",
+   "distance": "3.6 km"
+  },
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "17.8 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "21 km"
+  },
+  "Mall": {
+   "place": "Paras Trinity Mall",
+   "distance": "2.2 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "8.5 km"
+  },
+  "School": {
+   "place": "Scottish High International School",
+   "distance": "4.8 km"
+  },
+  "College": {
+   "place": "KIIT College of Engineering",
+   "distance": "9 km"
+  }
+ },
+ "Tulip Yellow": {
+  "Metro": {
+   "place": "Sector 55-56 Metro Station",
+   "distance": "9.2 km"
+  },
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "13 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "24.1 km"
+  },
+  "Mall": {
+   "place": "Airia Mall",
+   "distance": "3.9 km"
+  },
+  "Hospital": {
+   "place": "Aryan Hospital",
+   "distance": "10.7 km"
+  },
+  "School": {
+   "place": "The Vivekananda School",
+   "distance": "250 m"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "6.8 km"
+  },
+  "Leisure": {
+   "place": "Tau DeviLal Sports Complex",
+   "distance": "8.6 km"
+  }
+ },
+ "BPTP Amstoria": {
+  "Railway": {
+   "place": "Gurgaon Old Railway Station",
+   "distance": "7.8 km"
+  },
+  "Airport": {
+   "place": "IGI Airport",
+   "distance": "24.8 km"
+  },
+  "Mall": {
+   "place": "Conscient One Mall",
+   "distance": "8.6 km"
+  },
+  "Hospital": {
+   "place": "Yashroop Hospital",
+   "distance": "4.7 km"
+  },
+  "School": {
+   "place": "Imperial Heritage School",
+   "distance": "2.9 km"
+  }
+ },
+ "Emaar Emerald Hills": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "22.8 km"
+  },
+  "Mall": {
+   "place": "Emerald Plaza Shopping Mall",
+   "distance": "1 km"
+  },
+  "Hospital": {
+   "place": "W Pratiksha Hospital",
+   "distance": "4.6 km"
+  },
+  "School": {
+   "place": "The Shriram Millennium School",
+   "distance": "4 km"
+  },
+  "College": {
+   "place": "KIIT College of Engineering",
+   "distance": "8 km"
+  }
+ },
+ "M3M Golfestate": {
+  "Metro": {
+   "place": "Sector 54 Chowk Metro Station",
+   "distance": "7.5 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "24.2 km"
+  },
+  "Mall": {
+   "place": "Sahara Mall",
+   "distance": "14.1 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "2.9 km"
+  },
+  "School": {
+   "place": "Shiksha Bharti Public School",
+   "distance": "2.3 km"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "4.1 km"
+  }
+ },
+ "ATS Triumph": {
+  "Metro": {
+   "place": "IFFCO Chowk Metro Station",
+   "distance": "12.2 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "22.1 km"
+  },
+  "Mall": {
+   "place": "The Esplanade Mall",
+   "distance": "4.8 km"
+  },
+  "Hospital": {
+   "place": "Shree Krishna Hospital",
+   "distance": "3.4 km"
+  },
+  "School": {
+   "place": "Delhi Public School",
+   "distance": "3.5 km"
+  },
+  "College": {
+   "place": "Govt. PG College",
+   "distance": "3 km"
+  },
+  "Leisure": {
+   "place": "Oyster's Water Park",
+   "distance": "12 km"
+  }
+ },
+ "ATS Marigold": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "30.2 km"
+  },
+  "Mall": {
+   "place": "Reliance Trends Newtown Square Mall",
+   "distance": "5.9 km"
+  },
+  "Hospital": {
+   "place": "Genesis Hospital",
+   "distance": "4 km"
+  },
+  "School": {
+   "place": "Euro Int School, Sector 37D, Gurugram",
+   "distance": "5.1 km"
+  },
+  "College": {
+   "place": "SGT University",
+   "distance": "9 km"
+  }
+ },
+ "Signature Global City 37D Ph 2": {
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "800 m"
+  },
+  "School": {
+   "place": "Euro International School",
+   "distance": "800 m"
+  }
+ },
+ "DLF Alameda": {
+  "Railway": {
+   "place": "Basai Dhankot Railway Station",
+   "distance": "13.3 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "23.6 km"
+  },
+  "Mall": {
+   "place": "Raheja Mall",
+   "distance": "5.8 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "5.2 km"
+  },
+  "School": {
+   "place": "CD International School",
+   "distance": "2.4 km"
+  },
+  "College": {
+   "place": "Sushant University",
+   "distance": "12.4 km"
+  }
+ },
+ "Experion Windchants": {
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "5.2 km"
+  },
+  "Airport": {
+   "place": "IGI Airport",
+   "distance": "16.4 km"
+  },
+  "Hospital": {
+   "place": "Jai Sai Ram Hospital",
+   "distance": "0.6 km"
+  },
+  "School": {
+   "place": "First Step Play School",
+   "distance": "0.16 km"
+  }
+ },
+ "Saan Verdante": {
+  "Metro": {
+   "place": "Proposed Metro Station",
+   "distance": "10 min"
+  },
+  "Airport": {
+   "place": "Delhi International Airport",
+   "distance": "30 min"
+  }
+ },
+ "4S Aradhya Homes": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "27.5 km"
+  },
+  "Mall": {
+   "place": "Airia Mall",
+   "distance": "4.6 km"
+  },
+  "Hospital": {
+   "place": "Cloudnine Hospital Sector 47",
+   "distance": "7.9 km"
+  },
+  "School": {
+   "place": "Vega Schools Sector 48",
+   "distance": "5.4 km"
+  },
+  "College": {
+   "place": "KIIT College of Engineering",
+   "distance": "6.3 km"
+  }
+ },
+ "Yash Vihar": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "54.5 km"
+  },
+  "Hospital": {
+   "place": "City Hospital",
+   "distance": "2.6 km"
+  },
+  "School": {
+   "place": "Pathfinder Global School, Pataudi",
+   "distance": "3.2 km"
+  },
+  "College": {
+   "place": "BML Munjal University (BMU)",
+   "distance": "14.5 km"
+  }
+ },
+ "Smart World Orchard": {
+  "Metro": {
+   "place": "Sector 55-56 Metro station",
+   "distance": "1.9 km"
+  },
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "16 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "19.3 km"
+  },
+  "Mall": {
+   "place": "Bestech Central Square Mall",
+   "distance": "2.5 km"
+  },
+  "Hospital": {
+   "place": "Marengo Asia Hospitals",
+   "distance": "8.8 km"
+  },
+  "School": {
+   "place": "ORCHIDS The International School",
+   "distance": "3.1 km"
+  },
+  "College": {
+   "place": "Sushant University",
+   "distance": "3.5 km"
+  }
+ },
+ "DLF The Camellias": {
+  "Metro": {
+   "place": "Sector 42-43 Rapid Metro",
+   "distance": "1.8 km"
+  },
+  "Hospital": {
+   "place": "Satyam Medicare Hospital",
+   "distance": "3.5 km"
+  },
+  "School": {
+   "place": "Shalom Hills International School",
+   "distance": "3.3 km"
+  }
+ },
+ "Birla Navya Avik": {
+  "Metro": {
+   "place": "Sector 55-56 Metro Station",
+   "distance": "5.2 km"
+  },
+  "Railway": {
+   "place": "Sealdah Railway Station",
+   "distance": "5.7 km"
+  },
+  "Airport": {
+   "place": "International Airport",
+   "distance": "22.6 km"
+  },
+  "Hospital": {
+   "place": "SPM Hospital",
+   "distance": "2.7 km"
+  },
+  "School": {
+   "place": "Gaytri Public School",
+   "distance": "1.7 km"
+  },
+  "College": {
+   "place": "KIIT College",
+   "distance": "9.2 km"
+  }
+ },
+ "Adani Samsara Avasa": {
+  "Metro": {
+   "place": "Sector 55-56 Metro Station",
+   "distance": "3.8 km"
+  },
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "16.1 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "21.8 km"
+  },
+  "Mall": {
+   "place": "Paras Trinity Mall",
+   "distance": "280 m"
+  },
+  "Hospital": {
+   "place": "CK Birla Hospital, Gurgaon",
+   "distance": "6.2 km"
+  },
+  "School": {
+   "place": "Heritage Xperiential Learning School",
+   "distance": "1.2 km"
+  },
+  "College": {
+   "place": "Sushant University",
+   "distance": "5.4 km"
+  },
+  "Leisure": {
+   "place": "Tau DeviLal Sports Complex",
+   "distance": "9.8 km"
+  }
+ },
+ "DLF The Crest": {
+  "Metro": {
+   "place": "Sector 53-54 Metro Station",
+   "distance": "2.7 km"
+  },
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "15.4 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "17.5 km"
+  },
+  "Mall": {
+   "place": "Ardee Mall",
+   "distance": "5.5 km"
+  },
+  "Hospital": {
+   "place": "Paras Hospitals, Gurgaon",
+   "distance": "4.8 km"
+  },
+  "School": {
+   "place": "Shiv Nadar School",
+   "distance": "5.6 km"
+  },
+  "College": {
+   "place": "Sushant University",
+   "distance": "3.2 km"
+  },
+  "Leisure": {
+   "place": "DLF Golf and Country Club",
+   "distance": "6 km"
+  }
+ },
+ "DLF The Magnolias": {
+  "Metro": {
+   "place": "Sector 53 Metro Station",
+   "distance": "5.2 km"
+  },
+  "Hospital": {
+   "place": "Primamed Super Speciality Hospital",
+   "distance": "3.9 km"
+  },
+  "School": {
+   "place": "Heritage Intl Xperiential School",
+   "distance": "2.3 km"
+  },
+  "Leisure": {
+   "place": "Hotel Golf View Suites",
+   "distance": "2.5 km"
+  }
+ },
+ "DLF The Aralias": {
+  "Metro": {
+   "place": "Sector 42-43 Metro Station",
+   "distance": "4.4 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "14.7 km"
+  },
+  "Mall": {
+   "place": "Ambience Mall",
+   "distance": "8.6 km"
+  },
+  "School": {
+   "place": "Shiv Nadar School",
+   "distance": "1.5 km"
+  },
+  "College": {
+   "place": "The NorthCap University",
+   "distance": "11.4 km"
+  }
+ },
+ "Pioneer Araya": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "20.6 km"
+  },
+  "Mall": {
+   "place": "Paras Trinity Shopping Mall",
+   "distance": "1.8 km"
+  },
+  "Hospital": {
+   "place": "Swastik Multispeciality Hospital",
+   "distance": "2 km"
+  },
+  "School": {
+   "place": "Heritage Xperiential Learning School",
+   "distance": "1.4 km"
+  },
+  "College": {
+   "place": "IILM University, Gurugram",
+   "distance": "3.9 km"
+  },
+  "Leisure": {
+   "place": "DLF Golf and Country Club",
+   "distance": "8.7 km"
+  }
+ },
+ "M3M Merlin": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "24.8 km"
+  },
+  "Mall": {
+   "place": "Airia Mall",
+   "distance": "3.7 km"
+  },
+  "Hospital": {
+   "place": "MKD Hospital",
+   "distance": "3.1 km"
+  },
+  "School": {
+   "place": "Alpine Convent School",
+   "distance": "0.95 km"
+  },
+  "Leisure": {
+   "place": "DLF Golf and Country Club",
+   "distance": "13 km"
+  }
+ },
+ "Smart World Gems": {
+  "Metro": {
+   "place": "Sant Soordas Sihi Metro Station",
+   "distance": "5.1 km"
+  },
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "12.4 km"
+  },
+  "Mall": {
+   "place": "Airia Mall",
+   "distance": "17 km"
+  },
+  "Hospital": {
+   "place": "Genesis Hospital Sector 84",
+   "distance": "2.2 km"
+  },
+  "School": {
+   "place": "RPS International School",
+   "distance": "3.4 km"
+  }
+ },
+ "Vatika Aspiration": {
+  "Airport": {
+   "place": "IGI Airport",
+   "distance": "31.6 km"
+  },
+  "Mall": {
+   "place": "The Esplanade Mall",
+   "distance": "9.7 km"
+  },
+  "School": {
+   "place": "Suncity School, Sector 37D",
+   "distance": "6.6 km"
+  },
+  "College": {
+   "place": "Gurugram University Kankrola",
+   "distance": "8.8 km"
+  }
+ },
+ "Ace Palm Floors": {
+  "Hospital": {
+   "place": "Artimis hospital",
+   "distance": "1.5 km"
+  },
+  "School": {
+   "place": "Learning Stars School",
+   "distance": "600 m"
+  }
+ },
+ "DLF Gardencity Enclave": {
+  "Metro": {
+   "place": "Huda Metro Station",
+   "distance": "22.4 km"
+  },
+  "Airport": {
+   "place": "IG International Airport",
+   "distance": "32.3 km"
+  },
+  "Mall": {
+   "place": "DLF Grand Mall",
+   "distance": "23.7 km"
+  },
+  "Hospital": {
+   "place": "Mamta Hospital",
+   "distance": "14.1 km"
+  },
+  "School": {
+   "place": "Gurugram Public School",
+   "distance": "21.5 km"
+  }
+ },
+ "Emaar Palm Heights": {
+  "Hospital": {
+   "place": "Arvy Hospital",
+   "distance": "6.5 km"
+  },
+  "School": {
+   "place": "Matrikiran School",
+   "distance": "4.7 km"
+  }
+ },
+ "Signature Global Park": {
+  "Metro": {
+   "place": "Sector 55-56 metro",
+   "distance": "19.4 km"
+  },
+  "Railway": {
+   "place": "Garhi harsaru railway station Gurgaon",
+   "distance": "29.5 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "34.5 km"
+  },
+  "Hospital": {
+   "place": "Vardaan hospital and trauma centre",
+   "distance": "5.2 km"
+  },
+  "School": {
+   "place": "Maharana pratap school",
+   "distance": "7.7 km"
+  },
+  "College": {
+   "place": "Gd goenka university",
+   "distance": "3.3 km"
+  }
+ },
+ "Emaar MGF Marbella": {
+  "Metro": {
+   "place": "Sector 55-56 Rapid Metro Station",
+   "distance": "6.3 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "24.1 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "3.3 km"
+  },
+  "School": {
+   "place": "Delhi Public School",
+   "distance": "6.6 km"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "4.1 km"
+  },
+  "Leisure": {
+   "place": "Tau DeviLal Sports Complex",
+   "distance": "7.3 km"
+  }
+ },
+ "Rishali Luxe Residency 112": {
+  "Metro": {
+   "place": "Dwarka Sector 21 Metro station",
+   "distance": "8.1 km"
+  },
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "6.5 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "16.1 km"
+  },
+  "Mall": {
+   "place": "Pacific D21 Mall",
+   "distance": "8.2 km"
+  },
+  "Hospital": {
+   "place": "Rion's Hospital",
+   "distance": "2.4 km"
+  },
+  "School": {
+   "place": "Euro Intl School, Sector- 109",
+   "distance": "4.1 km"
+  },
+  "College": {
+   "place": "The NorthCap University",
+   "distance": "6.7 km"
+  },
+  "Leisure": {
+   "place": "Hamoni Golf Camp",
+   "distance": "8 km"
+  }
+ },
+ "Puri The Aravallis": {
+  "Metro": {
+   "place": "Sector 55-56 Metro Station",
+   "distance": "2.7 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "20.1 km"
+  },
+  "Hospital": {
+   "place": "W Pratiksha Hospital",
+   "distance": "2.6 km"
+  },
+  "School": {
+   "place": "Bharti International Convent School",
+   "distance": "3.9 km"
+  },
+  "College": {
+   "place": "Sushant University",
+   "distance": "4.3 km"
+  }
+ },
+ "International City by SOBHA Phase 2": {
+  "Metro": {
+   "place": "Dwarka Sector 21 Metro Station",
+   "distance": "10.9 km"
+  },
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "4.2 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "18.1 km"
+  },
+  "Mall": {
+   "place": "Pacific D21 Mall",
+   "distance": "11 km"
+  },
+  "Hospital": {
+   "place": "Aryan Hospital",
+   "distance": "6.7 km"
+  },
+  "School": {
+   "place": "Euro International School",
+   "distance": "1.1 km"
+  },
+  "College": {
+   "place": "The NorthCap University",
+   "distance": "7.4 km"
+  }
+ },
+ "Emaar MGF The Palm Drive": {
+  "Metro": {
+   "place": "Sector 55-56 Rapid Metro Station",
+   "distance": "6.5 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "22.7 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "2.8 km"
+  },
+  "School": {
+   "place": "Ashoka International School",
+   "distance": "2.3 km"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "4.3 km"
+  },
+  "Leisure": {
+   "place": "Tau DeviLal Sports Complex",
+   "distance": "7.2 km"
+  }
+ },
+ "BPTP Green Oaks": {
+  "Metro": {
+   "place": "Sector 55-56 Metro Station",
+   "distance": "10.8 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "25.6 km"
+  },
+  "Mall": {
+   "place": "Airia Mall",
+   "distance": "3.9 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "7.2 km"
+  },
+  "School": {
+   "place": "GD Goenka Public School",
+   "distance": "6 km"
+  },
+  "College": {
+   "place": "DPG Degree College",
+   "distance": "8.9 km"
+  }
+ },
+ "Puri Emerald Bay": {
+  "Metro": {
+   "place": "Sector-21 Metro Dwarka",
+   "distance": "13.7 km"
+  },
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "2.8 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "23.7 km"
+  },
+  "Mall": {
+   "place": "Gurgaon Dreamz Mall",
+   "distance": "5.2 km"
+  },
+  "Hospital": {
+   "place": "Chirag Hospital",
+   "distance": "4.1 km"
+  },
+  "School": {
+   "place": "Delhi Public School",
+   "distance": "3.5 km"
+  },
+  "College": {
+   "place": "DPG Degree College",
+   "distance": "8.8 km"
+  },
+  "Leisure": {
+   "place": "Oyster's Water Park",
+   "distance": "11.4 km"
+  }
+ },
+ "Ireo Victory Valley": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "24 km"
+  },
+  "Mall": {
+   "place": "AIPL Joy Street Mall",
+   "distance": "1.1 km"
+  },
+  "Hospital": {
+   "place": "CK Birla Hospital",
+   "distance": "4.5 km"
+  },
+  "School": {
+   "place": "Alpine Convent School",
+   "distance": "1.8 km"
+  },
+  "Leisure": {
+   "place": "HUDA Mini Golf Course",
+   "distance": "9.2 km"
+  }
+ },
+ "DLF Gardencity": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "30.9 km"
+  },
+  "Mall": {
+   "place": "Reliance Trends Newtown Square Mall",
+   "distance": "4.4 km"
+  },
+  "Hospital": {
+   "place": "Genesis Hospital",
+   "distance": "4.4 km"
+  },
+  "School": {
+   "place": "RPS International School",
+   "distance": "4.2 km"
+  },
+  "College": {
+   "place": "SGT University",
+   "distance": "13.2 km"
+  }
+ },
+ "Tata Primanti": {
+  "Metro": {
+   "place": "Sector 55-56 Metro Station",
+   "distance": "7.7 km"
+  },
+  "Hospital": {
+   "place": "Polaris Hospital",
+   "distance": "3.6 km"
+  },
+  "School": {
+   "place": "RBSM Public school",
+   "distance": "11 km"
+  }
+ },
+ "DLF Park Place": {
+  "Metro": {
+   "place": "Sector 53-54 Metro Station",
+   "distance": "1.7 km"
+  },
+  "Hospital": {
+   "place": "Paras Hospitals, Gurgaon",
+   "distance": "3.3 km"
+  },
+  "School": {
+   "place": "EuroKids Preschool Suncity",
+   "distance": "4.6 km"
+  },
+  "College": {
+   "place": "IILM University, Gurugram",
+   "distance": "3.9 km"
+  }
+ },
+ "Central Park Flower Valley": {
+  "Airport": {
+   "place": "IGI Airport",
+   "distance": "35 min"
+  },
+  "Hospital": {
+   "place": "Medanta Hospital",
+   "distance": "6 min"
+  },
+  "School": {
+   "place": "Marigold Secondary School",
+   "distance": "3 min"
+  },
+  "College": {
+   "place": "GD Goenka University",
+   "distance": "30 min"
+  }
+ },
+ "Ireo Skyon": {
+  "Metro": {
+   "place": "Sector 55-56 Metro",
+   "distance": "3.4 km"
+  },
+  "Airport": {
+   "place": "IGI Airport",
+   "distance": "22.5 km"
+  },
+  "Hospital": {
+   "place": "Swastik Hospital Sec 66",
+   "distance": "800 m"
+  },
+  "School": {
+   "place": "Adarsh Senior Secondary School",
+   "distance": "2 km"
+  }
+ },
+ "AIPL The Peaceful Homes": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "29.1 km"
+  },
+  "Mall": {
+   "place": "Airia Mall",
+   "distance": "5.7 km"
+  },
+  "Hospital": {
+   "place": "Ananta Hospital",
+   "distance": "1.5 km"
+  },
+  "School": {
+   "place": "Indus World School",
+   "distance": "2.1 km"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "10.3 km"
+  }
+ },
+ "Adani M2K Oyster Grande": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "22.8 km"
+  },
+  "Mall": {
+   "place": "Star Mall",
+   "distance": "13.7 km"
+  },
+  "Hospital": {
+   "place": "Shri Balaji\u2019s Multispeciality Hospital",
+   "distance": "5.9 km"
+  },
+  "School": {
+   "place": "Prime Scholars International School",
+   "distance": "800 m"
+  },
+  "College": {
+   "place": "SGT University",
+   "distance": "9 km"
+  }
+ },
+ "G99": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "27.7 km"
+  },
+  "Mall": {
+   "place": "The Hive Shopping Mall",
+   "distance": "1.4 km"
+  },
+  "Hospital": {
+   "place": "Yashroop Hospital",
+   "distance": "5.3 km"
+  },
+  "School": {
+   "place": "Imperial Heritage School",
+   "distance": "2.1 km"
+  }
+ },
+ "Emaar MGF Emerald Floors Premier": {
+  "Airport": {
+   "place": "Delhi International Airport",
+   "distance": "23.4 km"
+  },
+  "Hospital": {
+   "place": "CK Birla Hospital",
+   "distance": "5.2 km"
+  }
+ },
+ "ROF Insignia Park": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "31 km"
+  },
+  "Mall": {
+   "place": "Newtown Square Mall",
+   "distance": "4.4 km"
+  },
+  "Hospital": {
+   "place": "Aarvy Hospital",
+   "distance": "2.5 km"
+  },
+  "Leisure": {
+   "place": "Nakhrola Stadium",
+   "distance": "6 km"
+  }
+ },
+ "DLF The Ultima": {
+  "Metro": {
+   "place": "Huda Metro Station (Gurugram)",
+   "distance": "19.5 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "29.4 km"
+  },
+  "Hospital": {
+   "place": "Miracles Apollo Cradle Hospital",
+   "distance": "700 m"
+  },
+  "School": {
+   "place": "Euro International School, Sec 84",
+   "distance": "3.2 km"
+  },
+  "College": {
+   "place": "SGT University",
+   "distance": "14.4 km"
+  }
+ },
+ "Indiabulls Enigma": {
+  "Metro": {
+   "place": "Dwarka Sector 21 Metro Station",
+   "distance": "10.4 km"
+  },
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "3.4 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "18.9 km"
+  },
+  "Mall": {
+   "place": "Gurgaon Dreamz Mall",
+   "distance": "4.7 km"
+  },
+  "Hospital": {
+   "place": "Manipal Hospital, Gurugram",
+   "distance": "5.7 km"
+  },
+  "School": {
+   "place": "Sanskar Bharti Public School",
+   "distance": "1.5 km"
+  },
+  "College": {
+   "place": "The NorthCap University",
+   "distance": "6.3 km"
+  }
+ },
+ "Experion The Westerlies": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "19.6 km"
+  },
+  "Hospital": {
+   "place": "Aryan Hospital",
+   "distance": "6.6 km"
+  },
+  "School": {
+   "place": "The Shikshiyan School",
+   "distance": "1.1 km"
+  },
+  "College": {
+   "place": "The NorthCap University",
+   "distance": "9.1 km"
+  },
+  "Leisure": {
+   "place": "Tau DeviLal Sports Complex",
+   "distance": "10.2 km"
+  }
+ },
+ "Hero Homes": {
+  "Metro": {
+   "place": "Basai Metro Station",
+   "distance": "3.9 km"
+  },
+  "Railway": {
+   "place": "Gurugram Railway Station",
+   "distance": "1.1 km"
+  },
+  "Airport": {
+   "place": "IGI Airport",
+   "distance": "21.3 km"
+  },
+  "Hospital": {
+   "place": "Aryan Hospital",
+   "distance": "4.7 km"
+  },
+  "School": {
+   "place": "Kings International School",
+   "distance": "2.6 km"
+  }
+ },
+ "Central Park Flower Valley Mikasa Plots": {
+  "Metro": {
+   "place": "Rapid Metro Sector 55-56",
+   "distance": "3.1 km"
+  },
+  "Airport": {
+   "place": "IGI Airport",
+   "distance": "20.5 km"
+  },
+  "Hospital": {
+   "place": "Swastik Multispeciality Hospital",
+   "distance": "2.3 km"
+  },
+  "School": {
+   "place": "Gurugram Public School",
+   "distance": "4.1 km"
+  }
+ },
+ "M3M Skywalk": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "25.3 km"
+  },
+  "Mall": {
+   "place": "Omaxe Gurgaon Mall",
+   "distance": "5.6 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "9 km"
+  },
+  "School": {
+   "place": "Kunskapsskolan School",
+   "distance": "5.7 km"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "10.6 km"
+  }
+ },
+ "Ireo The Grand Arch": {
+  "Metro": {
+   "place": "Sector 55-56 Rapid Metro",
+   "distance": "3.7 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "21.1 km"
+  },
+  "Mall": {
+   "place": "Paras Trinity Mall",
+   "distance": "3.5 km"
+  },
+  "Hospital": {
+   "place": "W Pratiksha Hospital",
+   "distance": "3.7 km"
+  },
+  "School": {
+   "place": "Shalom Presidency School",
+   "distance": "3.7 km"
+  },
+  "College": {
+   "place": "Sushant University",
+   "distance": "5.3 km"
+  },
+  "Leisure": {
+   "place": "TERI Golf Course",
+   "distance": "5.1 km"
+  }
+ },
+ "JMS The Nation": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "33.4 km"
+  },
+  "Mall": {
+   "place": "RELIANCE TRENDS Newtown Square Mall",
+   "distance": "2.8 km"
+  },
+  "School": {
+   "place": "RPS International School",
+   "distance": "3.9 km"
+  },
+  "College": {
+   "place": "SGT University",
+   "distance": "12.8 km"
+  }
+ },
+ "Imperia The Esfera": {
+  "Mall": {
+   "place": "Esplanade Mall",
+   "distance": "400 m"
+  },
+  "Hospital": {
+   "place": "Signature Hospital",
+   "distance": "500 m"
+  },
+  "School": {
+   "place": "Suncity School",
+   "distance": "500 m"
+  }
+ },
+ "Ramprastha Primera": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "24.5 km"
+  },
+  "Mall": {
+   "place": "JMS Marine Square Mall",
+   "distance": "4.3 km"
+  },
+  "School": {
+   "place": "Blue Bells Public School",
+   "distance": "4.5 km"
+  },
+  "College": {
+   "place": "SGT University",
+   "distance": "10 km"
+  }
+ },
+ "Experion The Heartsong": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "20.5 km"
+  },
+  "Mall": {
+   "place": "Galleria 108 Mall",
+   "distance": "0.65 km"
+  },
+  "Hospital": {
+   "place": "Manipal Hospital",
+   "distance": "8.5 km"
+  },
+  "School": {
+   "place": "The Shikshiyan School",
+   "distance": "0.75 km"
+  }
+ },
+ "DLF New Town Heights 2": {
+  "Airport": {
+   "place": "Indira Gandhi Airport",
+   "distance": "33.4 km"
+  },
+  "Hospital": {
+   "place": "Arc Hospital",
+   "distance": "1.3 km"
+  },
+  "School": {
+   "place": "Bharat Ram Global School",
+   "distance": "290 m"
+  },
+  "College": {
+   "place": "DSD College",
+   "distance": "6.1 km"
+  }
+ },
+ "DLF The Primus": {
+  "Airport": {
+   "place": "IGI Airport",
+   "distance": "26.9 km"
+  },
+  "Hospital": {
+   "place": "Miracles Apollo Hospital",
+   "distance": "3.3 km"
+  }
+ },
+ "DLF The Skycourt": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "31.6 km"
+  },
+  "Mall": {
+   "place": "Sapphire 83 Mall",
+   "distance": "6.1 km"
+  },
+  "School": {
+   "place": "Rao Bharat Singh International School",
+   "distance": "2.3 km"
+  }
+ },
+ "Central Park Resorts": {
+  "Metro": {
+   "place": "Huda Metro Station",
+   "distance": "7.4 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Int. Airport",
+   "distance": "22.5 km"
+  },
+  "Mall": {
+   "place": "Omaxe Celebration Mall",
+   "distance": "4.4 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "4.3 km"
+  },
+  "School": {
+   "place": "GD Goenka Public School",
+   "distance": "4.6 km"
+  },
+  "College": {
+   "place": "Cambridge College Of Education",
+   "distance": "4.7 km"
+  }
+ },
+ "Suncity Avenue 76": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "26.5 km"
+  },
+  "Mall": {
+   "place": "Omaxe Gurgaon Mall",
+   "distance": "6.5 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "7.8 km"
+  },
+  "School": {
+   "place": "Euro International School, Sector 84",
+   "distance": "6.4 km"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "10.3 km"
+  }
+ },
+ "International City by Sobha Phase 1": {
+  "Metro": {
+   "place": "Dwarka sector 21 metro station",
+   "distance": "9.9 km"
+  },
+  "Railway": {
+   "place": "Gurgaon railway station",
+   "distance": "6.2 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "17.7 km"
+  },
+  "Mall": {
+   "place": "Pacific D21 Mall",
+   "distance": "10 km"
+  },
+  "Hospital": {
+   "place": "Rion's Hospital",
+   "distance": "5.7 km"
+  },
+  "School": {
+   "place": "The Shikshiyan School",
+   "distance": "2.9 km"
+  },
+  "College": {
+   "place": "The NorthCap University",
+   "distance": "8.1 km"
+  },
+  "Leisure": {
+   "place": "BSF Golf Course",
+   "distance": "4.7 km"
+  }
+ },
+ "Ambience Creacions": {
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "8.3 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "11 km"
+  },
+  "Mall": {
+   "place": "Ambience Mall",
+   "distance": "5.3 km"
+  },
+  "Hospital": {
+   "place": "Manipal Hospital, Palam Vihar",
+   "distance": "3.4 km"
+  },
+  "School": {
+   "place": "Rotary Public School",
+   "distance": "850 m"
+  },
+  "College": {
+   "place": "The NorthCap University",
+   "distance": "2.6 km"
+  },
+  "Leisure": {
+   "place": "Hamoni Golf Camp",
+   "distance": "2.7 km"
+  }
+ },
+ "Vatika Xpressions": {
+  "Hospital": {
+   "place": "Aman Hospital & Surgical Centre",
+   "distance": "5 km"
+  },
+  "School": {
+   "place": "Adarsh public school,Garhi Harsaru",
+   "distance": "2.5 km"
+  }
+ },
+ "M3M Sierra 68": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "25.9 km"
+  },
+  "Mall": {
+   "place": "Airia Mall",
+   "distance": "3.4 km"
+  },
+  "Hospital": {
+   "place": "MKD Hospital",
+   "distance": "2.7 km"
+  },
+  "School": {
+   "place": "Alpine Convent School",
+   "distance": "2.8 km"
+  },
+  "College": {
+   "place": "KIIT College of Engineering",
+   "distance": "6.1 km"
+  },
+  "Leisure": {
+   "place": "DLF Golf and Country Club",
+   "distance": "16.2 km"
+  }
+ },
+ "Anand Niketan": {
+  "Metro": {
+   "place": "Sector 55-56 Metro Station",
+   "distance": "21.9 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Airport",
+   "distance": "37.1 km"
+  },
+  "Hospital": {
+   "place": "Vishwas Hospital",
+   "distance": "3.1 km"
+  },
+  "School": {
+   "place": "GD Goenka World School",
+   "distance": "2.1 km"
+  },
+  "College": {
+   "place": "K. R. Mangalam University",
+   "distance": "1.9 km"
+  }
+ },
+ "DLF The Belaire": {
+  "Metro": {
+   "place": "Sector 42-43 Metro station",
+   "distance": "1.2 km"
+  },
+  "Airport": {
+   "place": "IGI Airport",
+   "distance": "16.2 km"
+  },
+  "Mall": {
+   "place": "Horizon 1 Mall",
+   "distance": "600 m"
+  },
+  "Hospital": {
+   "place": "Paras Hospital",
+   "distance": "1.9 km"
+  },
+  "Leisure": {
+   "place": "DLF Golf and Country Club",
+   "distance": "850 m"
+  }
+ },
+ "Godrej Aria": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "31.2 km"
+  },
+  "Mall": {
+   "place": "Sapphire 83 Mall",
+   "distance": "6 km"
+  },
+  "Hospital": {
+   "place": "Miracles Apollo Cradle Hospital",
+   "distance": "5.5 km"
+  },
+  "School": {
+   "place": "Mount Olympus School, Sec 79",
+   "distance": "170 m"
+  },
+  "College": {
+   "place": "Singhania University, Manesar",
+   "distance": "10.4 km"
+  },
+  "Leisure": {
+   "place": "Nakhrola Stadium",
+   "distance": "5.7 km"
+  }
+ },
+ "Ansals Shiva Som Valley": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "36.7 km"
+  },
+  "Hospital": {
+   "place": "Vardaan Hospital & Trauma Centre",
+   "distance": "3.9 km"
+  },
+  "School": {
+   "place": "GD Goenka Signature School",
+   "distance": "1.4 km"
+  },
+  "College": {
+   "place": "K. R. Mangalam University",
+   "distance": "1.1 km"
+  }
+ },
+ "Vipul World": {
+  "Railway": {
+   "place": "Gurugram Railway Station",
+   "distance": "9.9 km"
+  },
+  "Mall": {
+   "place": "Airia Mall",
+   "distance": "6.4 km"
+  },
+  "Hospital": {
+   "place": "Polaris Hospital",
+   "distance": "2.3 km"
+  },
+  "School": {
+   "place": "GD Goenka School",
+   "distance": "1.8 km"
+  },
+  "Leisure": {
+   "place": "Tau Devi Lal Sports Complex",
+   "distance": "6.3 km"
+  }
+ },
+ "Central Park Flower Valley Aqua Front Towers": {
+  "School": {
+   "place": "G D Goenka World School",
+   "distance": "4 km"
+  },
+  "College": {
+   "place": "KR Mangalam University",
+   "distance": "3.7 km"
+  }
+ },
+ "Tulip Violet": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "30.3 km"
+  },
+  "Mall": {
+   "place": "Airia Mall Sector 68",
+   "distance": "5.8 km"
+  },
+  "Hospital": {
+   "place": "Ektaa Hospitals",
+   "distance": "3.9 km"
+  },
+  "School": {
+   "place": "Imperio School",
+   "distance": "1.9 km"
+  }
+ },
+ "Eldeco Accolade": {
+  "Hospital": {
+   "place": "Civil Hospital",
+   "distance": "1.4 km"
+  },
+  "School": {
+   "place": "GD Goenka World School",
+   "distance": "1.7 km"
+  },
+  "College": {
+   "place": "K.R. Mangalam University",
+   "distance": "2.2 km"
+  }
+ },
+ "M3M Natura": {
+  "Mall": {
+   "place": "Airia Mall",
+   "distance": "2.5 km"
+  },
+  "Hospital": {
+   "place": "Enkays Hospital",
+   "distance": "2.6 km"
+  },
+  "School": {
+   "place": "Ram Krishna Public School",
+   "distance": "2.9 km"
+  }
+ },
+ "Emaar Imperial Gardens": {
+  "Railway": {
+   "place": "Basai Dhankot Railway Station",
+   "distance": "3.7 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "24.2 km"
+  },
+  "Mall": {
+   "place": "Satya The Hive Mall",
+   "distance": "1.8 km"
+  },
+  "Hospital": {
+   "place": "The Signature Super Speciality Hospital",
+   "distance": "5.4 km"
+  },
+  "School": {
+   "place": "Gurugram Global Heights School",
+   "distance": "500 m"
+  },
+  "College": {
+   "place": "Sunrise University",
+   "distance": "5.7 km"
+  },
+  "Leisure": {
+   "place": "Nehru Stadium",
+   "distance": "8.7 km"
+  }
+ },
+ "Ireo City Plots": {
+  "Hospital": {
+   "place": "Indira Gandhi Eye Hospital",
+   "distance": "7 min"
+  },
+  "School": {
+   "place": "Heritage School",
+   "distance": "9 min"
+  },
+  "Leisure": {
+   "place": "Yonex Badminton Stadium",
+   "distance": "3 min"
+  }
+ },
+ "Parsvnath Exotica": {
+  "Metro": {
+   "place": "Sector 53-54 Metro Station",
+   "distance": "0.85 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "15.6 km"
+  },
+  "Mall": {
+   "place": "Sahara Mall",
+   "distance": "5.5 km"
+  },
+  "School": {
+   "place": "Shiv Nadar School",
+   "distance": "3.7 km"
+  },
+  "College": {
+   "place": "Sushant University",
+   "distance": "3.9 km"
+  },
+  "Leisure": {
+   "place": "DLF Golf and Country Club",
+   "distance": "4.2 km"
+  }
+ },
+ "Pioneer Urban Presidia": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "19.9 km"
+  },
+  "Mall": {
+   "place": "Airia Mall",
+   "distance": "6.9 km"
+  },
+  "Hospital": {
+   "place": "Apex Plus Hospital",
+   "distance": "1.2 km"
+  },
+  "School": {
+   "place": "Heritage Xperiential Learning School",
+   "distance": "1.1 km"
+  },
+  "Leisure": {
+   "place": "ZEN Golf Range & Academy",
+   "distance": "5.4 km"
+  }
+ },
+ "Suncity Platinum Towers": {
+  "Metro": {
+   "place": "MGF Metropolitan Mall",
+   "distance": "2.5 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "15.5 km"
+  },
+  "Mall": {
+   "place": "Plaza Mall",
+   "distance": "2.4 km"
+  },
+  "Hospital": {
+   "place": "Umkal Hospital",
+   "distance": "450 m"
+  },
+  "School": {
+   "place": "Lancers International School",
+   "distance": "6.4 km"
+  },
+  "College": {
+   "place": "Sushant University",
+   "distance": "7.7 km"
+  }
+ },
+ "Godrej Nature Plus": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "35.6 km"
+  },
+  "Mall": {
+   "place": "Signature Global Infinity Mall Sohna",
+   "distance": "2.3 km"
+  },
+  "Hospital": {
+   "place": "Sanjivani Hospital",
+   "distance": "7 km"
+  },
+  "School": {
+   "place": "Vidya Niketan Sr Sec School",
+   "distance": "4.7 km"
+  },
+  "College": {
+   "place": "K. R. Mangalam University",
+   "distance": "1.1 km"
+  }
+ },
+ "Bestech Park View Grand Spa": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "30 km"
+  },
+  "Mall": {
+   "place": "Sapphire 83 Mall",
+   "distance": "2.5 km"
+  },
+  "Hospital": {
+   "place": "Spectra Hospital",
+   "distance": "0.75 km"
+  },
+  "School": {
+   "place": "St. Xavier's High School",
+   "distance": "0.65 km"
+  }
+ },
+ "Shree Vardhman Victoria": {
+  "Mall": {
+   "place": "Airia Mall",
+   "distance": "5.9 km"
+  },
+  "Hospital": {
+   "place": "Sanjeevani Hospital - Child Specialist",
+   "distance": "4.2 km"
+  }
+ },
+ "Silverglades The Melia": {
+  "Mall": {
+   "place": "Global City Centre Mall",
+   "distance": "2.4 km"
+  },
+  "Hospital": {
+   "place": "Vardaan Hospital and Trauma Centre",
+   "distance": "4.7 km"
+  },
+  "School": {
+   "place": "Shambhu Dayal High School",
+   "distance": "1 km"
+  },
+  "College": {
+   "place": "GD Goenka University",
+   "distance": "2.6 km"
+  }
+ },
+ "Shree Vardhman Flora": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "30.5 km"
+  },
+  "Mall": {
+   "place": "IRIS Broadway Mall",
+   "distance": "2.2 km"
+  },
+  "Hospital": {
+   "place": "Aarvy Healthcare Hospital",
+   "distance": "2.3 km"
+  },
+  "School": {
+   "place": "Saraswati Model School",
+   "distance": "3.3 km"
+  },
+  "College": {
+   "place": "SGT University",
+   "distance": "11.3 km"
+  }
+ },
+ "Vatika Seven Elements": {
+  "Railway": {
+   "place": "Farrukh Nagar Railway Station",
+   "distance": "15.7 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "30 km"
+  },
+  "Mall": {
+   "place": "Newtown Square Mall",
+   "distance": "3.5 km"
+  },
+  "Hospital": {
+   "place": "Shri Balaji\u2019s Multispeciality Hospital",
+   "distance": "8 km"
+  },
+  "School": {
+   "place": "Euro International School",
+   "distance": "7.5 km"
+  },
+  "College": {
+   "place": "SGT University",
+   "distance": "9.6 km"
+  }
+ },
+ "Bellavista Central Park Resorts": {
+  "Metro": {
+   "place": "Huda Metro Station",
+   "distance": "7.3 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "20.3 km"
+  },
+  "Mall": {
+   "place": "Omaxe Celebration Mall",
+   "distance": "3 km"
+  },
+  "School": {
+   "place": "GD Goenka Public School",
+   "distance": "2.1 km"
+  },
+  "College": {
+   "place": "Sushant University",
+   "distance": "10.6 km"
+  },
+  "Leisure": {
+   "place": "Tau DeviLal Sports Complex",
+   "distance": "4.8 km"
+  }
+ },
+ "M3M Heights": {
+  "Metro": {
+   "place": "Rapid Metro Sector 56",
+   "distance": "5 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "22.8 km"
+  },
+  "Mall": {
+   "place": "M3m 65th Avenue Mall",
+   "distance": "0.25 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "3.5 km"
+  },
+  "School": {
+   "place": "DPS International School",
+   "distance": "0.85 km"
+  }
+ },
+ "Godrej Habitat": {
+  "Metro": {
+   "place": "Huda City Centre Metro Station",
+   "distance": "8.2 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "20.4 km"
+  },
+  "Mall": {
+   "place": "Star Mall",
+   "distance": "6.7 km"
+  },
+  "Hospital": {
+   "place": "Sneh Hospital",
+   "distance": "0.15 km"
+  },
+  "School": {
+   "place": "Gems International School",
+   "distance": "2.5 km"
+  },
+  "College": {
+   "place": "ICFAI University",
+   "distance": "9.8 km"
+  },
+  "Leisure": {
+   "place": "HUDA Mini Golf Course",
+   "distance": "5.8 km"
+  }
+ },
+ "Adani Brahma Samsara": {
+  "Metro": {
+   "place": "Sector 55-56 Rapid Metro",
+   "distance": "3.2 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "21 km"
+  },
+  "Mall": {
+   "place": "Paras Trinity Mall",
+   "distance": "1 km"
+  },
+  "Hospital": {
+   "place": "Indira Gandhi Eye Hospital",
+   "distance": "1.6 km"
+  },
+  "School": {
+   "place": "Heritage Xperiential Learning School",
+   "distance": "1.7 km"
+  },
+  "College": {
+   "place": "Sushant University",
+   "distance": "5.5 km"
+  },
+  "Leisure": {
+   "place": "Teri Golf Course",
+   "distance": "8.9 km"
+  }
+ },
+ "DLF The Grove": {
+  "Metro": {
+   "place": "Sector 53-54 Metro Station",
+   "distance": "2.1 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "16.9 km"
+  },
+  "Mall": {
+   "place": "Central Plaza Mall",
+   "distance": "1.8 km"
+  },
+  "Hospital": {
+   "place": "Paras Hospitals",
+   "distance": "4.2 km"
+  },
+  "School": {
+   "place": "Unicosmos School",
+   "distance": "2.8 km"
+  },
+  "College": {
+   "place": "Sushant University",
+   "distance": "2.5 km"
+  }
+ },
+ "Corona Optus": {
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "7.5 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "22.8 km"
+  },
+  "Mall": {
+   "place": "The Esplanade Mall",
+   "distance": "0.85 km"
+  },
+  "School": {
+   "place": "Green Field Public School",
+   "distance": "1.4 km"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "10.8 km"
+  },
+  "Leisure": {
+   "place": "Tau DeviLal Sports Complex",
+   "distance": "7.3 km"
+  }
+ },
+ "Central Park Flower Valley Flamingo Floors": {
+  "Mall": {
+   "place": "Sapphire Mall",
+   "distance": "1.2 km"
+  },
+  "Hospital": {
+   "place": "CK Birla Hospital",
+   "distance": "3.8 km"
+  },
+  "School": {
+   "place": "Basant Valley Global School",
+   "distance": "2.3 km"
+  }
+ },
+ "ROF Insignia Park 2": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "36.5 km"
+  },
+  "Mall": {
+   "place": "Reliance Trends Newtown Square Mall",
+   "distance": "6.2 km"
+  },
+  "Hospital": {
+   "place": "ESIC Hospital",
+   "distance": "8.8 km"
+  },
+  "School": {
+   "place": "Raghunath Bal Vidya Mandir School",
+   "distance": "3.7 km"
+  }
+ },
+ "Indiabulls Centrum Park": {
+  "Metro": {
+   "place": "Metro Hospital, Palam Vihar",
+   "distance": "7.5 km"
+  },
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "4.4 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "22.8 km"
+  },
+  "Mall": {
+   "place": "Gurgaon Dreamz Mall",
+   "distance": "5.7 km"
+  },
+  "School": {
+   "place": "S N International School",
+   "distance": "2.3 km"
+  },
+  "College": {
+   "place": "The NorthCap University",
+   "distance": "9.8 km"
+  },
+  "Leisure": {
+   "place": "HUDA Mini Golf Course",
+   "distance": "10.4 km"
+  }
+ },
+ "BPTP Fortuna": {
+  "Metro": {
+   "place": "Sector 55-56 Metro Station",
+   "distance": "10.7 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "25.4 km"
+  },
+  "Mall": {
+   "place": "Omaxe City Centre Mall",
+   "distance": "5.5 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "7.6 km"
+  },
+  "School": {
+   "place": "CD International School",
+   "distance": "5.2 km"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "8.8 km"
+  }
+ },
+ "Bestech Park View Spa Next": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "23.4 km"
+  },
+  "Mall": {
+   "place": "Omaxe City Centre Mall",
+   "distance": "3.5 km"
+  },
+  "Hospital": {
+   "place": "Ektaa Hospital",
+   "distance": "1.5 km"
+  },
+  "School": {
+   "place": "St. Xavier's School",
+   "distance": "3.4 km"
+  },
+  "College": {
+   "place": "KIIT College of Engineering",
+   "distance": "4 km"
+  },
+  "Leisure": {
+   "place": "HUDA Mini Golf Course",
+   "distance": "8.7 km"
+  }
+ },
+ "DLF The Pinnacle": {
+  "Mall": {
+   "place": "Ardee Mall",
+   "distance": "2.1 km"
+  },
+  "Hospital": {
+   "place": "Paras Hospital",
+   "distance": "1.2 km"
+  },
+  "School": {
+   "place": "Lancers International School",
+   "distance": "750 m"
+  },
+  "Leisure": {
+   "place": "Oyster's Water Park",
+   "distance": "4.2 km"
+  }
+ },
+ "Godrej Oasis": {
+  "Hospital": {
+   "place": "Aman Hospital",
+   "distance": "2.5 km"
+  },
+  "School": {
+   "place": "RPS International School",
+   "distance": "3.9 km"
+  }
+ },
+ "Anant Raj Estate Plots": {
+  "Metro": {
+   "place": "Sector 55-56 rapid metro station",
+   "distance": "5.7 km"
+  },
+  "Airport": {
+   "place": "IGI Airport",
+   "distance": "23 km"
+  },
+  "Hospital": {
+   "place": "Indira Gandhi Eye Hospital",
+   "distance": "2.9 km"
+  },
+  "School": {
+   "place": "The Shriram Millennium School",
+   "distance": "3.3 km"
+  }
+ },
+ "Mapsko The Icon 79": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "31.2 km"
+  },
+  "Mall": {
+   "place": "Sapphire 83 Mall",
+   "distance": "6 km"
+  },
+  "Hospital": {
+   "place": "Miracles Apollo Cradle Hospital",
+   "distance": "5.5 km"
+  },
+  "School": {
+   "place": "Narayana e-Techno School - Manesar",
+   "distance": "5.8 km"
+  },
+  "College": {
+   "place": "DPG Degree College",
+   "distance": "11.8 km"
+  },
+  "Leisure": {
+   "place": "Nakhrola Stadium",
+   "distance": "5.8 km"
+  }
+ },
+ "DLF Regal Gardens": {
+  "Hospital": {
+   "place": "Miracles Apollo Cradle Hospital",
+   "distance": "3.2 km"
+  },
+  "School": {
+   "place": "RPS International School",
+   "distance": "2.3 km"
+  }
+ },
+ "DLF The Icon": {
+  "Metro": {
+   "place": "Sector 42-43 Rapid Metro Station",
+   "distance": "750 m"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "16.3 km"
+  },
+  "Mall": {
+   "place": "Ardee Mall",
+   "distance": "2.2 km"
+  },
+  "Hospital": {
+   "place": "Paras Hospitals, Gurgaon",
+   "distance": "1.6 km"
+  },
+  "School": {
+   "place": "Heritage Intl Xperiential School",
+   "distance": "450 m"
+  },
+  "College": {
+   "place": "Sushant University",
+   "distance": "3.2 km"
+  }
+ },
+ "Vatika Sovereign Park": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "25.4 km"
+  },
+  "Mall": {
+   "place": "The Esplanade Mall",
+   "distance": "3.8 km"
+  },
+  "Hospital": {
+   "place": "Vibrant Hospital",
+   "distance": "3.8 km"
+  },
+  "School": {
+   "place": "Imperial Heritage School",
+   "distance": "3.2 km"
+  },
+  "College": {
+   "place": "SGT University",
+   "distance": "8.8 km"
+  }
+ },
+ "Vatika Sovereign Next": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "27.3 km"
+  },
+  "Mall": {
+   "place": "Sapphire 83 Mall",
+   "distance": "600 m"
+  },
+  "Hospital": {
+   "place": "Miracles Apollo Cradle Hospital",
+   "distance": "2.2 km"
+  },
+  "School": {
+   "place": "Delhi Public School, Sector 84",
+   "distance": "2.4 km"
+  },
+  "Leisure": {
+   "place": "Tau DeviLal Sports Complex",
+   "distance": "11.8 km"
+  }
+ },
+ "Central Park Flower Valley The Room": {
+  "Metro": {
+   "place": "Huda Metro Station",
+   "distance": "5.9 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "18.9 km"
+  },
+  "Mall": {
+   "place": "Raheja Mall",
+   "distance": "1.2 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "2.7 km"
+  },
+  "School": {
+   "place": "CD International School",
+   "distance": "5.6 km"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "4.7 km"
+  }
+ },
+ "M3M Sky Lofts": {
+  "Metro": {
+   "place": "Sector 55-56 Rapid Metro",
+   "distance": "8.8 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "23 km"
+  },
+  "Mall": {
+   "place": "Omex City Centre Mall",
+   "distance": "3.6 km"
+  },
+  "Hospital": {
+   "place": "Polaris Hospital",
+   "distance": "4.6 km"
+  },
+  "School": {
+   "place": "Vega School",
+   "distance": "2.5 km"
+  }
+ },
+ "Golden Park": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "40.9 km"
+  },
+  "Hospital": {
+   "place": "Vardaan Hospital & Trauma Centre",
+   "distance": "2.8 km"
+  },
+  "College": {
+   "place": "K.R. Mangalam University",
+   "distance": "20.8 km"
+  }
+ },
+ "Ireo Savannah": {
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "24.2 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "35.3 km"
+  },
+  "Mall": {
+   "place": "Airia Mall",
+   "distance": "11.6 km"
+  },
+  "Hospital": {
+   "place": "Civil Hospital",
+   "distance": "3.8 km"
+  },
+  "School": {
+   "place": "GD Goenka World School",
+   "distance": "1.9 km"
+  },
+  "College": {
+   "place": "KR Mangalam University Sohna",
+   "distance": "1.7 km"
+  }
+ },
+ "Satya Merano Greens": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "28.3 km"
+  },
+  "Mall": {
+   "place": "Satya The Hive Mall",
+   "distance": "3.5 km"
+  },
+  "Hospital": {
+   "place": "Vibrant Hospital",
+   "distance": "4.4 km"
+  },
+  "School": {
+   "place": "Excellere World School",
+   "distance": "3 km"
+  }
+ },
+ "ATS Kocoon": {
+  "Airport": {
+   "place": "IGIA Airport",
+   "distance": "5 km"
+  },
+  "School": {
+   "place": "Euro International School",
+   "distance": "210 m"
+  },
+  "Leisure": {
+   "place": "Daultabad Stadium",
+   "distance": "4.1 km"
+  }
+ },
+ "Paras Quartier": {
+  "Metro": {
+   "place": "Sector 55-56 Metro Station",
+   "distance": "5 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "20.1 km"
+  },
+  "Mall": {
+   "place": "South point Mall",
+   "distance": "7.9 km"
+  },
+  "Hospital": {
+   "place": "Paras Hospitals, Gurgaon",
+   "distance": "7.4 km"
+  },
+  "School": {
+   "place": "Pathways School Gurgaon",
+   "distance": "3.2 km"
+  },
+  "College": {
+   "place": "Sushant University",
+   "distance": "5 km"
+  },
+  "Leisure": {
+   "place": "Teri Golf Course",
+   "distance": "1.5 km"
+  }
+ },
+ "Ashiana Amarah": {
+  "Metro": {
+   "place": "Sant Soordas Sihi Metro Station",
+   "distance": "7.4 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "32.4 km"
+  },
+  "Mall": {
+   "place": "Newtown Square Mall",
+   "distance": "3.1 km"
+  },
+  "Hospital": {
+   "place": "Aarvy Hospital",
+   "distance": "3.2 km"
+  },
+  "School": {
+   "place": "Pranavananda International School",
+   "distance": "650 m"
+  }
+ },
+ "JMS Prime Land": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "31 km"
+  },
+  "Mall": {
+   "place": "Sapphire 83 Mall",
+   "distance": "7 km"
+  },
+  "Hospital": {
+   "place": "Aarvy Healthcare Hospital",
+   "distance": "3.5 km"
+  },
+  "School": {
+   "place": "RPS International School",
+   "distance": "3.4 km"
+  },
+  "College": {
+   "place": "SGT University",
+   "distance": "11.1 km"
+  }
+ },
+ "India Rashtra": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "28.5 km"
+  },
+  "Mall": {
+   "place": "The Esplanade Mall",
+   "distance": "7.4 km"
+  },
+  "Hospital": {
+   "place": "Sethi Hospital",
+   "distance": "9.4 km"
+  },
+  "School": {
+   "place": "Euro Intl School, Sector 37D, Gurugram",
+   "distance": "4.1 km"
+  },
+  "College": {
+   "place": "SGT University",
+   "distance": "11.9 km"
+  }
+ },
+ "Vipul Tatvam Villa": {
+  "Mall": {
+   "place": "Star Mall",
+   "distance": "2.3 km"
+  },
+  "School": {
+   "place": "The Sixth Element School",
+   "distance": "270 m"
+  }
+ },
+ "Orris Woodview Residencies": {
+  "Hospital": {
+   "place": "Arc Multi Speciality Hospital",
+   "distance": "4.3 km"
+  },
+  "School": {
+   "place": "Sanskar Jyoti School",
+   "distance": "1.1 km"
+  },
+  "College": {
+   "place": "SGT University",
+   "distance": "10.1 km"
+  }
+ },
+ "Emaar MGF Palm Hills": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "29.5 km"
+  },
+  "Mall": {
+   "place": "Sapphire 83 Mall",
+   "distance": "3.4 km"
+  },
+  "Hospital": {
+   "place": "Medeor Hospital, Manesar",
+   "distance": "7.3 km"
+  },
+  "School": {
+   "place": "Narayana e Techno School",
+   "distance": "2 km"
+  }
+ },
+ "Vatika City": {
+  "Hospital": {
+   "place": "Ektaa Hospital",
+   "distance": "2.1 km"
+  }
+ },
+ "DLF New Town Heights 1": {
+  "Airport": {
+   "place": "Airport",
+   "distance": "35.1 km"
+  },
+  "Hospital": {
+   "place": "Silver Streak Multi Speciality Hospital",
+   "distance": "2.8 km"
+  },
+  "School": {
+   "place": "RHM Public School",
+   "distance": "2.1 km"
+  }
+ },
+ "Vatika Gurgaon 21": {
+  "Metro": {
+   "place": "Huda Metro Station (Gurugram)",
+   "distance": "18.1 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "28 km"
+  },
+  "Mall": {
+   "place": "Sapphire 83 Mall",
+   "distance": "1.7 km"
+  },
+  "School": {
+   "place": "Euro International School, Sec 84",
+   "distance": "1.6 km"
+  },
+  "College": {
+   "place": "DPG Degree College",
+   "distance": "10.4 km"
+  }
+ },
+ "Signature The Roselia": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "32.7 km"
+  },
+  "Mall": {
+   "place": "Newtown Square Mall",
+   "distance": "3 km"
+  },
+  "College": {
+   "place": "Gurugram University Sector 87",
+   "distance": "6.5 km"
+  }
+ },
+ "Vatika Independent Floors": {
+  "Mall": {
+   "place": "Sapphire 83 Mall",
+   "distance": "1 km"
+  },
+  "Hospital": {
+   "place": "Miracles Apollo Cradle/Spectra Hospital",
+   "distance": "1.5 km"
+  },
+  "School": {
+   "place": "Vivek Model School",
+   "distance": "2 km"
+  },
+  "College": {
+   "place": "Singhania University, Manesar",
+   "distance": "9.5 km"
+  }
+ },
+ "Adani Tatva Estates": {
+  "Railway": {
+   "place": "Farrukh Nagar Railway Station",
+   "distance": "15.8 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "32.7 km"
+  },
+  "Mall": {
+   "place": "The Esplanade Mall",
+   "distance": "5.2 km"
+  },
+  "Hospital": {
+   "place": "Shri Balaji\u2019s Multispeciality Hospital",
+   "distance": "5.5 km"
+  },
+  "School": {
+   "place": "Euro International School",
+   "distance": "3.3 km"
+  }
+ },
+ "Emaar Palm Gardens": {
+  "Railway": {
+   "place": "Patli Railway Station",
+   "distance": "18.5 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "28.5 km"
+  },
+  "Mall": {
+   "place": "V'Lante Mall",
+   "distance": "1.5 km"
+  },
+  "Hospital": {
+   "place": "Badsa AMS Hospital",
+   "distance": "1.7 km"
+  },
+  "School": {
+   "place": "Matrikiran High School",
+   "distance": "1.2 km"
+  },
+  "Leisure": {
+   "place": "Nakhrola Stadium",
+   "distance": "4.6 km"
+  }
+ },
+ "Pareena Mi Casa": {
+  "Metro": {
+   "place": "Sector 55-56 Metro Station",
+   "distance": "9 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "27.8 km"
+  },
+  "Mall": {
+   "place": "Airia Mall",
+   "distance": "3.7 km"
+  },
+  "Hospital": {
+   "place": "W Pratiksha Hospital",
+   "distance": "7.9 km"
+  },
+  "School": {
+   "place": "The Vivekananda School",
+   "distance": "3.8 km"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "7 km"
+  },
+  "Leisure": {
+   "place": "Golden Greens Golf & Resorts",
+   "distance": "6.7 km"
+  }
+ },
+ "The Close North": {
+  "Metro": {
+   "place": "Sector 55-56 Metro Station",
+   "distance": "4.4 km"
+  },
+  "Railway": {
+   "place": "Basai Dhankot Railway Station",
+   "distance": "14.5 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "22.5 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "2.8 km"
+  },
+  "School": {
+   "place": "Lotus Valley International School",
+   "distance": "700 m"
+  },
+  "College": {
+   "place": "Sushant University",
+   "distance": "6 km"
+  }
+ },
+ "Emaar The Palm Springs": {
+  "Metro": {
+   "place": "Sector 53-54 Metro Station",
+   "distance": "2 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "16.8 km"
+  },
+  "Mall": {
+   "place": "Central Plaza Mall",
+   "distance": "1.7 km"
+  },
+  "Hospital": {
+   "place": "Sanar International Hospital",
+   "distance": "1.3 km"
+  },
+  "School": {
+   "place": "Lancers International School",
+   "distance": "3.2 km"
+  },
+  "College": {
+   "place": "Sushant University",
+   "distance": "2.5 km"
+  },
+  "Leisure": {
+   "place": "DLF Golf and Country Club",
+   "distance": "5.3 km"
+  }
+ },
+ "BPTP Park Serene": {
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "8.1 km"
+  },
+  "Hospital": {
+   "place": "Signature Hospital",
+   "distance": "650 m"
+  },
+  "School": {
+   "place": "Suncity School",
+   "distance": "900 m"
+  }
+ },
+ "Orchid IVY Floors": {
+  "Metro": {
+   "place": "Huda Metro Station (Gurugram)",
+   "distance": "4.8 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "19 km"
+  },
+  "Mall": {
+   "place": "Mall Fifty One",
+   "distance": "1.4 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "2.1 km"
+  },
+  "School": {
+   "place": "Euro Intl School Sec-51",
+   "distance": "1.2 km"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "2.2 km"
+  }
+ },
+ "ILD Greens": {
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "8.7 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "23.2 km"
+  },
+  "Mall": {
+   "place": "The Esplanade Mall",
+   "distance": "1.3 km"
+  },
+  "Hospital": {
+   "place": "K.D. Hospital",
+   "distance": "0.75 km"
+  },
+  "School": {
+   "place": "Green Field Public School",
+   "distance": "1.1 km"
+  },
+  "College": {
+   "place": "Sunrise University",
+   "distance": "2.7 km"
+  }
+ },
+ "Godrej Icon": {
+  "Hospital": {
+   "place": "Genesis Hospital",
+   "distance": "3.4 km"
+  },
+  "School": {
+   "place": "Saint Paul's School",
+   "distance": "1.8 km"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "15 km"
+  }
+ },
+ "Orris Aster Court Premier": {
+  "Metro": {
+   "place": "Propose Metro Station",
+   "distance": "10 min"
+  },
+  "Airport": {
+   "place": "IGI Airport",
+   "distance": "35 min"
+  },
+  "Mall": {
+   "place": "SS Omnia Mall",
+   "distance": "7 min"
+  },
+  "Hospital": {
+   "place": "Genesis Hospital",
+   "distance": "4 min"
+  },
+  "School": {
+   "place": "The Heritage Pride Modern School",
+   "distance": "3 min"
+  }
+ },
+ "M3M Latitude": {
+  "Metro": {
+   "place": "Sector 55-56 Metro Station",
+   "distance": "6.3 km"
+  },
+  "School": {
+   "place": "St. Xavier's High School",
+   "distance": "1.1 km"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "4.3 km"
+  }
+ },
+ "Emaar MGF Emerald Estate": {
+  "Metro": {
+   "place": "Sector 53-54 Metro Station",
+   "distance": "500 m"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "14.5 km"
+  },
+  "Mall": {
+   "place": "Central Plaza Mall",
+   "distance": "2.1 km"
+  },
+  "Hospital": {
+   "place": "Paras Hospitals, Gurgaon",
+   "distance": "1.8 km"
+  },
+  "School": {
+   "place": "Lancers International School",
+   "distance": "850 m"
+  },
+  "Leisure": {
+   "place": "DLF Golf and Country Club",
+   "distance": "3 km"
+  }
+ },
+ "Green Court": {
+  "Hospital": {
+   "place": "Silver Streak Hospital",
+   "distance": "1.4 km"
+  },
+  "School": {
+   "place": "Gurukul Preschool",
+   "distance": "1.6 km"
+  }
+ },
+ "TARC Maceo": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "34.3 km"
+  },
+  "Hospital": {
+   "place": "Silver Streak Multi Speciality Hospital",
+   "distance": "1.3 km"
+  },
+  "School": {
+   "place": "Rao Bharat Singh International School",
+   "distance": "1.8 km"
+  },
+  "College": {
+   "place": "Dronacharya College of Engineering",
+   "distance": "9.2 km"
+  },
+  "Leisure": {
+   "place": "Manesar Golf Course",
+   "distance": "5.9 km"
+  }
+ },
+ "Raheja Vanya": {
+  "Metro": {
+   "place": "Huda Metro Station",
+   "distance": "8.1 km"
+  },
+  "Railway": {
+   "place": "Sealdah Railway Station",
+   "distance": "6.5 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "21.5 km"
+  },
+  "Mall": {
+   "place": "Raheja Mall",
+   "distance": "240 m"
+  },
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "1.8 km"
+  },
+  "School": {
+   "place": "Euro International School, sector- 51",
+   "distance": "4.7 km"
+  },
+  "College": {
+   "place": "Sushant University",
+   "distance": "9.1 km"
+  }
+ },
+ "Paras Ekam Homes": {
+  "Airport": {
+   "place": "IGI Airport",
+   "distance": "45 min"
+  }
+ },
+ "Landmark The Homes 81": {
+  "Metro": {
+   "place": "Huda Metro Station (Gurugram)",
+   "distance": "20.4 km"
+  },
+  "Railway": {
+   "place": "Patli Railway Station",
+   "distance": "12.2 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "30.3 km"
+  },
+  "Hospital": {
+   "place": "Genesis Hospital",
+   "distance": "3.4 km"
+  },
+  "School": {
+   "place": "St. Xavier's High School",
+   "distance": "1.6 km"
+  },
+  "College": {
+   "place": "DPG Degree College",
+   "distance": "12.6 km"
+  }
+ },
+ "ROF Normanton Park": {
+  "Mall": {
+   "place": "Airia Mall",
+   "distance": "8.9 km"
+  },
+  "Hospital": {
+   "place": "Vardaan Hospital",
+   "distance": "7.6 km"
+  },
+  "School": {
+   "place": "GD Goenka High School",
+   "distance": "5.3 km"
+  },
+  "College": {
+   "place": "K.R. Mangalam University",
+   "distance": "4.7 km"
+  }
+ },
+ "Corona Greens": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "40.9 km"
+  },
+  "Mall": {
+   "place": "Global City Centre Mall",
+   "distance": "6.8 km"
+  },
+  "Hospital": {
+   "place": "Vardaan Hospital & Trauma Centre",
+   "distance": "2.9 km"
+  },
+  "School": {
+   "place": "GD Goenka World School",
+   "distance": "5.4 km"
+  },
+  "College": {
+   "place": "GD Goenka University, Gurugram",
+   "distance": "4.7 km"
+  }
+ },
+ "Umang Winter Hills": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "31.5 km"
+  },
+  "Mall": {
+   "place": "Entertainland Mall",
+   "distance": "5.5 km"
+  },
+  "Hospital": {
+   "place": "Miracles Apollo Hospital",
+   "distance": "4.5 km"
+  },
+  "School": {
+   "place": "Jhankar Senior Secondary School",
+   "distance": "1.2 km"
+  },
+  "College": {
+   "place": "Singhania University, Manesar",
+   "distance": "9.5 km"
+  }
+ },
+ "Puri Diplomatic Greens": {
+  "Metro": {
+   "place": "Metro Hospital, Palam Vihar",
+   "distance": "1.5 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "15 km"
+  },
+  "Mall": {
+   "place": "Gurgaon Dreamz Mall",
+   "distance": "7 km"
+  },
+  "School": {
+   "place": "Red Roses Public School",
+   "distance": "3.5 km"
+  },
+  "College": {
+   "place": "The NorthCap University",
+   "distance": "4.5 km"
+  }
+ },
+ "Silverglades Hightown Residences": {
+  "Metro": {
+   "place": "Iffco Chowk Metro Station",
+   "distance": "1.3 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "16.1 km"
+  },
+  "School": {
+   "place": "Shiv Nadar School",
+   "distance": "4.3 km"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "7.8 km"
+  },
+  "Leisure": {
+   "place": "Appu Ghar Water Park",
+   "distance": "2.8 km"
+  }
+ },
+ "Pioneer Park": {
+  "Metro": {
+   "place": "Sector 55-56 Rapid Metro",
+   "distance": "3 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "20.4 km"
+  },
+  "Hospital": {
+   "place": "W Pratiksha Hospital",
+   "distance": "1.9 km"
+  },
+  "School": {
+   "place": "Pathways School Gurgaon",
+   "distance": "6.9 km"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "4.5 km"
+  },
+  "Leisure": {
+   "place": "DLF Golf and Country Club",
+   "distance": "10.3 km"
+  }
+ },
+ "Anant Raj Ashok Estate": {
+  "Metro": {
+   "place": "Sector 55-56 Metro Station",
+   "distance": "3.7 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "23.1 km"
+  },
+  "Mall": {
+   "place": "Paras Trinity Mall",
+   "distance": "2.3 km"
+  },
+  "Hospital": {
+   "place": "W Pratiksha Hospital",
+   "distance": "3.6 km"
+  },
+  "School": {
+   "place": "Heritage Xperiential Learning School",
+   "distance": "3 km"
+  },
+  "College": {
+   "place": "BM College of Technology & Mgmt",
+   "distance": "9.6 km"
+  }
+ },
+ "Paras Dews": {
+  "Metro": {
+   "place": "MG Road Metro Station",
+   "distance": "11.4 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "19.4 km"
+  },
+  "Mall": {
+   "place": "NeoSquare Shopping Mall",
+   "distance": "1.3 km"
+  },
+  "Hospital": {
+   "place": "Chirag Hospital",
+   "distance": "2.4 km"
+  },
+  "School": {
+   "place": "Glorious World School",
+   "distance": "1.9 km"
+  },
+  "Leisure": {
+   "place": "Hamoni Golf Camp",
+   "distance": "8.5 km"
+  }
+ },
+ "Ireo The Corridors": {
+  "Metro": {
+   "place": "Huda Metro Station (Gurugram)",
+   "distance": "9.9 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "24.8 km"
+  },
+  "Mall": {
+   "place": "Paras Trinity Mall",
+   "distance": "3.7 km"
+  },
+  "School": {
+   "place": "Lovely Public School",
+   "distance": "2.9 km"
+  },
+  "College": {
+   "place": "KIIT College of Engineering",
+   "distance": "4.1 km"
+  },
+  "Leisure": {
+   "place": "Teri Golf Course",
+   "distance": "12.7 km"
+  }
+ },
+ "Assotech Blith": {
+  "Metro": {
+   "place": "Huda Metro Station (Gurugram)",
+   "distance": "13.7 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "26.5 km"
+  },
+  "Hospital": {
+   "place": "Signature Advanced Hospital",
+   "distance": "2.2 km"
+  },
+  "School": {
+   "place": "Gurugram Global Heights School",
+   "distance": "3.8 km"
+  }
+ },
+ "Bestech Park View Sanskruti": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "34.2 km"
+  },
+  "Mall": {
+   "place": "Sapphire 93 Mall",
+   "distance": "1.2 km"
+  },
+  "Hospital": {
+   "place": "Aarvy Healthcare Hospital",
+   "distance": "3.6 km"
+  },
+  "School": {
+   "place": "RPS International School Sector 89",
+   "distance": "3.7 km"
+  }
+ },
+ "Signature Global the Millennia": {
+  "Railway": {
+   "place": "Basai Dhancourt Railway Station",
+   "distance": "2 km"
+  },
+  "Hospital": {
+   "place": "Vedic Hospital",
+   "distance": "3.2 km"
+  },
+  "College": {
+   "place": "SGT Medical College",
+   "distance": "11.1 km"
+  }
+ },
+ "Orchid Island": {
+  "Metro": {
+   "place": "Rapid Metro Sector 55-56",
+   "distance": "4.9 km"
+  },
+  "Airport": {
+   "place": "IGI Airport",
+   "distance": "21.8 km"
+  },
+  "Hospital": {
+   "place": "Artemis Hospital",
+   "distance": "1.1 km"
+  },
+  "School": {
+   "place": "Garima Public School",
+   "distance": "1.6 km"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "2.6 km"
+  }
+ },
+ "Ramprastha The Edge Towers": {
+  "Hospital": {
+   "place": "K.D. Hospital",
+   "distance": "3.2 km"
+  },
+  "School": {
+   "place": "Suncity School",
+   "distance": "2.3 km"
+  }
+ },
+ "Pyramid Spring Valley": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "35.8 km"
+  },
+  "Mall": {
+   "place": "Airia Mall",
+   "distance": "12 km"
+  },
+  "Hospital": {
+   "place": "Vardaan Hospital",
+   "distance": "3.7 km"
+  },
+  "School": {
+   "place": "GD Goenka High School",
+   "distance": "1.3 km"
+  },
+  "College": {
+   "place": "K.R. Mangalam University",
+   "distance": "4.4 km"
+  }
+ },
+ "Bestech Park View Ananda": {
+  "Metro": {
+   "place": "Metro Station Kankrola sec 87",
+   "distance": "6.8 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "29.6 km"
+  },
+  "Mall": {
+   "place": "Sapphire 83 Mall",
+   "distance": "2.1 km"
+  },
+  "Hospital": {
+   "place": "Miracles Apollo Cradle /Spectra Hospital",
+   "distance": "0.8 km"
+  },
+  "School": {
+   "place": "St. Xavier's High School",
+   "distance": "1.9 km"
+  }
+ },
+ "Mapsko Casa Bella": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "28.2 km"
+  },
+  "Mall": {
+   "place": "Vatika City Centre Mall",
+   "distance": "2.9 km"
+  },
+  "School": {
+   "place": "Broadways International School",
+   "distance": "4.8 km"
+  },
+  "Leisure": {
+   "place": "HUDA Mini Golf Course",
+   "distance": "13.5 km"
+  }
+ },
+ "Mahindra Aura": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "16.9 km"
+  },
+  "Mall": {
+   "place": "Global Foyer Mall,  Palam Vihar",
+   "distance": "3.3 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital, Palam Vihar",
+   "distance": "2.2 km"
+  },
+  "School": {
+   "place": "Red Roses Public School",
+   "distance": "2.4 km"
+  },
+  "College": {
+   "place": "The NorthCap University",
+   "distance": "4 km"
+  }
+ },
+ "Godrej Air": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "29.2 km"
+  },
+  "Mall": {
+   "place": "Sapphire 83 Mall",
+   "distance": "4.4 km"
+  },
+  "Hospital": {
+   "place": "Shri Balaji\u2019s Multispeciality Hospital",
+   "distance": "10.2 km"
+  },
+  "School": {
+   "place": "Euro International School",
+   "distance": "3.8 km"
+  },
+  "College": {
+   "place": "Sushant University",
+   "distance": "19.8 km"
+  }
+ },
+ "Conscient Heritage Max": {
+  "Metro": {
+   "place": "Huda Metro Station",
+   "distance": "13.9 km"
+  },
+  "Railway": {
+   "place": "Basai Dhankot Railway Station",
+   "distance": "1.6 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "25.3 km"
+  },
+  "Mall": {
+   "place": "Ocus Medley Mall",
+   "distance": "700 m"
+  },
+  "School": {
+   "place": "Prime Scholars International School",
+   "distance": "2.9 km"
+  },
+  "College": {
+   "place": "DPG Degree College",
+   "distance": "7.6 km"
+  },
+  "Leisure": {
+   "place": "Nehru Stadium",
+   "distance": "6.6 km"
+  }
+ },
+ "Vipul Belmonte": {
+  "Metro": {
+   "place": "Sector 53/54 Metro Station",
+   "distance": "0.7 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "15.5 km"
+  },
+  "Mall": {
+   "place": "Central Plaza Mall",
+   "distance": "0.5 km"
+  },
+  "Hospital": {
+   "place": "Sanar International Hospital",
+   "distance": "0.5 km"
+  },
+  "School": {
+   "place": "Lancers International School",
+   "distance": "1.9 km"
+  },
+  "College": {
+   "place": "IILM University, Gurugram",
+   "distance": "3.7 km"
+  },
+  "Leisure": {
+   "place": "DLF Golf and Country Club",
+   "distance": "4.1 km"
+  }
+ },
+ "Unitech The Residences": {
+  "Metro": {
+   "place": "Huda Metro Station",
+   "distance": "6.6 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "19.6 km"
+  },
+  "Mall": {
+   "place": "Raheja Mall",
+   "distance": "2 km"
+  },
+  "College": {
+   "place": "Sushant University",
+   "distance": "9.9 km"
+  },
+  "Leisure": {
+   "place": "Tau DeviLal Sports Complex",
+   "distance": "4 km"
+  }
+ },
+ "ILD Grand": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "25.9 km"
+  },
+  "Mall": {
+   "place": "The Esplanade Mall",
+   "distance": "1.4 km"
+  },
+  "Hospital": {
+   "place": "K.D. Hospital",
+   "distance": "550 m"
+  },
+  "School": {
+   "place": "Green Field Public School",
+   "distance": "750 m"
+  },
+  "College": {
+   "place": "SGT UNIVERSITY",
+   "distance": "11.3 km"
+  }
+ },
+ "Signature Global Solera 2": {
+  "Airport": {
+   "place": "IGI Airport",
+   "distance": "10 min"
+  }
+ },
+ "Signature Global Solera": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "21.8 km"
+  },
+  "Mall": {
+   "place": "Gurgaon Dreamz Mall",
+   "distance": "6.9 km"
+  },
+  "Hospital": {
+   "place": "Chirag Hospital",
+   "distance": "5.9 km"
+  },
+  "College": {
+   "place": "The NorthCap University",
+   "distance": "10.4 km"
+  },
+  "Leisure": {
+   "place": "DLF Golf and Country Club",
+   "distance": "17.4 km"
+  }
+ },
+ "M3M Woodshire": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "21.2 km"
+  },
+  "School": {
+   "place": "The Shikshiyan School",
+   "distance": "1.9 km"
+  }
+ },
+ "Vatika India Next Plots": {
+  "Hospital": {
+   "place": "Genesis Hospital",
+   "distance": "2.5 km"
+  },
+  "School": {
+   "place": "St. Xavier's High School",
+   "distance": "3.8 km"
+  },
+  "Leisure": {
+   "place": "Nakhrola Stadium",
+   "distance": "4 km"
+  }
+ },
+ "MV Buildcon Precore City": {
+  "Hospital": {
+   "place": "Civil Hospital",
+   "distance": "1.7 km"
+  },
+  "School": {
+   "place": "KDM Public School, Sohna",
+   "distance": "1.1 km"
+  },
+  "College": {
+   "place": "GD Goenka University",
+   "distance": "3.5 km"
+  }
+ },
+ "Lion Infra Green Valley": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "35.8 km"
+  },
+  "Hospital": {
+   "place": "Vardaan Hospital & Trauma Centre",
+   "distance": "3.6 km"
+  },
+  "School": {
+   "place": "GD Goenka World School",
+   "distance": "1.4 km"
+  },
+  "College": {
+   "place": "GD Goenka University, Gurugram",
+   "distance": "1.6 km"
+  }
+ },
+ "Orchid Petals": {
+  "Hospital": {
+   "place": "Polaris Hospital",
+   "distance": "10 min"
+  }
+ },
+ "BPTP Mansions Park Prime": {
+  "Hospital": {
+   "place": "Govind Hospital",
+   "distance": "2.8 km"
+  },
+  "School": {
+   "place": "Diamond Public School",
+   "distance": "1.1 km"
+  }
+ },
+ "Emaar MGF Palm Terraces": {
+  "Metro": {
+   "place": "Sector 55-56 Metro Station",
+   "distance": "6.2 km"
+  },
+  "Airport": {
+   "place": "IGI Airport",
+   "distance": "22.8 km"
+  },
+  "Hospital": {
+   "place": "Ektaa Hospitals",
+   "distance": "1.9 km"
+  },
+  "School": {
+   "place": "Heritage School",
+   "distance": "2 km"
+  },
+  "College": {
+   "place": "ISBM College",
+   "distance": "2 km"
+  }
+ },
+ "Salcon The Verandas": {
+  "Mall": {
+   "place": "Central Plaza Mall",
+   "distance": "2.1 km"
+  },
+  "Hospital": {
+   "place": "Sanar International Hospital",
+   "distance": "1.7 km"
+  },
+  "School": {
+   "place": "Govt. Model Sanskriti Primary School",
+   "distance": "1 km"
+  }
+ },
+ "BPTP Park Generations": {
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "7.8 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "25 km"
+  },
+  "Mall": {
+   "place": "Gurgaon Dreamz Mall",
+   "distance": "6.2 km"
+  },
+  "Hospital": {
+   "place": "Sethi Hospital",
+   "distance": "5.2 km"
+  },
+  "School": {
+   "place": "Suncity School",
+   "distance": "750 m"
+  },
+  "College": {
+   "place": "Sunrise University",
+   "distance": "2.7 km"
+  },
+  "Leisure": {
+   "place": "Nehru Stadium",
+   "distance": "6.2 km"
+  }
+ },
+ "Zara Aavaas": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "20.2 km"
+  },
+  "Mall": {
+   "place": "Ardee Mall",
+   "distance": "11.4 km"
+  },
+  "Hospital": {
+   "place": "Tomar Hospital",
+   "distance": "3.5 km"
+  },
+  "School": {
+   "place": "Mps World School",
+   "distance": "0.8 km"
+  },
+  "Leisure": {
+   "place": "HUDA Mini Golf Course",
+   "distance": "6.8 km"
+  }
+ },
+ "Yashika 104": {
+  "Airport": {
+   "place": "IGI Airport",
+   "distance": "19.4 km"
+  },
+  "Mall": {
+   "place": "Gurgaon Dreamz Mall",
+   "distance": "4.7 km"
+  },
+  "Hospital": {
+   "place": "Shivai Hospital",
+   "distance": "1.9 km"
+  },
+  "School": {
+   "place": "Cambridge Montessori Preschool",
+   "distance": "2.6 km"
+  },
+  "College": {
+   "place": "Shree Balaji College",
+   "distance": "1 km"
+  },
+  "Leisure": {
+   "place": "Ajit Stadium Dhanwapur",
+   "distance": "700 m"
+  }
+ },
+ "Breez Global Heights 89": {
+  "Metro": {
+   "place": "HUDA Metro Station",
+   "distance": "18.8 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "28.6 km"
+  },
+  "Mall": {
+   "place": "Omaxe Celebration Mall",
+   "distance": "15.7 km"
+  },
+  "Hospital": {
+   "place": "Pushpanjali Hospital",
+   "distance": "12.6 km"
+  },
+  "School": {
+   "place": "Euro International School",
+   "distance": "3.3 km"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "16.4 km"
+  }
+ },
+ "Zara Rossa": {
+  "Metro": {
+   "place": "Dwarka Sector 21 Metro Station",
+   "distance": "9 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "16.7 km"
+  },
+  "Mall": {
+   "place": "Pacific D21 Mall",
+   "distance": "9.1 km"
+  },
+  "Hospital": {
+   "place": "Rion's Hospital",
+   "distance": "2.3 km"
+  },
+  "School": {
+   "place": "GEMS International School",
+   "distance": "6.2 km"
+  },
+  "College": {
+   "place": "The NorthCap University",
+   "distance": "6.5 km"
+  }
+ },
+ "Alpha Corp GurgaonOne 84": {
+  "Mall": {
+   "place": "Sapphire Mall",
+   "distance": "2.1 km"
+  },
+  "Hospital": {
+   "place": "Genesis Hospital",
+   "distance": "900 m"
+  },
+  "School": {
+   "place": "Cambridge Pre-School",
+   "distance": "550 m"
+  }
+ },
+ "Krrish Florence Estate": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "25.8 km"
+  },
+  "Mall": {
+   "place": "Omaxe Gurgaon Mall",
+   "distance": "3.7 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "4.8 km"
+  },
+  "School": {
+   "place": "The Vivekananda School",
+   "distance": "600 m"
+  },
+  "College": {
+   "place": "Suraj PG Degree College, Sec -75",
+   "distance": "2.4 km"
+  }
+ },
+ "Tulip Purple": {
+  "Metro": {
+   "place": "Sector 55-56 metro station",
+   "distance": "9.2 km"
+  },
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "12.8 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "23.4 km"
+  },
+  "Mall": {
+   "place": "Omaxe Gurgaon Mall",
+   "distance": "4.2 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "6.1 km"
+  },
+  "School": {
+   "place": "Indus World School",
+   "distance": "750 m"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "7.2 km"
+  },
+  "Leisure": {
+   "place": "Nehru Stadium",
+   "distance": "8.6 km"
+  }
+ },
+ "Tulip Ivory": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "28.5 km"
+  },
+  "Mall": {
+   "place": "Reach 3 Roads Shopping Mall",
+   "distance": "0.75 km"
+  },
+  "Hospital": {
+   "place": "Polaris Hospital",
+   "distance": "4.4 km"
+  },
+  "School": {
+   "place": "Indus World School",
+   "distance": "0.26 km"
+  },
+  "Leisure": {
+   "place": "SportsCube Center(Sports Complex)",
+   "distance": "1.7 km"
+  }
+ },
+ "Shree Vardhman City": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "36.6 km"
+  },
+  "Mall": {
+   "place": "Omaxe Gurgaon Mall",
+   "distance": "17 km"
+  },
+  "Hospital": {
+   "place": "Vardaan Hospital & Trauma Centre",
+   "distance": "2.8 km"
+  },
+  "School": {
+   "place": "GD Goenka World School",
+   "distance": "600 m"
+  },
+  "College": {
+   "place": "K. R. Mangalam University",
+   "distance": "1 km"
+  }
+ },
+ "Signature Global Prime": {
+  "Metro": {
+   "place": "Sector 55-56 Metro Station",
+   "distance": "4.4 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "22.6 km"
+  },
+  "Mall": {
+   "place": "Paras Trinity Mall",
+   "distance": "1.7 km"
+  },
+  "Hospital": {
+   "place": "Swastik Hospital",
+   "distance": "2 km"
+  },
+  "School": {
+   "place": "Pragyanam School",
+   "distance": "4.5 km"
+  },
+  "College": {
+   "place": "KIIT College of Engineering",
+   "distance": "9.7 km"
+  },
+  "Leisure": {
+   "place": "Golden Greens Golf & Resorts",
+   "distance": "13.4 km"
+  }
+ },
+ "Antriksh Heights": {
+  "School": {
+   "place": "MatriKiran High School",
+   "distance": "11 min"
+  }
+ },
+ "BPTP Pedestal": {
+  "Mall": {
+   "place": "Ninex Mall",
+   "distance": "700 m"
+  },
+  "Hospital": {
+   "place": "Ektaa Hospitals",
+   "distance": "4.1 km"
+  }
+ },
+ "Vatika Express City": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "32.6 km"
+  },
+  "Mall": {
+   "place": "The Esplanade Mall",
+   "distance": "8.3 km"
+  },
+  "Hospital": {
+   "place": "Shri Balaji\u2019s Multispeciality Hospital",
+   "distance": "8.6 km"
+  },
+  "School": {
+   "place": "Euro International School",
+   "distance": "6.4 km"
+  },
+  "College": {
+   "place": "SGT University",
+   "distance": "8.5 km"
+  }
+ },
+ "Pegasus Atulyam 83": {
+  "Metro": {
+   "place": "HUDA Metro Station",
+   "distance": "14.8 km"
+  },
+  "Railway": {
+   "place": "Basai Dhankot Railway Station",
+   "distance": "9.1 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "24.7 km"
+  },
+  "Mall": {
+   "place": "Sapphire 83 Mall",
+   "distance": "4.2 km"
+  },
+  "Hospital": {
+   "place": "Genesis Hospital",
+   "distance": "2.5 km"
+  },
+  "School": {
+   "place": "Euro International School",
+   "distance": "2.7 km"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "12.5 km"
+  }
+ },
+ "DLF The Summit": {
+  "Metro": {
+   "place": "Sector 53-54 Metro Station",
+   "distance": "2.9 km"
+  },
+  "Airport": {
+   "place": "IGI Airport",
+   "distance": "17.2 km"
+  },
+  "Mall": {
+   "place": "Central Plaza Mall",
+   "distance": "2.7 km"
+  },
+  "Hospital": {
+   "place": "Paras Hospital",
+   "distance": "4.5 km"
+  },
+  "School": {
+   "place": "Suncity School",
+   "distance": "3.3 km"
+  }
+ },
+ "The Close South": {
+  "School": {
+   "place": "Tagore Public School",
+   "distance": "1.1 km"
+  }
+ },
+ "Emaar Mgf Palm Terraces Select": {
+  "Metro": {
+   "place": "Sector 55/56 Metro Station",
+   "distance": "7.1 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "22.8 km"
+  },
+  "Mall": {
+   "place": "Omaxe Gurgaon Mall",
+   "distance": "2.6 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "2.8 km"
+  },
+  "College": {
+   "place": "Sushant University",
+   "distance": "7.8 km"
+  }
+ },
+ "Unitech Fresco": {
+  "Metro": {
+   "place": "Rapid Metro Station Sector 55 56",
+   "distance": "6.4 km"
+  },
+  "Airport": {
+   "place": "IGI Airport",
+   "distance": "21.2 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "1.9 km"
+  },
+  "School": {
+   "place": "The Paras World School",
+   "distance": "2.4 km"
+  }
+ },
+ "Unitech Escape": {
+  "Metro": {
+   "place": "Sector 55-56 Metro Station",
+   "distance": "5 km"
+  },
+  "Airport": {
+   "place": "IGI Airport",
+   "distance": "22.5 km"
+  },
+  "Mall": {
+   "place": "Airia Mall",
+   "distance": "4.6 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "2.3 km"
+  },
+  "School": {
+   "place": "St Xavier High School",
+   "distance": "0.3 km"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "3.3 km"
+  }
+ },
+ "Unitech Harmony": {
+  "Metro": {
+   "place": "Huda Metro Station (Gurugram)",
+   "distance": "9 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "22.8 km"
+  },
+  "Mall": {
+   "place": "M3M Cosmopolitan Mall",
+   "distance": "1.5 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "2 km"
+  },
+  "School": {
+   "place": "The Sylvan Trails School",
+   "distance": "2.4 km"
+  },
+  "College": {
+   "place": "Gurugram University",
+   "distance": "3.7 km"
+  },
+  "Leisure": {
+   "place": "Oyster's Water Park",
+   "distance": "8.2 km"
+  }
+ },
+ "Vatika The Seven Lamps": {
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "28.9 km"
+  },
+  "Mall": {
+   "place": "SS Omnia Mall",
+   "distance": "3.3 km"
+  },
+  "Hospital": {
+   "place": "Arc Multi Speciality Hospital",
+   "distance": "4.1 km"
+  },
+  "School": {
+   "place": "Knowledge Tree World School",
+   "distance": "4.4 km"
+  },
+  "Leisure": {
+   "place": "Nakhrola Stadium",
+   "distance": "3.4 km"
+  }
+ },
+ "BPTP Freedom Park Life": {
+  "School": {
+   "place": "Presidium School Gurgoan",
+   "distance": "1 min"
+  }
+ },
+ "DLF New Town Heights": {
+  "Metro": {
+   "place": "MG Road Metro Station",
+   "distance": "25.6 km"
+  },
+  "Airport": {
+   "place": "IGI Airport",
+   "distance": "35.3 km"
+  },
+  "Hospital": {
+   "place": "Sanjeevani Hospital",
+   "distance": "2.5 km"
+  },
+  "School": {
+   "place": "KLAY Play School",
+   "distance": "1.7 km"
+  }
+ },
+ "La Lagune": {
+  "Metro": {
+   "place": "Sector 54 Chowk Metro Station",
+   "distance": "950 m"
+  },
+  "Railway": {
+   "place": "Kheri Railway station",
+   "distance": "16.3 km"
+  },
+  "Airport": {
+   "place": "IGI Airport",
+   "distance": "17.6 km"
+  },
+  "Mall": {
+   "place": "Ardee Mall",
+   "distance": "4.6 km"
+  },
+  "Hospital": {
+   "place": "Paras Hospital",
+   "distance": "4.9 km"
+  },
+  "School": {
+   "place": "Gurugram Public School",
+   "distance": "4.6 km"
+  },
+  "College": {
+   "place": "BM College of Technology",
+   "distance": "6.8 km"
+  },
+  "Leisure": {
+   "place": "DLF Golf and Country Club",
+   "distance": "6.1 km"
+  }
+ },
+ "M3M My Den": {
+  "Metro": {
+   "place": "Sector 55-56 Metro Station",
+   "distance": "7 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "24.1 km"
+  },
+  "Mall": {
+   "place": "Omaxe Gurgaon Mall",
+   "distance": "4.8 km"
+  },
+  "Hospital": {
+   "place": "Park Hospital",
+   "distance": "4.1 km"
+  },
+  "School": {
+   "place": "Delhi Public School Gurugram Sector 67A",
+   "distance": "1.5 km"
+  },
+  "College": {
+   "place": "Sushant University",
+   "distance": "8.3 km"
+  },
+  "Leisure": {
+   "place": "Tau DeviLal Sports Complex",
+   "distance": "8.2 km"
+  }
+ },
+ "Suncity Avenue 102": {
+  "Airport": {
+   "place": "Delhi International Airport",
+   "distance": "34 min"
+  },
+  "Hospital": {
+   "place": "Signature Hospital",
+   "distance": "10 min"
+  }
+ },
+ "DLF Princeton Estate": {
+  "Metro": {
+   "place": "Sector 42-43 Metro Station",
+   "distance": "1.8 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "15.2 km"
+  },
+  "Mall": {
+   "place": "Ardee Mall",
+   "distance": "2.6 km"
+  },
+  "Hospital": {
+   "place": "Paras Hospital",
+   "distance": "2 km"
+  },
+  "School": {
+   "place": "The Shri Ram School Aravali",
+   "distance": "3.9 km"
+  },
+  "Leisure": {
+   "place": "DLF Golf and Country Club",
+   "distance": "3.7 km"
+  }
+ },
+ "Pyramid Urban Homes 2": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "29.4 km"
+  },
+  "Mall": {
+   "place": "Sapphire 83 Mall",
+   "distance": "3.2 km"
+  },
+  "School": {
+   "place": "St. Xavier's High School",
+   "distance": "2 km"
+  },
+  "Leisure": {
+   "place": "Nakhrola Stadium",
+   "distance": "3.8 km"
+  }
+ },
+ "Satya The Hermitage": {
+  "Metro": {
+   "place": "Metro Hospital, Palam Vihar",
+   "distance": "6.4 km"
+  },
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "3.3 km"
+  },
+  "Airport": {
+   "place": "Indira Gandhi International Airport",
+   "distance": "21.7 km"
+  },
+  "Mall": {
+   "place": "Gurgaon Dreamz Mall",
+   "distance": "4.6 km"
+  },
+  "School": {
+   "place": "S N International School",
+   "distance": "1.2 km"
+  },
+  "College": {
+   "place": "The NorthCap University",
+   "distance": "8.8 km"
+  }
+ },
+ "BPTP Spacio": {
+  "Railway": {
+   "place": "Gurgaon Railway Station",
+   "distance": "7 km"
+  },
+  "Mall": {
+   "place": "Gurgaon Dreamz Mall",
+   "distance": "7 km"
+  },
+  "Hospital": {
+   "place": "Sethi Hospital",
+   "distance": "5.5 km"
+  },
+  "School": {
+   "place": "Suncity School",
+   "distance": "0.2 km"
+  },
+  "College": {
+   "place": "Sunrise University",
+   "distance": "4 km"
+  }
+ },
+ "SS The Coralwood": {
+  "Airport": {
+   "place": "Indira Gandhi Intl Airport",
+   "distance": "28.1 km"
+  },
+  "Mall": {
+   "place": "Sapphire 83 Mall",
+   "distance": "2.7 km"
+  },
+  "Hospital": {
+   "place": "Aarvy Hospital",
+   "distance": "3.9 km"
+  },
+  "School": {
+   "place": "Delhi Public School, Sector 84",
+   "distance": "1.3 km"
+  },
+  "College": {
+   "place": "DPG Degree College",
+   "distance": "10.4 km"
+  },
+  "Leisure": {
+   "place": "Nakhrola Stadium",
+   "distance": "5.2 km"
+  }
+ }
+}

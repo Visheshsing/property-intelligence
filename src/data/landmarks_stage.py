@@ -6,8 +6,9 @@ from pathlib import Path
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-from src.landmarks import build_landmarks
-from src.paths import CLEANED_DIR, RAW_DIR, REPORTS_DIR
+from src.config import load_config
+from src.landmarks import build_landmarks, project_distances
+from src.paths import CLEANED_DIR, EXTERNAL_DIR, RAW_DIR, REPORTS_DIR
 
 
 def main() -> None:
@@ -16,6 +17,9 @@ def main() -> None:
     REPORTS_DIR.mkdir(exist_ok=True)
     out = build_landmarks(raw, cleaned)
     (REPORTS_DIR / "landmarks.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
+    file = load_config().data.projects_file
+    projects = pd.read_csv(EXTERNAL_DIR / file, usecols=["PropertyName", "LocationAdvantages"]) if file else pd.DataFrame(columns=["PropertyName", "LocationAdvantages"])
+    (REPORTS_DIR / "project_distances.json").write_text(json.dumps(project_distances(projects), indent=1), encoding="utf-8")
     print(f"landmarks for {len(out)} areas")
 
 

@@ -28,7 +28,7 @@ The budget never feeds the price model; it only filters and ranks listings.
 | Simple baseline (area's median ₹/sq ft × size) | 11.7% | 74 |
 
 - The "likely range" covers **80.8%** of unseen listings (target 80%): split-conformal prediction, calibrated on its own split.
-- Models compared (CV error / test error, ₹ Lac): Ridge 99 / 98, LightGBM 69 / 66, **XGBoost 67 / 66**, CatBoost 77 / 71. Prices are shown in Lac (1 Cr = 100 Lac) throughout the app.
+- Models compared (CV error / test error, ₹ Lac): Ridge 99 / 98, LightGBM 69 / 66, **XGBoost 67 / 66**, CatBoost 77 / 71. Prices are shown in Lac below 1 Cr and in Cr from 1 Cr up (100 Lac = 1 Cr).
 - Honest reading: for a _typical_ listing the model is about as close as a strong area-average baseline. It is better on
   unusual and expensive properties (11% lower average error), and it adds a reliable range and the reasons behind each
   estimate. Listing prices are **asking prices**, which limits how accurate any model can be on this data.

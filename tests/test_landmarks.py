@@ -44,3 +44,20 @@ def test_roads_and_vague_names_are_not_landmarks():
     assert categorize("Golf Course Extension Road") is None
     assert categorize("Sector Metro Station") is None
     assert categorize("Sector 54 Chowk Metro Station") == "Metro"
+
+
+def test_parse_distance_units():
+    from src.landmarks import parse_distance
+
+    assert parse_distance("2.5 KM") == (2.5, "2.5 km") and parse_distance("800 Meter") == (0.8, "800 m")
+    assert parse_distance("450 m")[1] == "450 m" and parse_distance("10 mins drive")[1] == "10 min"
+    assert parse_distance("close proximity") is None
+
+
+def test_project_distances_keep_nearest_of_each_kind():
+    from src.landmarks import project_distances
+
+    raw = pd.DataFrame({"PropertyName": ["P"], "LocationAdvantages": [
+        "{'Far Metro Station': '9 KM', 'Near Metro Station': '800 Meter', 'IGI Airport': '14 KM', 'Dwarka Expy': '1 KM'}"]})
+    out = project_distances(raw)["P"]
+    assert out["Metro"] == {"place": "Near Metro Station", "distance": "800 m"} and out["Airport"]["distance"] == "14 km" and len(out) == 2

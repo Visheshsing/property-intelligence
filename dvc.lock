@@ -262,6 +262,11 @@ stages:
       md5: 7a4a62e82dbbc51fb67d0d4cfc11e130.dir
       size: 1452895
       nfiles: 2
+    - path: data/external
+      hash: md5
+      md5: 63c8d97fccbe49f7cd50b7f80d31ab4e.dir
+      size: 10965914
+      nfiles: 4
     - path: data/raw
       hash: md5
       md5: f1da05f803055c51f8e2528367f96b54.dir
@@ -269,14 +274,21 @@ stages:
       nfiles: 1
     - path: src/data/landmarks_stage.py
       hash: md5
-      md5: 52d69fa3e6bb77bc2a33b739043a40b6
-      size: 778
+      md5: 9585cd290bce7de192958360d964ad69
+      size: 1212
     - path: src/landmarks.py
       hash: md5
-      md5: e4c66233625161d34b9bc1fbad458123
-      size: 2702
+      md5: 312afdc5dd62e80095bb5c4f08141691
+      size: 4430
+    params:
+      params.yaml:
+        data.projects_file: real_estate_data - real_estate_data.csv
     outs:
     - path: reports/landmarks.json
       hash: md5
       md5: 721e567d02d6235c56c78fa909a24683
       size: 149645
+    - path: reports/project_distances.json
+      hash: md5
+      md5: 1a231b288f17957adadaafac146da219
+      size: 107714

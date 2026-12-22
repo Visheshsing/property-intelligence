@@ -147,8 +147,10 @@ def listing_search(city: str, property_type: str = Query(pattern="^(flat|house|p
     projects = get_projects()
     launches = new_launches(projects, budget, bhk, sector) if len(projects) else projects
     keep = [c for c in ("project", "sector", "bhk", "price_min_cr", "price_max_cr", "fit", "link") if c in launches.columns]
+    distances = read_report("project_distances.json")
     launch_rows = [{**{k: v for k, v in r.items() if k not in ("price_min_cr", "price_max_cr")},
-                    "min_lac": _lac(r.get("price_min_cr")), "max_lac": _lac(r.get("price_max_cr"))}
+                    "min_lac": _lac(r.get("price_min_cr")), "max_lac": _lac(r.get("price_max_cr")),
+                    "distances": distances.get(r.get("project"), {})}
                    for r in _records(launches[keep])] if len(launches) else []
     return {"listings": _listing_cards(recs), "launches": launch_rows,
             "nothing_in_budget": bool(len(recs) and not recs["within_budget"].any())}
