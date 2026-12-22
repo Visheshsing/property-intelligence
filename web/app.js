@@ -23,12 +23,16 @@ const fail = e => { $app.innerHTML = `<div class="error">Something went wrong: $
 const empty = (a, b) => `<div class="card empty"><b>${a}</b>${b ? `<br>${b}` : ""}</div>`;
 const head = (h, s) => `<h1>${h}</h1><p class="sub">${s}</p>`;
 
+function cardPlaces(p) {
+  const e = Object.entries(p || {});
+  return e.length ? `<div class="cardplaces"><b>Nearby</b>${e.map(([k, v]) => `<div>${ICONS[k] || "📍"} ${esc(v[0])}</div>`).join("")}</div>` : "";
+}
 function listingCard(l) {
   const deal = l.deal ? `<span class="badge ${l.deal === "Good deal" ? "good" : l.deal === "Above market" ? "above" : ""}">${esc(l.deal)}</span>` : "";
   const beds = l.bhk ? `${l.bhk} BHK · ` : "";
   return `<article class="card listing">${l.art}<div class="body"><h3>${esc(l.title)}</h3><div class="price">${lac(l.price_lac)}</div>
     <div class="meta">${beds}${num(l.area_sqft)} sq ft${l.fair_lac ? ` · fair price ${lac(l.fair_lac)}` : ""}</div>${deal}
-    ${l.reason ? `<div class="meta">${esc(l.reason)}</div>` : ""}${l.link ? `<a class="open" href="${esc(l.link)}" target="_blank" rel="noopener">Open listing →</a>` : ""}</div></article>`;
+    ${l.reason ? `<div class="meta">${esc(l.reason)}</div>` : ""}${cardPlaces(l.places)}${l.link ? `<a class="open" href="${esc(l.link)}" target="_blank" rel="noopener">Open listing →</a>` : ""}</div></article>`;
 }
 function bars(rows, label, value, fmt, cls = "") {
   const max = Math.max(...rows.map(r => Math.abs(value(r))), 1);

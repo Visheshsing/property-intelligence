@@ -48,6 +48,21 @@ def parse_places(text) -> list[str]:
     return list(dict.fromkeys(c.title() if c.islower() else c for c in cleaned if len(c) > 2))  # de-duplicate, keep order
 
 
+def listing_landmarks(raw: pd.DataFrame, per_kind: int = 2) -> dict[str, dict[str, list[str]]]:
+    """{property_id: {kind: [places]}}: the landmarks each listing names as nearby, in the order the seller listed them."""
+    out: dict = {}
+    for pid, text in zip(raw["property_id"], raw["nearbyLocations"]):
+        found: dict = {}
+        for place in parse_places(text):
+            kind = categorize(place)
+            if kind and len(found.setdefault(kind, [])) < per_kind:
+                found[kind].append(place)
+        found = {k: v for k, v in found.items() if v}
+        if found:
+            out[pid] = dict(sorted(found.items(), key=lambda kv: list(CATEGORIES).index(kv[0])))
+    return out
+
+
 def build_landmarks(raw: pd.DataFrame, cleaned: pd.DataFrame, per_kind: int = 3) -> dict[str, dict[str, list[str]]]:
     """{sector: {kind: [most-mentioned places]}} for every sector with at least one landmark."""
     sector_of = cleaned.drop_duplicates("property_id").set_index("property_id")["sector"]

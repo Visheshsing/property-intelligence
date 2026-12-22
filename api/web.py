@@ -44,6 +44,10 @@ def _places(sector: str) -> dict:
     return read_report("landmarks.json").get(sector, {})
 
 
+def _listing_places() -> dict:
+    return read_report("listing_landmarks.json")
+
+
 def _lac(x) -> float | None:
     return None if x is None or pd.isna(x) else round(float(cr_to_lac(x)), 1)
 
@@ -54,7 +58,7 @@ def _areas(listings: pd.DataFrame) -> pd.Series:
 
 
 def _listing_cards(df: pd.DataFrame) -> list[dict]:
-    out = []
+    out, places = [], _listing_places()
     for i, r in df.iterrows():
         beds = None if pd.isna(r.get("bedrooms")) else int(r["bedrooms"])
         out.append({
@@ -62,7 +66,7 @@ def _listing_cards(df: pd.DataFrame) -> list[dict]:
             "type": r["property_type"], "sector": r["sector"], "bhk": beds, "area_sqft": round(float(r["area_sqft"])),
             "price_lac": _lac(r["price_cr"]), "fair_lac": _lac(r.get("fair_price_cr")),
             "deal": r.get("deal_label"), "reason": r.get("reason"), "within_budget": bool(r.get("within_budget", True)),
-            "link": r["link"] if isinstance(r.get("link"), str) else None, "art": property_art(r["property_type"], seed=int(i)),
+            "places": places.get(r.get("property_id"), {}), "link": r["link"] if isinstance(r.get("link"), str) else None, "art": property_art(r["property_type"], seed=int(i)),
         })
     return out
 

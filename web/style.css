@@ -68,3 +68,4 @@ td.num,th.num{text-align:right}.up{color:var(--bad)}.down{color:var(--good)}
 .dist{font-size:.85rem;white-space:nowrap}.dist b{color:var(--brand-dark)}
 .meta-label{font-weight:700;color:var(--muted);text-transform:uppercase;font-size:.78rem;letter-spacing:.04em}
 .big{font-size:2.2rem}
+.cardplaces{margin-top:6px;padding-top:6px;border-top:1px solid #E5E7EB;font-size:.84rem;color:var(--muted)}.cardplaces b{color:var(--ink);display:block}

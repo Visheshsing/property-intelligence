@@ -61,3 +61,13 @@ def test_project_distances_keep_nearest_of_each_kind():
         "{'Far Metro Station': '9 KM', 'Near Metro Station': '800 Meter', 'IGI Airport': '14 KM', 'Dwarka Expy': '1 KM'}"]})
     out = project_distances(raw)["P"]
     assert out["Metro"] == {"place": "Near Metro Station", "distance": "800 m"} and out["Airport"]["distance"] == "14 km" and len(out) == 2
+
+
+def test_listing_landmarks_are_per_property_and_skip_non_landmarks():
+    from src.landmarks import listing_landmarks
+
+    raw = pd.DataFrame({"property_id": ["a", "b"], "nearbyLocations": [
+        "['Hdfc bank', 'Huda City Centre Metro Station', 'Sahara Mall', 'Max Hospital', 'Fortis Hospital', 'Third Hospital']", "['Cafe']"]})
+    out = listing_landmarks(raw)
+    assert out["a"]["Metro"] == ["Huda City Centre Metro Station"] and out["a"]["Hospital"] == ["Max Hospital", "Fortis Hospital"]
+    assert "b" not in out

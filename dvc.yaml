@@ -51,6 +51,8 @@ stages:
           cache: false
       - reports/project_distances.json:
           cache: false
+      - reports/listing_landmarks.json:
+          cache: false
 
   features:
     cmd: python src/features/featureeng.py
