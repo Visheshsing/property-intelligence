@@ -4,14 +4,19 @@ from pathlib import Path
 import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import load_listings, load_metrics, setup
+from common import listing_fair_prices, load_listings, load_metrics, load_model, setup  # noqa: E402
 
-from streamlit_app.ui import hero, show_cards
+from src.recommend import deal_label, featured_listings  # noqa: E402
+from streamlit_app.art import hero_art, property_art  # noqa: E402
+from streamlit_app.ui import hero_banner, listing_card, show_cards  # noqa: E402
 
 setup("Home", "🏠")
-hero("Property Intelligence", "Find out what a property should cost, why, and which real listings fit your budget.")
+hero_banner("Know what a property is really worth",
+            "Get a price estimate with a likely range and the reasons behind it, compare nearby areas, "
+            "and find real listings that fit your budget.", hero_art())
+st.page_link("pages/1_Prediction.py", label="🔮 Estimate a price", icon=None)
 
-df, metrics = load_listings(), load_metrics()
+df, metrics, model = load_listings(), load_metrics(), load_model()
 best = metrics["models"][metrics["best_model"]]
 show_cards([
     ("Listings analysed", f"{len(df):,}", "flats, houses and plots"),
@@ -20,21 +25,36 @@ show_cards([
      "of the asking price on listings the model never saw"),
     ("Range reliability", f"{metrics['coverage_on_test']:.0%}", "of unseen listings fell inside the shown range"),
 ])
-st.write("")
 
+st.subheader("Featured listings")
+st.caption("Listings priced furthest below what the model thinks they should cost. Always check the details yourself.")
+fair = listing_fair_prices(model, df)
+picks = featured_listings(df, fair, n=6)
+if picks.empty:
+    st.info("No featured listings yet.")
+else:
+    labels = {"flat": "Flat", "house": "Independent house", "plot": "Plot"}
+    for start in range(0, len(picks), 3):
+        for col, (i, r) in zip(st.columns(3), picks.iloc[start:start + 3].iterrows()):
+            beds = "" if str(r["property_type"]) == "plot" else f"{int(r['bedrooms'])} BHK · "
+            card = listing_card(property_art(r["property_type"], seed=i),
+                                f"{labels.get(r['property_type'], 'Property')} in {str(r['sector']).title()}",
+                                f"₹ {r['price_cr']:.2f} Cr", f"{beds}{r['area_sqft']:,.0f} sq ft · fair price ₹{r['fair_price_cr']:.2f} Cr",
+                                deal_label(r["price_cr"], r["fair_price_cr"]), r["link"])
+            col.markdown(card, unsafe_allow_html=True)
+
+st.subheader("What you can do")
 a, b, c = st.columns(3)
-with a:
-    with st.container(border=True):
-        st.subheader("🔮 Price estimate")
-        st.write("Pick an area, size and budget. Get a price, a likely range, and the reasons behind it, plus listings that fit.")
-        st.page_link("pages/1_Prediction.py", label="Estimate a price →")
-with b:
-    with st.container(border=True):
-        st.subheader("💡 Find listings")
-        st.write("Browse real listings that match your budget and needs, with a label showing which are good deals. See new launches too.")
-        st.page_link("pages/2_Recommendation.py", label="Find listings →")
+with a, st.container(border=True):
+    st.markdown("#### 🔮 Price estimate")
+    st.write("Pick an area, size and budget, then click Predict. See the price, the range, why, and nearby areas.")
+    st.page_link("pages/1_Prediction.py", label="Estimate a price →")
+with b, st.container(border=True):
+    st.markdown("#### 💡 Find listings")
+    st.write("Browse real listings that match your budget, with good-deal labels. New launches too.")
+    st.page_link("pages/2_Recommendation.py", label="Find listings →")
 with c, st.container(border=True):
-    st.subheader("📊 Market insights")
+    st.markdown("#### 📊 Market insights")
     st.write("See which areas cost the most, what each extra bedroom adds, and where the best value is.")
     st.page_link("pages/3_Analytics.py", label="Explore the market →")
 st.caption("Prices are asking prices from property listings, not final sale prices. See **How accurate is this?** for details.")

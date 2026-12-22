@@ -98,3 +98,21 @@ def new_launches(projects: pd.DataFrame, budget_cr: float, bhk: int, sector: str
         df["rank"] = df["rank"] + np.where(df["sector"] == sector, 0.0, 0.5)
     df["closeness"] = (df["price_max_cr"] - budget_cr).abs()
     return df.sort_values(["rank", "closeness"]).head(top_n).drop(columns=["rank", "closeness"]).reset_index(drop=True)
+
+
+def featured_listings(listings: pd.DataFrame, fair_price: pd.Series, n: int = 6) -> pd.DataFrame:
+    """Showcase picks for the home page: the biggest discounts to fair price, taking one of each property type first."""
+    if listings.empty:
+        return listings.assign(fair_price_cr=pd.Series(dtype=float), discount=pd.Series(dtype=float))
+    df = listings.copy()
+    df["fair_price_cr"] = fair_price.reindex(df.index)
+    df = df[df["link"].notna() & (df["fair_price_cr"] > 0)]
+    df["discount"] = (df["fair_price_cr"] - df["price_cr"]) / df["fair_price_cr"]
+    ranked = {t: g.sort_values("discount", ascending=False) for t, g in df.groupby("property_type")}
+    picks, depth = [], 0
+    while len(picks) < n and any(depth < len(g) for g in ranked.values()):
+        for kind in ("flat", "house", "plot"):
+            if kind in ranked and depth < len(ranked[kind]) and len(picks) < n:
+                picks.append(ranked[kind].iloc[depth])
+        depth += 1
+    return pd.DataFrame(picks).reset_index(drop=True) if picks else df.iloc[0:0]

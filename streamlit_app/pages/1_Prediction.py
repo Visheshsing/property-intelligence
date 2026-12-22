@@ -7,12 +7,13 @@ import streamlit as st
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from common import listing_fair_prices, load_listings, load_metrics, load_model, sector_options, setup
 
+from src.nearby import nearby_estimates
 from src.predict import AGES, FACINGS, FURNISH_LEVELS, budget_message, estimate
 from src.recommend import recommend
 from streamlit_app.ui import BAD, GOOD, deal_badge, empty_state, friendly_error, hero, takeaway
 
 setup("Price estimate", "🔮")
-hero("Price estimate", "Tell us about the property. Everything below updates as you change it.")
+hero("Price estimate", "Tell us about the property, then click Predict price.")
 
 listings, model, metrics = load_listings(), load_model(), load_metrics()
 fair = listing_fair_prices(model, listings)
@@ -49,8 +50,21 @@ with st.container(border=True):
             extras["balconies"] = e3.number_input("Balconies", 0, 5, 1)
             extras["servant_room"] = e4.checkbox("Servant room")
 
+current = {"city": city, "sector": sector, "property_type": ptype, "area_sqft": float(area), "bhk": bhk, **extras}
+if st.button("🔮 Predict price", key="predict", type="primary"):
+    st.session_state["snapshot"] = {"inputs": current, "budget": budget}
+
+snapshot = st.session_state.get("snapshot")
+if snapshot is None:
+    empty_state("Choose your filters above, then click **Predict price** to see the estimate, nearby areas and listings.")
+    st.stop()
+if snapshot["inputs"] != current or snapshot["budget"] != budget:
+    st.info("Your filters changed. Click **Predict price** to update the results below.")
+inputs, budget = snapshot["inputs"], snapshot["budget"]
+city, sector, ptype, area, bhk = inputs["city"], inputs["sector"], inputs["property_type"], inputs["area_sqft"], inputs["bhk"]
+
 try:
-    est = estimate(model, metrics, city=city, sector=sector, property_type=ptype, area_sqft=float(area), bhk=bhk, **extras)
+    est = estimate(model, metrics, **inputs)
 except ValueError as exc:
     friendly_error(f"Please check your inputs: {exc}")
     st.stop()
@@ -85,7 +99,21 @@ with right:
         takeaway(f"{top['label']} is the biggest factor here: it {'adds about' if top['direction'] == 'up' else 'takes off about'} "
                  f"₹{abs(top['effect_cr']):.2f} Cr compared with a typical property.")
 
-st.markdown("**3. Recommended for you** (same filters)")
+st.markdown("**3. Nearby areas** (same property, same size)")
+nearby = nearby_estimates(model, listings, inputs, est.price_cr)
+if nearby.empty:
+    empty_state("No nearby areas to compare for this location.", "Nearby areas are found by sector number, so named localities have none.")
+else:
+    cheaper = nearby.loc[nearby["diff_pct"].idxmin()]
+    if cheaper["diff_pct"] < -3:
+        takeaway(f"{cheaper['sector'].title()} is about {abs(cheaper['diff_pct']):.0f}% cheaper for the same property.")
+    st.dataframe(nearby.rename(columns={"sector": "Area", "price_cr": "Estimated price (Cr)", "diff_pct": "Compared with your area (%)",
+                                        "listings": "Listings"}), hide_index=True, width="stretch",
+                 column_config={"Estimated price (Cr)": st.column_config.NumberColumn(format="%.2f"),
+                                "Compared with your area (%)": st.column_config.NumberColumn(format="%+.0f%%")})
+    st.caption("Nearby means a close sector number. It is not exact distance.")
+
+st.markdown("**4. Recommended for you** (same filters)")
 pool = listings[(listings["property_type"] == ptype) & (listings["city"] == city)]
 recs = recommend(pool, budget, bhk or 3, area, sector, top_n=6, fair_price=fair)
 if recs.empty:

@@ -8,7 +8,7 @@ pipeline:
 	$(PY) -m dvc repro
 
 app:
-	$(PY) -m streamlit run streamlit_app/Home.py
+	$(PY) -m streamlit run streamlit_app/app.py
 
 api:
 	$(PY) -m uvicorn api.main:app --reload

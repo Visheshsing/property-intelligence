@@ -6,6 +6,7 @@ import streamlit as st
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from common import listing_fair_prices, load_listings, load_model, load_projects, sector_options, setup
 
+from src.nearby import nearby_sectors
 from src.recommend import new_launches, recommend
 from streamlit_app.ui import deal_badge, empty_state, hero, takeaway
 
@@ -22,6 +23,7 @@ budget = st.sidebar.number_input("Budget (₹ Cr)", 0.1, 500.0, 2.0, step=0.1)
 bhk = st.sidebar.select_slider("Bedrooms (BHK)", options=[1, 2, 3, 4, 5, 6], value=3) if ptype != "plot" else None
 sectors = sector_options(df, city, ptype)
 sector = st.sidebar.selectbox("Preferred area (optional)", [None] + sectors, format_func=lambda s: "Any area" if s is None else s)
+near_only = st.sidebar.checkbox("Only this area and nearby areas", disabled=sector is None, help="Nearby = a close sector number")
 area = st.sidebar.number_input("Target size in sq ft (0 = any)", 0, 200000, 0, step=50) or None
 deals = st.sidebar.multiselect("Show only", ["Good deal", "Fair price", "Above market"], placeholder="All listings")
 top_n = st.sidebar.slider("How many to show", 3, 30, 10)
@@ -30,6 +32,8 @@ tab_listings, tab_launches = st.tabs(["Listings", "New launches"])
 
 with tab_listings:
     pool = df[(df["property_type"] == ptype) & (df["city"] == city)]
+    if near_only and sector:
+        pool = pool[pool["sector"].isin([sector, *nearby_sectors(pool["sector"].unique(), sector)])]
     recs = recommend(pool, budget, bhk or 3, area, sector, top_n=len(pool) or 1, fair_price=fair)
     if deals:
         recs = recs[recs["deal_label"].isin(deals)]

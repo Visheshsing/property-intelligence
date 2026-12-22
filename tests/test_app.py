@@ -52,7 +52,7 @@ def test_unusual_combination_shows_warning(artifacts):
     at = AppTest.from_file(str(REPO / "streamlit_app/pages/1_Prediction.py"), default_timeout=90).run()
     at.select_slider(key="bhk").set_value(6)
     at.number_input(key="area").set_value(300)
-    at.run()
+    at.button(key="predict").click().run()
     assert not at.exception and "double-check" in _all_text(at)
 
 
@@ -60,8 +60,10 @@ def test_plot_hides_bhk_and_recommends_plots(artifacts):
     at = AppTest.from_file(str(REPO / "streamlit_app/pages/1_Prediction.py"), default_timeout=90).run()
     at.selectbox(key="ptype").set_value("plot")
     at.run()
-    assert not at.exception and len(at.select_slider) == 0
-    table = at.dataframe[0].value
+    assert len(at.select_slider) == 0
+    at.button(key="predict").click().run()
+    assert not at.exception
+    table = at.dataframe[-1].value  # the listings table comes last
     assert table["Why it matches"].str.contains("plot").all()
 
 
@@ -74,3 +76,29 @@ def test_no_page_claims_a_single_city(artifacts):
 def test_recommendation_page_lists_new_launches(artifacts):
     at = AppTest.from_file(str(REPO / "streamlit_app/pages/2_Recommendation.py"), default_timeout=90).run()
     assert not at.exception and len(at.tabs) == 2
+
+
+def test_prediction_waits_for_the_button(artifacts):
+    at = AppTest.from_file(str(REPO / "streamlit_app/pages/1_Prediction.py"), default_timeout=90).run()
+    assert not at.exception and "Predict price" in _all_text(at) and len(at.dataframe) == 0  # nothing estimated yet
+    at.button(key="predict").click().run()
+    assert not at.exception and len(at.dataframe) >= 1
+
+
+def test_changing_a_filter_after_predicting_prompts_to_repredict(artifacts):
+    at = AppTest.from_file(str(REPO / "streamlit_app/pages/1_Prediction.py"), default_timeout=90).run()
+    at.button(key="predict").click().run()
+    at.number_input(key="area").set_value(2500)
+    at.run()
+    assert not at.exception and "filters changed" in _all_text(at).lower()
+
+
+def test_prediction_shows_nearby_areas(artifacts):
+    at = AppTest.from_file(str(REPO / "streamlit_app/pages/1_Prediction.py"), default_timeout=90).run()
+    at.button(key="predict").click().run()
+    assert "Nearby areas" in _all_text(at) and not at.exception
+
+
+def test_top_navigation_entry_runs(artifacts):
+    at = AppTest.from_file(str(REPO / "streamlit_app/app.py"), default_timeout=120).run()
+    assert not at.exception, [e.value for e in at.exception]

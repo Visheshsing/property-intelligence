@@ -7,8 +7,10 @@ An end-to-end, reproducible ML project: data cleaning and validation, tuned mode
 explanations, a local prediction API and a Streamlit app.
 
 ## What you can do in the app
-- **Price estimate**: choose city, property type, area, size and budget. Get a price, a likely range, a plain-language
-  "what drives this estimate" chart, a budget check, and recommended listings that follow the same filters.
+The home page has a drawn banner and a catalog of featured listings; the pages sit in a horizontal bar at the top.
+
+- **Price estimate**: choose city, property type, area, size and budget, then click **Predict price**. Get a price, a likely range, a plain-language
+  "what drives this estimate" chart, a budget check, a comparison with **nearby areas**, and recommended listings that follow the same filters.
 - **Find listings**: real listings ranked by fit, each labelled _Good deal_, _Fair price_ or _Above market_ against the
   model's fair price, plus a **New launches** tab for projects whose price range fits your budget.
 - **Market insights**: clickable filters; each chart has a one-line takeaway (costliest areas, price per extra bedroom,
@@ -34,7 +36,7 @@ The budget never feeds the price model; it only filters and ranks listings.
 python -m venv venv
 venv\Scripts\python -m pip install -e ".[dev]"
 venv\Scripts\python -m dvc repro            # or: make pipeline   (ingest -> clean -> quality -> features -> train -> evaluate)
-venv\Scripts\python -m streamlit run streamlit_app/Home.py    # make app
+venv\Scripts\python -m streamlit run streamlit_app/app.py    # make app
 venv\Scripts\python -m uvicorn api.main:app --reload          # make api  (docs at /docs)
 venv\Scripts\python -m mlflow ui --backend-store-uri sqlite:///mlflow.db   # make mlflow-ui
 venv\Scripts\python -m pytest -q            # make test
