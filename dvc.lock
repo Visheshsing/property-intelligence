@@ -254,3 +254,29 @@ stages:
       hash: md5
       md5: d296a53d7b8d81bebc9095d2d972271d
       size: 1244
+  landmarks:
+    cmd: python src/data/landmarks_stage.py
+    deps:
+    - path: data/cleaned
+      hash: md5
+      md5: 7a4a62e82dbbc51fb67d0d4cfc11e130.dir
+      size: 1452895
+      nfiles: 2
+    - path: data/raw
+      hash: md5
+      md5: f1da05f803055c51f8e2528367f96b54.dir
+      size: 10770693
+      nfiles: 1
+    - path: src/data/landmarks_stage.py
+      hash: md5
+      md5: 52d69fa3e6bb77bc2a33b739043a40b6
+      size: 778
+    - path: src/landmarks.py
+      hash: md5
+      md5: e4c66233625161d34b9bc1fbad458123
+      size: 2702
+    outs:
+    - path: reports/landmarks.json
+      hash: md5
+      md5: 721e567d02d6235c56c78fa909a24683
+      size: 149645

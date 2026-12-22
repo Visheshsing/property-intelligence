@@ -33,6 +33,14 @@ function bars(rows, label, value, fmt, cls = "") {
   return `<div class="bars">${rows.map(r => `<div class="row"><span>${esc(label(r))}</span><div class="track"><div class="fill ${typeof cls === "function" ? cls(r) : cls}" style="width:${Math.abs(value(r)) / max * 100}%"></div></div><b>${fmt(r)}</b></div>`).join("")}</div>`;
 }
 
+const ICONS = {Metro: "🚇", Railway: "🚆", Airport: "✈️", Mall: "🛍️", Hospital: "🏥", School: "🏫", College: "🎓", Leisure: "⛳"};
+function places(l, sector) {
+  const e = Object.entries(l || {});
+  if (!e.length) return empty(`No landmarks listed for ${title(sector)} in our data.`, "Landmarks come from what sellers list as nearby, so some areas have none.");
+  return `<div class="places">${e.map(([k, v]) => `<div class="place"><b>${ICONS[k] || "📍"} ${esc(k)}</b><ul>${v.map(p => `<li>${esc(p)}</li>`).join("")}</ul></div>`).join("")}</div>
+    <p class="sub">Places sellers list as nearby. Distances aren't in the data.</p>`;
+}
+
 /* ---------- Home ---------- */
 async function home() {
   const d = await once("home", "/api/home");
@@ -85,7 +93,8 @@ async function home() {
       <div class="stats"><div class="stat"><b>${lac(a.median_price_lac)}</b><span>Typical price</span></div>
       <div class="stat"><b>₹ ${num(a.median_per_sqft)}</b><span>Typical price per sq ft</span></div>
       <div class="stat"><b>${num(a.listings)}</b><span>${Object.entries(a.by_type).map(([t, n]) => `${n} ${t}`).join(", ")}</span></div></div>
-      <button id="go">🔮 Estimate a price in ${title(sector)}</button></div>`;
+      ${Object.keys(a.landmarks).length ? `<div class="chips">${Object.entries(a.landmarks).map(([k, v]) => `<span class="chip">${ICONS[k] || "📍"} ${esc(v[0])}</span>`).join("")}</div>` : ""}
+      <p></p><button id="go">🔮 Estimate a price in ${title(sector)}</button></div>`;
     document.getElementById("go").onclick = () => { sessionStorage.setItem("sector", sector); location.hash = "#/estimate"; };
   }
 }
@@ -153,8 +162,9 @@ function renderEstimate(r, b) {
       <div class="note">${esc(r.budget_message)}</div>${r.warnings.map(w => `<div class="note warn">${esc(w)}</div>`).join("")}</div>
     <div class="card"><b>What drives this estimate</b>${bars(r.drivers, d => d.label, d => d.effect_lac, d => `${d.effect_lac > 0 ? "+" : "−"}${num(Math.abs(d.effect_lac))} Lac`, d => d.direction === "up" ? "pos" : "neg")}
       ${top ? `<div class="note">${esc(top.label)} is the biggest factor here: it ${top.direction === "up" ? "adds about" : "takes off about"} ${lac(Math.abs(top.effect_lac))} compared with a typical property.</div>` : ""}</div></div>
-    <h2>3. Nearby areas <small>(same property, same size)</small></h2>${near}
-    <h2>4. Recommended for you <small>(same filters)</small></h2>
+    <h2>3. Nearby landmarks <small>(metro, railway, airport and more)</small></h2>${places(r.landmarks, b.sector)}
+    <h2>4. Nearby areas <small>(same property, same size)</small></h2>${near}
+    <h2>5. Recommended for you <small>(same filters)</small></h2>
     ${r.nothing_in_budget ? `<div class="note warn">Nothing fits this budget right now. These are the closest matches, shown above your budget.</div>` : ""}
     <div class="grid g3">${r.recommendations.map(listingCard).join("") || empty("No listings found for these filters.")}</div>
     <p class="sub">🟢 Good deal = asking price at least 10% below the model's fair price. 🔴 Above market = more than 10% above it.</p>`;

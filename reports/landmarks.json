@@ -1,0 +1,7395 @@
+{
+ "krishna colony": {
+  "Hospital": [
+   "Taneja Hospital",
+   "Chiranjiv Hospital",
+   "Aryan Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "ashok vihar": {
+  "Railway": [
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Sneh Hospital Gurgaon",
+   "Bhardwaj Hospital",
+   "Jain Sant Phool Chand Ji Charitable Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School",
+   "Lieutenant Atul Kataria School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "sohna": {
+  "Metro": [
+   "Sector 55-56 metro",
+   "Huda City Metro"
+  ],
+  "Railway": [
+   "Garhi harsaru railway station Gurgaon",
+   "Basai Dhankot Railway Station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport",
+   "IGI Airport",
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "Airia Mall",
+   "Global City Centre Mall",
+   "Raheja Mall"
+  ],
+  "Hospital": [
+   "Vardaan hospital and trauma centre",
+   "Civil Hospital",
+   "Vardaan Hospital & Trauma Centre"
+  ],
+  "School": [
+   "GD Goenka World School",
+   "Maharana pratap school",
+   "GD Goenka High School"
+  ],
+  "College": [
+   "K.R. Mangalam University",
+   "Gd goenka university",
+   "GD Goenka University, Gurugram"
+  ],
+  "Leisure": [
+   "DLF Golf and Country Club"
+  ]
+ },
+ "sector 61": {
+  "Metro": [
+   "Sector 55-56 Metro station",
+   "Sector 55-56 Rapid Metro",
+   "Sector 55-56 Metro Station"
+  ],
+  "Railway": [
+   "Gurgaon Railway Station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport",
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Bestech Central Square Mall"
+  ],
+  "Hospital": [
+   "Marengo Asia Hospitals",
+   "W Pratiksha Hospital",
+   "Pracksht Hospital"
+  ],
+  "School": [
+   "ORCHIDS The International School",
+   "Pathways School Gurgaon",
+   "Bharti International Convent School"
+  ],
+  "College": [
+   "Sushant University",
+   "Gurugram University",
+   "Iilm University"
+  ],
+  "Leisure": [
+   "Oyster's Water Park",
+   "TERI Golf Course",
+   "Tau DeviLal Sports Complex"
+  ]
+ },
+ "dwarka expressway gurgaon": {
+  "Railway": [
+   "Basai dhankot railway station",
+   "Model gram railway station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Raheja Mall"
+  ],
+  "Hospital": [
+   "Shri Multispeciality Hospital",
+   "Esic Hospital Gurugram",
+   "Shree Krishna Hospital Gurgaon"
+  ],
+  "School": [
+   "RHM Public School",
+   "BCM Arya School",
+   "R.S. Model Sen. Sec. School"
+  ],
+  "College": [
+   "SGT University"
+  ]
+ },
+ "sector 104": {
+  "Metro": [
+   "IFFCO Chowk Metro Station",
+   "Sector-21 Metro Dwarka",
+   "MG Road Metro Station"
+  ],
+  "Railway": [
+   "Gurgaon Railway Station",
+   "Gurugram Railway Station",
+   "Gurgaon railway station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport",
+   "Indira Gandhi Intl Airport",
+   "IGI Airport"
+  ],
+  "Mall": [
+   "The Esplanade Mall",
+   "Gurgaon Dreamz Mall",
+   "Ardee Mall"
+  ],
+  "Hospital": [
+   "Aryan Hospital",
+   "Shree Krishna Hospital",
+   "Chirag Hospital"
+  ],
+  "School": [
+   "Delhi Public School",
+   "Blue Bells Model School",
+   "Mps World School"
+  ],
+  "College": [
+   "The NorthCap University",
+   "Govt. PG College",
+   "DPG Degree College"
+  ],
+  "Leisure": [
+   "Oyster's Water Park",
+   "DLF Golf and Country Club",
+   "Hamoni Golf Camp"
+  ]
+ },
+ "sector 88b": {
+  "Metro": [
+   "Huda Metro Station"
+  ],
+  "Airport": [
+   "IGI Airport"
+  ],
+  "Mall": [
+   "The Esplanade Mall"
+  ],
+  "Hospital": [
+   "Aman Hospital & Surgical Centre"
+  ],
+  "School": [
+   "Adarsh public school,Garhi Harsaru",
+   "Excellere World School",
+   "Vivekanand Public School"
+  ],
+  "College": [
+   "Gurugram University Kankrola"
+  ],
+  "Leisure": [
+   "Manesar Golf Course",
+   "Tau DeviLal Sports Complex"
+  ]
+ },
+ "sector 78": {
+  "Metro": [
+   "Proposed Metro Station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport",
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Entertainland Mall",
+   "Sapphire 83 Mall"
+  ],
+  "Hospital": [
+   "Shree Radhey Hospital And Trauma Center"
+  ],
+  "School": [
+   "Euro International School",
+   "Jhankar Senior Secondary School",
+   "Bal Bharti Public School"
+  ],
+  "College": [
+   "SGT University",
+   "KIIT College of Engineering"
+  ],
+  "Leisure": [
+   "Manesar Golf Course"
+  ]
+ },
+ "sector 81": {
+  "Metro": [
+   "Huda Metro Station (Gurugram)",
+   "Metro Station Kankrola sec 87",
+   "HUDA City Metro Station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport",
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Sapphire 83 Mall",
+   "Ambience Mall New",
+   "Sapphire 83 mall"
+  ],
+  "Hospital": [
+   "Miracles Apollo Cradle Hospital",
+   "Spectra Hospital",
+   "Miracles Apollo Cradle /Spectra Hospital"
+  ],
+  "School": [
+   "St. Xavier's High School",
+   "Euro International School, Sec 84",
+   "Bharat Ram Global School"
+  ],
+  "College": [
+   "SGT University",
+   "Singhania University, Manesar"
+  ],
+  "Leisure": [
+   "Nakhrola Stadium"
+  ]
+ },
+ "sector 90": {
+  "Metro": [
+   "Huda Metro Station"
+  ],
+  "Railway": [
+   "Farrukh Nagar Railway Station"
+  ],
+  "Airport": [
+   "Airport",
+   "Indira Gandhi International Airport",
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "IRIS Broadway Mall",
+   "Aanyaz Mall"
+  ],
+  "Hospital": [
+   "Miracles Apollo Cradle Hospital",
+   "Silver Streak Multi Speciality Hospital",
+   "Aarvy Healthcare Hospital"
+  ],
+  "School": [
+   "RHM Public School",
+   "RPS International School",
+   "Saraswati Model School"
+  ],
+  "College": [
+   "SGT University"
+  ]
+ },
+ "sector 108": {
+  "Metro": [
+   "Sec21 Dwarka Metro Station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport",
+   "Indira Gandhi International Airport",
+   "IGI Airport"
+  ],
+  "Mall": [
+   "Galleria 108 Mall",
+   "Global Foyer Mall"
+  ],
+  "Hospital": [
+   "Aryan Hospital",
+   "Manipal Hospital",
+   "Rions Hospital"
+  ],
+  "School": [
+   "The Shikshiyan School",
+   "Euro Intl School, Sector- 109"
+  ],
+  "College": [
+   "The NorthCap University",
+   "SGT University"
+  ],
+  "Leisure": [
+   "Hamoni Golf Camp",
+   "Tau DeviLal Sports Complex",
+   "Fun N Food WaterPark"
+  ]
+ },
+ "sector 62": {
+  "Metro": [
+   "Sector 55-56 Metro Station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport",
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "Omaxe Gurgaon Mall",
+   "Paras Trinity Shopping Mall",
+   "Airia Mall"
+  ],
+  "Hospital": [
+   "Park Hospital",
+   "Swastik Multispeciality Hospital",
+   "Anand Hospital Gurgaon"
+  ],
+  "School": [
+   "Heritage Xperiential Learning School",
+   "Heritage School",
+   "Lotus Valley Intl School, Gurgaon"
+  ],
+  "College": [
+   "Gurugram University",
+   "Sushant University",
+   "IILM University, Gurugram"
+  ],
+  "Leisure": [
+   "DLF Golf and Country Club",
+   "ZEN Golf Range & Academy"
+  ]
+ },
+ "sector 102": {
+  "Metro": [
+   "Huda Metro Station",
+   "HUDA Metro Station"
+  ],
+  "Railway": [
+   "Gurgaon Old Railway Station",
+   "Basai Dhankot Railway Station"
+  ],
+  "Airport": [
+   "IGI Airport",
+   "Indira Gandhi Intl Airport",
+   "Indira Gandhi Int. Airport"
+  ],
+  "Mall": [
+   "Conscient One Mall",
+   "The Esplanade Mall",
+   "Star Mall"
+  ],
+  "Hospital": [
+   "Yashroop Hospital",
+   "Aryan Hospital",
+   "Shri Balaji\u2019s Multispeciality Hospital"
+  ],
+  "School": [
+   "Imperial Heritage School",
+   "Prime Scholars International School",
+   "Delhi Public School"
+  ],
+  "College": [
+   "SGT University",
+   "DPG Degree College",
+   "Sheetla Mata Medical College"
+  ],
+  "Leisure": [
+   "DLF Golf and Country Club",
+   "Nehru Stadium",
+   "Hamoni Golf Camp"
+  ]
+ },
+ "sector 33": {
+  "Metro": [
+   "Rapid Metro Sector 55-56",
+   "Huda Metro Station"
+  ],
+  "Railway": [
+   "Gurgaon Railway Station"
+  ],
+  "Airport": [
+   "IGI Airport",
+   "Indira Gandhi Intl Airport",
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Signature Global Infinity Mall Sohna",
+   "Airia Mall",
+   "Raheja Mall"
+  ],
+  "Hospital": [
+   "Pushpanjali Hospital",
+   "Medanta Hospital",
+   "Alpine Hospital"
+  ],
+  "School": [
+   "Marigold Secondary School",
+   "Alpine Convent School",
+   "The Millenium School"
+  ],
+  "College": [
+   "GD Goenka University",
+   "K. R. Mangalam University",
+   "KR Mangalam University"
+  ],
+  "Leisure": [
+   "Tau Devilal Stadium Sohna",
+   "Tau DeviLal Sports Complex"
+  ]
+ },
+ "sector 89": {
+  "Metro": [
+   "Sant Soordas Sihi Metro Station"
+  ],
+  "Railway": [
+   "Gurgaon Railway Station",
+   "Garhi harsaru junction railway station",
+   "Garhi harsaru Railway station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport",
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Airia Mall",
+   "IRIS Broadway Mall"
+  ],
+  "Hospital": [
+   "Genesis Hospital Sector 84",
+   "Arc Multi Speciality Hospital",
+   "Genesis Hospital"
+  ],
+  "School": [
+   "RPS International School",
+   "Sanskar Jyoti School",
+   "Euro International School"
+  ],
+  "College": [
+   "SGT University",
+   "Gurugram University"
+  ]
+ },
+ "sector 79": {
+  "Metro": [
+   "Huda Metro Station (Gurugram)"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport",
+   "Indira Gandhi International Airport",
+   "Indira Gandhi Int. Airport"
+  ],
+  "Mall": [
+   "Sapphire 83 Mall",
+   "Entertainland Mall",
+   "Vatika Town Square-INXT Mall"
+  ],
+  "Hospital": [
+   "Miracles Apollo Cradle Hospital",
+   "Miracles Apollo Hospital",
+   "Aarvy Healthcare Hospital"
+  ],
+  "School": [
+   "Euro International School",
+   "Bal Bharati Public School\u2013IMT Manesar",
+   "Mount Olympus Junior School"
+  ],
+  "College": [
+   "Amity University Gurugram",
+   "Gurugram University",
+   "Singhania University, Manesar"
+  ],
+  "Leisure": [
+   "Nakhrola Stadium",
+   "Manesar Golf Course",
+   "Golden Greens Golf & Resorts"
+  ]
+ },
+ "sector 113": {
+  "Metro": [
+   "Phase 2 Metro Station",
+   "Dwarka Sector 21 Metro Station",
+   "Metro Hospital, Palam Vihar"
+  ],
+  "Railway": [
+   "Bijwasan Railway Station",
+   "Palam vihar railway station",
+   "Bijwasan railway station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport",
+   "IGI Airport",
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Pacific D21 Mall",
+   "Global Foyer Mall",
+   "Gurgaon Dreamz Mall"
+  ],
+  "Hospital": [
+   "Rion's Hospital",
+   "Kutumbh Hospital",
+   "Kalyan Hospital Gurgaon"
+  ],
+  "School": [
+   "Euro International School, Sector- 109.",
+   "Shivani public school",
+   "Red Roses Public School"
+  ],
+  "College": [
+   "The NorthCap University",
+   "Baghera University"
+  ]
+ },
+ "sector 65": {
+  "Metro": [
+   "Rapid Metro Sector 56",
+   "Sector 54 Chowk Metro Station",
+   "Sector 55 Metro Station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport",
+   "Delhi International Airport",
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "Emerald Plaza Shopping Mall",
+   "M3m 65th Avenue Mall",
+   "Sahara Mall"
+  ],
+  "Hospital": [
+   "Park Hospital",
+   "CK Birla Hospital",
+   "W Pratiksha Hospital"
+  ],
+  "School": [
+   "The Shriram Millennium School",
+   "DPS International School",
+   "Shiksha Bharti Public School"
+  ],
+  "College": [
+   "KIIT College of Engineering",
+   "Gurugram University",
+   "Narayana Junior College"
+  ],
+  "Leisure": [
+   "DLF Golf and Country Club"
+  ]
+ },
+ "sector 48": {
+  "Metro": [
+   "Rapid Metro Sector 56",
+   "Huda Metro Station"
+  ],
+  "Railway": [
+   "Gurugram Railway Station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport",
+   "Indira Gandhi Int. Airport"
+  ],
+  "Mall": [
+   "Star Mall",
+   "Omaxe Celebration Mall",
+   "Airia Mall"
+  ],
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Park Hospital",
+   "Ekta Hospital"
+  ],
+  "School": [
+   "The Sixth Element School",
+   "K.R.Mangalam World School",
+   "Medhaam Pre School & Daycare"
+  ],
+  "College": [
+   "Gurugram University",
+   "Cambridge College Of Education"
+  ],
+  "Leisure": [
+   "Tau Devi Lal Sports Complex"
+  ]
+ },
+ "sector 37c": {
+  "Railway": [
+   "Gurgaon Railway Station",
+   "Basai dhankot railway station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport",
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "The Esplanade Mall",
+   "Esplanade Mall",
+   "Elvedor Mall"
+  ],
+  "Hospital": [
+   "K.D. Hospital",
+   "Signature Hospital",
+   "Kamla Hospital Gurgaon"
+  ],
+  "School": [
+   "Green Field Public School",
+   "Suncity School",
+   "Alpine School"
+  ],
+  "College": [
+   "Gurugram University",
+   "Sunrise University",
+   "SGT UNIVERSITY"
+  ],
+  "Leisure": [
+   "Tau DeviLal Sports Complex",
+   "HUDA Mini Golf Course"
+  ]
+ },
+ "sector 3": {
+  "Metro": [
+   "Huda City Centre Metro Station",
+   "Huda Metro Station"
+  ],
+  "Railway": [
+   "Gurgaon railway station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport",
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "Star Mall",
+   "Entertainland Mall"
+  ],
+  "Hospital": [
+   "Sneh Hospital Gurgaon",
+   "Jain Sant Phool Chand Ji Charitable Hospital",
+   "Sarvodya Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School",
+   "Lieutenant Atul Kataria School",
+   "Gems International School"
+  ],
+  "College": [
+   "Dronacharya Government College",
+   "ICFAI University",
+   "Oxford College of Education"
+  ],
+  "Leisure": [
+   "Appu Ghar Water Park",
+   "HUDA Mini Golf Course"
+  ]
+ },
+ "new palam vihar": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station",
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon",
+   "Chirag Hospital Pvt. Ltd",
+   "R K Hospital Gurgaon"
+  ],
+  "School": [
+   "Chiranjiv Bharati School"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "sector 43": {
+  "Metro": [
+   "Sector 42-43 metro station",
+   "Huda city centre metro station",
+   "Sector 53-54 metro station"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital",
+   "Paras Hospital Gurgaon"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "sector 88a": {
+  "Metro": [
+   "Huda Metro Station"
+  ],
+  "Railway": [
+   "Garhi harsaru junction railway station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport",
+   "International Airport"
+  ],
+  "Mall": [
+   "The Esplanade Mall",
+   "Omaxe Gurgaon Mall",
+   "Reliance Trends Newtown Square Mall"
+  ],
+  "Hospital": [
+   "Shri Balaji\u2019s Multispeciality Hospital",
+   "Genesis Hospital",
+   "Shri Balaji Hospital and Trauma Center"
+  ],
+  "School": [
+   "Euro International School",
+   "RPS International School",
+   "Euro Intl School, Sector 37D, Gurugram"
+  ],
+  "College": [
+   "SGT University",
+   "Basant Lal Memorial College",
+   "The NorthCap University"
+  ]
+ },
+ "sector 92": {
+  "Metro": [
+   "Huda Metro Station",
+   "Huda city centre metro station",
+   "Iffco chowk metro station"
+  ],
+  "Railway": [
+   "Garhi harsaru junction railway station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport",
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Sapphire 93 Mall",
+   "Iris Broadway Mall",
+   "Sapphire 83 Mall"
+  ],
+  "Hospital": [
+   "Aarvy Healthcare Hospital",
+   "Arc Multi Speciality hospital",
+   "Sangwan Hospital Gurgaon"
+  ],
+  "School": [
+   "RPS International School",
+   "RPS International School Sector 89",
+   "Ajanta Public School"
+  ],
+  "College": [
+   "The NorthCap University",
+   "Gurugram University",
+   "SGT University"
+  ]
+ },
+ "sector 68": {
+  "Metro": [
+   "Sector 55-56 Metro Station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Airia Mall"
+  ],
+  "Hospital": [
+   "MKD Hospital",
+   "W Pratiksha Hospital",
+   "Kamal Hospital and Maternity Centre"
+  ],
+  "School": [
+   "Alpine Convent School",
+   "The Vivekananda School",
+   "Vidyamrat Public School"
+  ],
+  "College": [
+   "Gurugram University",
+   "KIIT College of Engineering",
+   "Dronacharya Government College"
+  ],
+  "Leisure": [
+   "Golden Greens Golf & Resorts",
+   "DLF Golf and Country Club"
+  ]
+ },
+ "sector 109": {
+  "Metro": [
+   "Dwarka Sector 21 Metro Station",
+   "Metro Hospital, Palam Vihar",
+   "Dwarka sector 21 metro station"
+  ],
+  "Railway": [
+   "Gurgaon railway station",
+   "Gurgaon Railway Station",
+   "Palam vihar railway station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport",
+   "Indira Gandhi Intl Airport",
+   "IGIA Airport"
+  ],
+  "Mall": [
+   "Pacific D21 Mall",
+   "NeoSquare Mall"
+  ],
+  "Hospital": [
+   "Aryan Hospital",
+   "Kalyan Hospital Gurgaon",
+   "Chirag Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "Euro International School",
+   "Gyaananda School",
+   "The Shikshiyan School"
+  ],
+  "College": [
+   "The NorthCap University",
+   "Sheetla Mata Medical College"
+  ],
+  "Leisure": [
+   "Nehru Stadium",
+   "Hamoni Golf Camp",
+   "BSF Golf Course"
+  ]
+ },
+ "sector 106": {
+  "Metro": [
+   "MG Road Metro Station",
+   "Huda metro station",
+   "Metro Hospital, Palam Vihar"
+  ],
+  "Railway": [
+   "Gurgaon railway station",
+   "Gurgaon Railway Station",
+   "Gurugram Railway Station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport",
+   "IGI Airport"
+  ],
+  "Mall": [
+   "NeoSquare Shopping Mall",
+   "Gurgaon Dreamz Mall"
+  ],
+  "Hospital": [
+   "Chirag Hospital",
+   "R K Hospital Gurgaon",
+   "Chirag Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "Glorious World School",
+   "Euro International School, Sector- 109"
+  ],
+  "College": [
+   "The NorthCap University"
+  ],
+  "Leisure": [
+   "Hamoni Golf Camp"
+  ]
+ },
+ "sector 82": {
+  "Airport": [
+   "Indira Gandhi International Airport",
+   "IGI Airport",
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "Sapphire 83 Mall",
+   "SS Omnia Mall",
+   "Vatika City Centre Mall"
+  ],
+  "Hospital": [
+   "Arc Multi Speciality Hospital",
+   "Miracles Apollo Hospital",
+   "Miracles Apollo Cradle/Spectra Hospital"
+  ],
+  "School": [
+   "Knowledge Tree World School",
+   "Delhi Public School",
+   "Broadways International School"
+  ],
+  "College": [
+   "Singhania University, Manesar",
+   "SGT UNIVERSITY"
+  ],
+  "Leisure": [
+   "Nakhrola Stadium",
+   "HUDA Mini Golf Course"
+  ]
+ },
+ "flat no 201": {
+  "Railway": [
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Chirag Hospital Pvt. Ltd",
+   "Kalyan Hospital Gurgaon",
+   "R K Hospital Gurgaon"
+  ],
+  "School": [
+   "Lieutenant Atul Kataria School"
+  ]
+ },
+ "sector 85": {
+  "Metro": [
+   "Propose Metro Station",
+   "Proposed Metro Station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport",
+   "IGI Airport",
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "Sapphire 83 Mall",
+   "SS Omnia Mall",
+   "Omaxe Celebration Mall within reach"
+  ],
+  "Hospital": [
+   "Genesis Hospital Sector 84",
+   "Genesis Hospital",
+   "Close to ARC Multi Specialty Hospital"
+  ],
+  "School": [
+   "Delhi Public School Sector 84",
+   "The Heritage Pride Modern School",
+   "Bharat Ram Global School"
+  ],
+  "College": [
+   "Sushant University"
+  ],
+  "Leisure": [
+   "Nakhrola Stadium Sector 81A"
+  ]
+ },
+ "sector 82a": {
+  "Airport": [
+   "IGI Airport",
+   "Indira Gandhi International Airport",
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "Sapphire 83 Mall"
+  ],
+  "Hospital": [
+   "Miracles Apollo Hospital",
+   "S.R.S. Hospital and Critical Care Unit",
+   "Miracles Apollo Cradle Hospital"
+  ],
+  "School": [
+   "Delhi Public School, Sector 84",
+   "Knowledge Tree World School",
+   "Delhi Public School"
+  ],
+  "College": [
+   "SGT UNIVERSITY"
+  ],
+  "Leisure": [
+   "Tau DeviLal Sports Complex"
+  ]
+ },
+ "dlf phase 4": {
+  "Metro": [
+   "Dlf phase 1 metro station",
+   "Huda city centre metro station",
+   "Iffco chowk metro station"
+  ],
+  "Mall": [
+   "Sahara Mall"
+  ],
+  "Hospital": [
+   "Max Hospital",
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Sidhesh Hospital Gurgaon"
+  ],
+  "Leisure": [
+   "Oyster's Water Park",
+   "DLF Golf and Country Club"
+  ]
+ },
+ "sector 10a": {
+  "Railway": [
+   "Basai dhankot railway station"
+  ],
+  "Hospital": [
+   "Gautam Hospital",
+   "Sunrise Hospital Gurgaon",
+   "Nutan Dental Hospital"
+  ]
+ },
+ "sector 1a": {
+  "Hospital": [
+   "Prakash Hospital",
+   "Dental Hospital"
+  ]
+ },
+ "plot no. 833": {
+  "Railway": [
+   "Gurgaon railway station",
+   "Basai dhankot railway station"
+  ],
+  "Hospital": [
+   "Shree Krishna Hospital Gurgaon",
+   "Esic Hospital Gurugram",
+   "Jain Sant Phool Chand Ji Charitable Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ]
+ },
+ "sector 84": {
+  "Airport": [
+   "IGI Airport",
+   "Indira Gandhi International Airport",
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "Sapphire 83 Mall",
+   "Sapphire Mall"
+  ],
+  "Hospital": [
+   "Genesis Hospital",
+   "Sarup Multispeciality Hospital",
+   "Genesis Hospital Sector 84"
+  ],
+  "School": [
+   "MatriKiran High School",
+   "Delhi Public School",
+   "Cambridge Pre-School"
+  ],
+  "College": [
+   "DPG Degree College"
+  ],
+  "Leisure": [
+   "Manesar Golf Course",
+   "Nakhrola Stadium",
+   "Tau DeviLal Sports Complex"
+  ]
+ },
+ "sector 71": {
+  "Metro": [
+   "Sector 55-56 Rapid Metro"
+  ],
+  "Airport": [
+   "IGI Airport",
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "Omex City Centre Mall"
+  ],
+  "Hospital": [
+   "Medanta Hospital",
+   "Max Hospital, Gurugram",
+   "Polaris Hospital"
+  ],
+  "School": [
+   "Vega School"
+  ]
+ },
+ "sector 7": {
+  "Railway": [
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Triveni Hospital Gurgaon",
+   "M.S Hospital",
+   "Satyam Hospital Gurgaon"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School",
+   "Govt Sec School",
+   "Lieutenant Atul Kataria School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "sector 77": {
+  "Airport": [
+   "Indira Gandhi International Airport",
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "Entertainland Mall",
+   "Sapphire 83 Mall",
+   "Vatika City Centre Mall"
+  ],
+  "Hospital": [
+   "Miracles Apollo Hospital",
+   "Medeor Hospital, Manesar",
+   "Arvy Hospital"
+  ],
+  "School": [
+   "Jhankar Senior Secondary School",
+   "Narayana e Techno School",
+   "St. Xavier's High School"
+  ],
+  "College": [
+   "Singhania University, Manesar",
+   "SGT UNIVERSITY"
+  ]
+ },
+ "sector 37d": {
+  "Railway": [
+   "Basai dhankot railway station",
+   "Gurgaon Railway Station",
+   "Basai Dhancourt Railway Station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport",
+   "IGI Airport"
+  ],
+  "Mall": [
+   "Airia Mall",
+   "Sapphire 83 Mall Sector 83",
+   "JMS Marine Square Mall"
+  ],
+  "Hospital": [
+   "Amma Hospital",
+   "K.D. Hospital",
+   "Shri Balaji Hospital and Trauma Center"
+  ],
+  "School": [
+   "Euro International School",
+   "Suncity School",
+   "MDS Public School"
+  ],
+  "College": [
+   "DPGITM Engineering College Sector 34",
+   "SGT Medical College",
+   "SGT University"
+  ]
+ },
+ "sector 67a": {
+  "Metro": [
+   "Huda Metro Station (Gurugram)",
+   "Sector 55-56 Metro Station"
+  ],
+  "Railway": [
+   "Gurgaon Railway Station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport",
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "Paras Trinity Mall",
+   "Airia Mall",
+   "Airia Mall, Sector 68"
+  ],
+  "Hospital": [
+   "Pulse Multispecility Hospital",
+   "Park Hospital",
+   "Kamal Hospital and Maternity Centre"
+  ],
+  "School": [
+   "Lovely Public School",
+   "Delhi Public School 67A",
+   "Ashoka International School"
+  ],
+  "College": [
+   "KIIT College of Engineering"
+  ],
+  "Leisure": [
+   "Teri Golf Course",
+   "HUDA Mini Golf Course",
+   "Tau Devi Lal Stadium"
+  ]
+ },
+ "sector 57": {
+  "Metro": [
+   "Sector 54 chowk metro station"
+  ],
+  "Hospital": [
+   "Anand Hospital Gurgaon",
+   "Kriti Hospital",
+   "Surgicare Hospital Gurgaon"
+  ],
+  "School": [
+   "Amity Global School",
+   "Manav Rachna School",
+   "Delhi Public School Primary Section"
+  ],
+  "College": [
+   "Gurugram University",
+   "Iilm University",
+   "Sushant College of Arts & Architecture"
+  ]
+ },
+ "sector 99a": {
+  "Metro": [
+   "Huda Metro Station"
+  ],
+  "Railway": [
+   "Sealdah Railway Station",
+   "Basai Dhankot Railway Station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport",
+   "Indira Gandhi International Airport",
+   "IGI Airport"
+  ],
+  "Mall": [
+   "Satya The Hive Mall",
+   "JMS Marine Square Mall",
+   "Raheja Mall"
+  ],
+  "Hospital": [
+   "Vibrant Hospital",
+   "Shri Balaji Hospital",
+   "Shree Krishna Hospital"
+  ],
+  "School": [
+   "Excellere World School",
+   "Adarsh Public School",
+   "Govt School"
+  ],
+  "College": [
+   "Basant Lal Memorial College",
+   "Rishikul College",
+   "Sushant University"
+  ],
+  "Leisure": [
+   "MCC Cricket Stadium",
+   "Nehru Stadium",
+   "Tau DeviLal Sports Complex"
+  ]
+ },
+ "sector 103": {
+  "Metro": [
+   "Metro Hospital, Palam Vihar",
+   "Huda Metro Station"
+  ],
+  "Railway": [
+   "Gurgaon Railway Station",
+   "Gurgaon railway station",
+   "Basai dhankot railway station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Gurgaon Dreamz Mall"
+  ],
+  "Hospital": [
+   "Bhardwaj Hospital",
+   "R K Hospital Gurgaon",
+   "Chirag Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "S N International School",
+   "Kings International School",
+   "EuroKids Preschool Daulatabad"
+  ],
+  "College": [
+   "The NorthCap University"
+  ],
+  "Leisure": [
+   "HUDA Mini Golf Course"
+  ]
+ },
+ "sector 49": {
+  "Metro": [
+   "Sector 55-56 Metro Station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Sapphire Mall",
+   "Raheja Mall"
+  ],
+  "Hospital": [
+   "Polaris Hospital",
+   "Park Hospital Gurgaon",
+   "Medanta Hospital"
+  ],
+  "School": [
+   "Kinder Care Playschool",
+   "Kangaroo Kids Preschool",
+   "Delhi Public School Primary Section"
+  ],
+  "College": [
+   "Gurugram University"
+  ],
+  "Leisure": [
+   "HUDA Mini Golf Course"
+  ]
+ },
+ "sector 30": {
+  "Metro": [
+   "Huda city centre metro station",
+   "Metromed Hospital"
+  ],
+  "Hospital": [
+   "Shivam Hospital Gurgaon",
+   "Sangwan Hospital Gurgaon",
+   "Ahmed Hospital Multi Speciality"
+  ],
+  "School": [
+   "Salvan Public School",
+   "CR Model Public School",
+   "Ryan International School"
+  ]
+ },
+ "sector 66": {
+  "Metro": [
+   "Sector 55-56 Rapid Metro Station",
+   "Sector 55-56 Metro Station",
+   "Sector 55/56 Metro Station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport",
+   "IGI Airport",
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "Elan Empire Mall",
+   "Airia Mall",
+   "Omaxe Gurgaon Mall"
+  ],
+  "Hospital": [
+   "Park Hospital",
+   "Govind Hospital",
+   "Kamal Hospital"
+  ],
+  "School": [
+   "Delhi Public School",
+   "Ashoka International School",
+   "Shiksha Bharti Public School"
+  ],
+  "College": [
+   "Gurugram University",
+   "ISBM College",
+   "Sushant University"
+  ],
+  "Leisure": [
+   "DLF Golf and Country Club",
+   "Tau DeviLal Sports Complex"
+  ]
+ },
+ "sector 15": {
+  "Hospital": [
+   "Pushpanjali Hospital",
+   "Ahmed Hospital Multi Speciality",
+   "Aarvy Hospital"
+  ],
+  "School": [
+   "CR Model Public School",
+   "Govt Sec School",
+   "Salvan Public School"
+  ]
+ },
+ "laxman vihar": {
+  "Railway": [
+   "Gurgaon railway station",
+   "Basai dhankot railway station"
+  ],
+  "Hospital": [
+   "Taneja Hospital",
+   "Aryan Hospital",
+   "Sparsh Hospital Gurgaon"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "sector 93": {
+  "Metro": [
+   "Huda Metro Station"
+  ],
+  "Railway": [
+   "Garhi harsaru junction railway station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport",
+   "Indira Gandhi Intl Airport",
+   "IG International Airport"
+  ],
+  "Mall": [
+   "Newtown Square Mall",
+   "JMS Crosswalk Mall",
+   "Reliance Trends Newtown Square Mall"
+  ],
+  "Hospital": [
+   "Aarvy Hospital",
+   "Park Hospital",
+   "Mamta Hospital"
+  ],
+  "School": [
+   "RPS International School",
+   "Euro Intl School, Sector 84, Gurugram",
+   "Pranavananda International School"
+  ],
+  "College": [
+   "SGT University",
+   "DPGITM Engineering College Sector 34"
+  ],
+  "Leisure": [
+   "Manesar Golf Course",
+   "Nakhrola Stadium",
+   "Oyster's Water Park"
+  ]
+ },
+ "sector 36": {
+  "Metro": [
+   "Sector 55-56 metro",
+   "Sector 55-56 Metro Station"
+  ],
+  "Railway": [
+   "Garhi harsaru railway station Gurgaon"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport",
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "The Leaf Mall Sohna",
+   "Omaxe Gurgaon Mall"
+  ],
+  "Hospital": [
+   "Vardaan hospital and trauma centre",
+   "Park Hospital",
+   "S.R.S. Hospital and Critical Care Unit"
+  ],
+  "School": [
+   "Maharana pratap school",
+   "Vidya Niketan School",
+   "Scottish High International School"
+  ],
+  "College": [
+   "Gd goenka university",
+   "KIIT College of Engg"
+  ]
+ },
+ "sector 22": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Gurgaon Railway Station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Ambience Mall"
+  ],
+  "Hospital": [
+   "Manipal Hospital, Palam Vihar",
+   "Thukral Hospital"
+  ],
+  "School": [
+   "Rotary Public School",
+   "Swiss Cottage school",
+   "Chiranjiv Bharati School"
+  ],
+  "College": [
+   "The NorthCap University",
+   "THE NORTHCAP UNIVERSITY"
+  ],
+  "Leisure": [
+   "Fun N Food WaterPark",
+   "Hamoni Golf Camp",
+   "Tau DeviLal Sports Complex"
+  ]
+ },
+ "sector 63a": {
+  "Metro": [
+   "Sector 54 Chowk Metro Station",
+   "Sector 55-56 Metro Station",
+   "Metro World Mall"
+  ],
+  "Railway": [
+   "Gurgaon Railway Station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport",
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Paras Trinity Mall",
+   "Omaxe Gurgaon Mall"
+  ],
+  "Hospital": [
+   "Park Hospital",
+   "W Pratiksha Hospital"
+  ],
+  "School": [
+   "The Shriram Millennium School",
+   "Scottish High International School",
+   "Heritage Xperiential Learning School"
+  ],
+  "College": [
+   "KIIT College of Engineering",
+   "Sushant University",
+   "BM College of Technology & Mgmt"
+  ],
+  "Leisure": [
+   "Fun N Food Water Park"
+  ]
+ },
+ "sector 86": {
+  "Airport": [
+   "Indira Gandhi International Airport",
+   "Indira Gandhi Airport",
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "Sapphire 83 Mall",
+   "IRIS Broadway Mall",
+   "SS Omnia Mall"
+  ],
+  "Hospital": [
+   "Aarvy Healthcare Hospital",
+   "Arc Hospital",
+   "Rathore IMT Hospital"
+  ],
+  "School": [
+   "Shishu Kalyan Senior Secondary School",
+   "Bharat Ram Global School",
+   "Shishu Kalyan School"
+  ],
+  "College": [
+   "DSD College",
+   "Amity University",
+   "ICFAI University"
+  ],
+  "Leisure": [
+   "Nakhrola Stadium"
+  ]
+ },
+ "gali no-4": {
+  "Railway": [
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Shree Krishna Hospital Gurgaon",
+   "Sneh Hospital Gurgaon",
+   "Jain Sant Phool Chand Ji Charitable Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "tower 18": {
+  "Airport": [
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Raheja Mall"
+  ],
+  "Hospital": [
+   "Polaris Hospital"
+  ],
+  "School": [
+   "GD Goenka Public School"
+  ],
+  "Leisure": [
+   "DLF Golf and Country Club"
+  ]
+ },
+ "sector 52": {
+  "Metro": [
+   "Sector 53-54 metro station",
+   "Sector 54 chowk metro station"
+  ],
+  "Hospital": [
+   "Arihant Hospital",
+   "Paras Hospital Gurgaon",
+   "Anand Hospital Gurgaon"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL",
+   "Amity Global School",
+   "Manav Rachna School"
+  ],
+  "College": [
+   "Iilm University",
+   "Gurugram University",
+   "Sushant College of Arts & Architecture"
+  ]
+ },
+ "sector 67": {
+  "Metro": [
+   "Proposed Metro corridor",
+   "Sector 55-56 Metro Station"
+  ],
+  "Railway": [
+   "Palam Vihar Halt"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "AIPL Joy Street Mall",
+   "Airia Mall",
+   "Omaxe City Centre Mall"
+  ],
+  "Hospital": [
+   "CK Birla Hospital",
+   "MKD Hospital",
+   "Kamal Hospital and Maternity Centre"
+  ],
+  "School": [
+   "Alpine Convent School",
+   "St. Xavier's School",
+   "ST. SOLDIER DIVINE PUBLIC SCHOOL"
+  ],
+  "College": [
+   "KIIT College of Engineering"
+  ],
+  "Leisure": [
+   "HUDA Mini Golf Course",
+   "DLF Golf and Country Club"
+  ]
+ },
+ "sushant lok phase 1": {
+  "Metro": [
+   "Huda city centre metro station",
+   "Sector 42-43 metro station",
+   "Iffco chowk metro station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital",
+   "Paras Hospital Gurgaon"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL",
+   "Shiv Nadar School"
+  ],
+  "College": [
+   "Gurugram University"
+  ],
+  "Leisure": [
+   "Appu Ghar Water Park",
+   "DLF Golf and Country Club"
+  ]
+ },
+ "sector 107": {
+  "Airport": [
+   "Indira Gandhi International Airport",
+   "IGI Airport"
+  ],
+  "Mall": [
+   "Gurgaon Dreamz Mall"
+  ],
+  "Hospital": [
+   "Chirag Hospital"
+  ],
+  "School": [
+   "The Shikshiyan School"
+  ],
+  "College": [
+   "The NorthCap University"
+  ],
+  "Leisure": [
+   "DLF Golf and Country Club"
+  ]
+ },
+ "sector 12a": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Verma E.N.T. Hospital",
+   "M Goel Hospital",
+   "Ahooja Eye and Dental Institute Hospital"
+  ],
+  "School": [
+   "Govt Sec School",
+   "School of Inspired Leadership SOIL",
+   "Amity Global School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "sohna road": {
+  "Railway": [
+   "Gurgaon Railway Station"
+  ],
+  "Hospital": [
+   "Sukhmani Hospital Pvt. Ltd",
+   "Airforce Hospital",
+   "Park Hospital Gurgaon"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "CR Model Public School",
+   "Manav Rachna School"
+  ],
+  "Leisure": [
+   "HUDA Mini Golf Course",
+   "Tau Devi Lal Stadium"
+  ]
+ },
+ "ashok vihar phase 2": {
+  "Railway": [
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Jeevan Jyoti Hospital Gurgaon",
+   "Children Hospital",
+   "Sarvodya Hospital"
+  ],
+  "School": [
+   "Lieutenant Atul Kataria School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "rajiv colony": {
+  "Hospital": [
+   "Rajendra Hospital",
+   "Nutan Dental Hospital",
+   "Kathuria Hospital"
+  ]
+ },
+ "garauli kalan": {
+  "Railway": [
+   "Basai dhankot railway station"
+  ],
+  "Hospital": [
+   "Shri Balaji Hospital and Trauma Center",
+   "Kamla Hospital Gurgaon",
+   "Shri Multispeciality Hospital"
+  ]
+ },
+ "bhawani enclave": {
+  "Railway": [
+   "Basai dhankot railway station"
+  ],
+  "Hospital": [
+   "Shri Multispeciality Hospital",
+   "Esic Hospital Gurugram",
+   "Kamla Hospital Gurgaon"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ]
+ },
+ "sector 95": {
+  "Metro": [
+   "Metro",
+   "Proposed Metro Station",
+   "Huda Metro Station"
+  ],
+  "Railway": [
+   "Garhi harsaru junction railway station",
+   "Farrukh Nagar Railway Station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport",
+   "IGI Airport",
+   "Delhi International Airport"
+  ],
+  "Mall": [
+   "Reliance Trends Newtown Square Mall",
+   "RELIANCE TRENDS Newtown Square Mall",
+   "V3S Sapphire Ninety Mall"
+  ],
+  "Hospital": [
+   "ESIC Hospital"
+  ],
+  "School": [
+   "Raghunath Bal Vidya Mandir School",
+   "RPS International School",
+   "Royal Public Senior Secondary School"
+  ],
+  "College": [
+   "SGT University"
+  ]
+ },
+ "sector 99": {
+  "Metro": [
+   "Huda Metro Station (Gurugram)",
+   "Huda Metro Station"
+  ],
+  "Railway": [
+   "Basai dhankot railway station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport",
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "The Hive Shopping Mall",
+   "The Esplanade Mall",
+   "The Hive Mall"
+  ],
+  "Hospital": [
+   "Yashroop Hospital",
+   "Signature Advanced Hospital",
+   "Vibrant Hospital"
+  ],
+  "School": [
+   "Imperial Heritage School",
+   "Gurugram Global Heights School",
+   "Euro International School, Sector 37D"
+  ],
+  "College": [
+   "SGT University",
+   "Rishikul College Gurugram",
+   "Sunrise University"
+  ]
+ },
+ "iffco chowk": {
+  "Railway": [
+   "Vallabh vidynagar railway station"
+  ],
+  "Hospital": [
+   "Nagar Palika Hospital",
+   "Panchayat Hospital Bakrol",
+   "Aaradhana Hospital and Maternity Home"
+  ]
+ },
+ "palam vihar": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon",
+   "Dwarka Sector 21 Metro Station"
+  ],
+  "Railway": [
+   "Palam vihar railway station",
+   "Bijwasan railway station",
+   "Gurgaon Railway Station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Ambience Mall"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon",
+   "Chirag Hospital",
+   "Chirag Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "Chiranjiv Bharati School",
+   "Swiss Cottage school",
+   "GAV Public School"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY",
+   "The NorthCap University"
+  ]
+ },
+ "sector 91": {
+  "Metro": [
+   "MG Road Metro Station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport",
+   "Indira Gandhi International Airport",
+   "IGI Airport"
+  ],
+  "Mall": [
+   "Reliance Trends Newtown Square Mall"
+  ],
+  "Hospital": [
+   "Genesis Hospital",
+   "Silver Streak Multi Speciality Hospital",
+   "Sanjeevani Hospital"
+  ],
+  "School": [
+   "RPS International School",
+   "Rao Bharat Singh International School",
+   "RHM Public School"
+  ],
+  "College": [
+   "SGT University",
+   "Dronacharya College of Engineering"
+  ],
+  "Leisure": [
+   "Manesar Golf Course"
+  ]
+ },
+ "sector 1": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station",
+   "Bijwasan railway station",
+   "Garhi harsaru junction railway station"
+  ],
+  "Hospital": [
+   "Prakash Hospital",
+   "Dental Hospital",
+   "Kalyan Hospital Gurgaon"
+  ],
+  "School": [
+   "Chiranjiv Bharati School",
+   "Swiss Cottage school",
+   "Govt Sec School"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY",
+   "Dronacharya Government College"
+  ]
+ },
+ "sector 70": {
+  "Metro": [
+   "Sector 55-56 Metro Station"
+  ],
+  "Railway": [
+   "New Delhi Railway Station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport",
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Airia Mall",
+   "Reach 3 Roads Shopping Mall",
+   "Omaxe Gurgaon Mall"
+  ],
+  "Hospital": [
+   "Sanjeevani Hospital - Child Specialist",
+   "Park Hospital",
+   "Polaris Hospital"
+  ],
+  "School": [
+   "Indus World School",
+   "Suraj School",
+   "The Vivekananda School"
+  ],
+  "College": [
+   "Suraj PG Degree College, Sec -75",
+   "Gurugram University"
+  ],
+  "Leisure": [
+   "SportsCube Center(Sports Complex)"
+  ]
+ },
+ "sector 70a": {
+  "Metro": [
+   "Sector 54 Chowk Metro Station",
+   "Sector 55-56 Metro Station"
+  ],
+  "Railway": [
+   "Gurgaon Railway Station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport",
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "Airia Mall",
+   "Ninex Mall",
+   "OMAXE Gurgaon Mall"
+  ],
+  "Hospital": [
+   "Park Hospital",
+   "Ananta Hospital",
+   "Sai Dharamraj Hospital"
+  ],
+  "School": [
+   "Kunskapsskolan International School",
+   "Indus World School",
+   "GD Goenka Public School"
+  ],
+  "College": [
+   "DPG Degree College",
+   "Gurugram University",
+   "Sushant University"
+  ],
+  "Leisure": [
+   "Tau DeviLal Sports Complex",
+   "Golden Greens Golf & Resorts"
+  ]
+ },
+ "gwal pahari": {
+  "Metro": [
+   "Sector 55-56 Metro Station"
+  ],
+  "Railway": [
+   "Gurgaon Railway Station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport",
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Central Plaza Mall",
+   "Ambience Mall",
+   "South point Mall"
+  ],
+  "Hospital": [
+   "Paras Hospitals, Gurgaon",
+   "Janki Max Hospital",
+   "CK Birla Hospital"
+  ],
+  "School": [
+   "Unicosmos School",
+   "Tniy Toons School",
+   "Pathways School Gurgoan"
+  ],
+  "College": [
+   "Sushant University"
+  ],
+  "Leisure": [
+   "Teri Golf Course",
+   "TERI Golf Course"
+  ]
+ },
+ "plot 833 flat 202": {
+  "Railway": [
+   "Gurgaon railway station",
+   "Basai dhankot railway station"
+  ],
+  "Hospital": [
+   "Shree Krishna Hospital Gurgaon",
+   "Esic Hospital Gurugram",
+   "Jain Sant Phool Chand Ji Charitable Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ]
+ },
+ "central park flower valley": {
+  "Hospital": [
+   "Sharma Hospital Gurgaon",
+   "Aarvy Hospital",
+   "Rama Hospital & Nursing Home"
+  ],
+  "School": [
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "malibu town": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Sukhmani Hospital Pvt. Ltd",
+   "Airforce Hospital"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "Manav Rachna School",
+   "Amity Global School"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "golf course extension road": {
+  "Hospital": [
+   "Anand Hospital Gurgaon",
+   "Kriti Hospital",
+   "Pracksht Hospital"
+  ],
+  "School": [
+   "Amity Global School",
+   "Delhi Public School Primary Section"
+  ],
+  "College": [
+   "Gurugram University",
+   "Iilm University",
+   "Sushant College of Arts & Architecture"
+  ]
+ },
+ "sector 4": {
+  "Railway": [
+   "Gurgaon railway station"
+  ],
+  "Airport": [
+   "IGI Airport"
+  ],
+  "Hospital": [
+   "Sneh Hospital Gurgaon",
+   "Jain Sant Phool Chand Ji Charitable Hospital",
+   "Sarvodya Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School",
+   "Lieutenant Atul Kataria School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "sector 54": {
+  "Metro": [
+   "Sector 54 chowk metro station",
+   "Sector 53-54 metro station",
+   "Sector 53-54 Metro Station"
+  ],
+  "Railway": [
+   "Gurgaon Railway Station",
+   "Kheri Railway station"
+  ],
+  "Airport": [
+   "IGI Airport",
+   "Indira Gandhi International Airport",
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "Ardee Mall",
+   "Horizon 1 Mall",
+   "Central Plaza Mall"
+  ],
+  "Hospital": [
+   "Arunodaya Deseret Eye Hospital",
+   "Surgicare Hospital Gurgaon",
+   "Kriti Hospital"
+  ],
+  "School": [
+   "Suncity School",
+   "EuroKids Preschool Suncity",
+   "Suncity School Gurgaon"
+  ],
+  "College": [
+   "Sushant College of Arts & Architecture",
+   "Iilm University",
+   "Sushant University"
+  ],
+  "Leisure": [
+   "DLF Golf and Country Club",
+   "Tau DeviLal Sports Complex"
+  ]
+ },
+ "sector 111": {
+  "Metro": [
+   "Dwarka Sector 21 Metro Station",
+   "Metro Hospital, Palam Vihar",
+   "Metro Hospital"
+  ],
+  "Railway": [
+   "Palam vihar railway station",
+   "Bijwasan railway station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Gurgaon Dreamz Mall"
+  ],
+  "Hospital": [
+   "Samriddhi Hospital",
+   "Kalyan Hospital Gurgaon"
+  ],
+  "School": [
+   "Red Roses Public School",
+   "Jai Vision Public School",
+   "New Cambridge School"
+  ],
+  "College": [
+   "The NorthCap University",
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "chakkarpur": {
+  "Metro": [
+   "Dlf phase 1 metro station",
+   "Sikandarpur metro station",
+   "Sikanderpur metro station"
+  ],
+  "Hospital": [
+   "Sidhesh Hospital Gurgaon",
+   "Lord Krishna Hospital",
+   "Uma Sanjeevani Health Centre And Hospital"
+  ]
+ },
+ "flat no. 002": {
+  "Railway": [
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Sneh Hospital Gurgaon",
+   "Jain Sant Phool Chand Ji Charitable Hospital",
+   "Sarvodya Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "sector 41": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Shivam Hospital Gurgaon",
+   "Max Hospital"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "sector 12": {
+  "Hospital": [
+   "Verma E.N.T. Hospital",
+   "M Goel Hospital",
+   "Ahooja Eye and Dental Institute Hospital"
+  ],
+  "School": [
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "sector 73": {
+  "Railway": [
+   "Basai Dhankot Railway Station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "Raheja Mall"
+  ],
+  "Hospital": [
+   "Park Hospital",
+   "S.R.S. Hospital and Critical Care Unit",
+   "Airforce Hospital"
+  ],
+  "School": [
+   "CD International School"
+  ],
+  "College": [
+   "Sushant University"
+  ]
+ },
+ "sector 56": {
+  "Metro": [
+   "Sector 54 chowk metro station",
+   "Sector 53-54 metro station",
+   "Sector 55-56 Rapid Metro"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "AIPL Joy Street Mall"
+  ],
+  "Hospital": [
+   "Surgicare Hospital Gurgaon",
+   "Kriti Hospital",
+   "Anand Hospital Gurgaon"
+  ],
+  "School": [
+   "Suncity School",
+   "Alpine Convent School",
+   "Pathways School Gurgaon"
+  ],
+  "College": [
+   "Iilm University",
+   "Sushant College of Arts & Architecture",
+   "Gurugram University"
+  ],
+  "Leisure": [
+   "HUDA Mini Golf Course",
+   "DLF Golf and Country Club"
+  ]
+ },
+ "sector 83": {
+  "Metro": [
+   "Huda Metro Station (Gurugram)",
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Patli Railway Station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport",
+   "Indira Gandhi International Airport",
+   "IGI Airport"
+  ],
+  "Mall": [
+   "Sapphire 83 Mall",
+   "V'Lante Mall"
+  ],
+  "Hospital": [
+   "Genesis Hospital",
+   "Miracles Apollo Cradle Hospital",
+   "Aarvy Healthcare Hospital"
+  ],
+  "School": [
+   "St. Xavier's High School",
+   "Euro International School, Sec 84",
+   "iGrow Montessori Play School"
+  ],
+  "College": [
+   "DPG Degree College",
+   "THE NORTHCAP UNIVERSITY"
+  ],
+  "Leisure": [
+   "Nakhrola Stadium"
+  ]
+ },
+ "sector 53": {
+  "Metro": [
+   "Sector 53-54 Metro Station",
+   "Sector 53/54 Metro Station",
+   "Sector 53-54 metro station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Central Plaza Mall",
+   "Sahara Mall"
+  ],
+  "Hospital": [
+   "Sanar International Hospital",
+   "Paras Hospital Gurgaon",
+   "Surgicare Hospital Gurgaon"
+  ],
+  "School": [
+   "Shiv Nadar School",
+   "The Banyan Tree World School",
+   "Lancers International School"
+  ],
+  "College": [
+   "IILM University, Gurugram",
+   "Sushant University",
+   "Iilm University"
+  ],
+  "Leisure": [
+   "DLF Golf and Country Club",
+   "Oyster's Water Park"
+  ]
+ },
+ "35/2690 ashok vihar phase 2": {
+  "Railway": [
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Jeevan Jyoti Hospital Gurgaon",
+   "Children Hospital",
+   "Sarvodya Hospital"
+  ],
+  "School": [
+   "Lieutenant Atul Kataria School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "sector 72": {
+  "Metro": [
+   "Sector 55-56 Metro Station"
+  ],
+  "Hospital": [
+   "Polaris Hospital",
+   "Ekta Hospital",
+   "Sai Dharamraj Hospital"
+  ],
+  "School": [
+   "RBSM Public school"
+  ]
+ },
+ "sector 69": {
+  "Metro": [
+   "Sector 55-56 metro station",
+   "Sector 55-56 Metro Station",
+   "Huda city centre metro station"
+  ],
+  "Railway": [
+   "Gurgaon Railway Station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport",
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "Airia Mall Sector 68",
+   "Omaxe Gurgaon Mall",
+   "Airia Mall"
+  ],
+  "Hospital": [
+   "Ektaa Hospitals",
+   "Ekta Hospital",
+   "Sai Dharamraj Hospital"
+  ],
+  "School": [
+   "Imperio School",
+   "Indus World School",
+   "Indus World School Sector 70"
+  ],
+  "College": [
+   "Gurugram University"
+  ],
+  "Leisure": [
+   "Oyster's Water Park",
+   "Nehru Stadium",
+   "Tau DeviLal Sports Complex"
+  ]
+ },
+ "sector 47": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Sukhmani Hospital Pvt. Ltd",
+   "Airforce Hospital"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "Manav Rachna School",
+   "CR Model Public School"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "sector 63": {
+  "Metro": [
+   "Rapid Metro Station Sector 56",
+   "Sector 55-56 rapid metro station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport",
+   "International Airport",
+   "IGI Airport"
+  ],
+  "Mall": [
+   "Paras Trinity Mall Sector 63"
+  ],
+  "Hospital": [
+   "CK Birla Hospital",
+   "Pracksht Hospital",
+   "Indira Gandhi Eye Hospital"
+  ],
+  "School": [
+   "Heritage Xperiential Learning School",
+   "The Shriram Millennium School"
+  ],
+  "Leisure": [
+   "TERI Golf Course"
+  ]
+ },
+ "sector 110": {
+  "Metro": [
+   "Dwarka Sector 21 Metro Station",
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Gurgaon Railway Station",
+   "Palam vihar railway station",
+   "Gurgaon railway station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Gurgaon Dreamz Mall"
+  ],
+  "Hospital": [
+   "Manipal Hospital, Gurugram",
+   "Kalyan Hospital Gurgaon",
+   "Chirag Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "Sanskar Bharti Public School",
+   "Chiranjiv Bharati School",
+   "Swiss Cottage school"
+  ],
+  "College": [
+   "The NorthCap University",
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "gurgaon. 122001": {
+  "Hospital": [
+   "Ekta Hospital",
+   "Sai Dharamraj Hospital",
+   "Sanjeevani Hospital Gurgaon"
+  ]
+ },
+ "dlf phase 5": {
+  "Metro": [
+   "Sector 53-54 metro station",
+   "Sector 54 chowk metro station",
+   "Sector 42-43 Rapid Metro Station"
+  ],
+  "Railway": [
+   "Gurgaon Railway Station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport",
+   "Indira Gandhi International Airport",
+   "IGI Airport"
+  ],
+  "Mall": [
+   "Central Plaza Mall",
+   "South Point Mall",
+   "Ardee Mall"
+  ],
+  "Hospital": [
+   "Paras Hospitals",
+   "Paras Hospital Gurgaon",
+   "Arunodaya Deseret Eye Hospital"
+  ],
+  "School": [
+   "Suncity School",
+   "Heritage Intl Xperiential School",
+   "Sri Chaitanya school"
+  ],
+  "College": [
+   "Sushant University",
+   "Iilm University",
+   "Sushant College of Arts & Architecture"
+  ],
+  "Leisure": [
+   "DLF Golf and Country Club",
+   "Appu Ghar Water Park"
+  ]
+ },
+ "sector 9a": {
+  "Metro": [
+   "Sector 42-43 metro station",
+   "Huda city centre metro station"
+  ],
+  "Railway": [
+   "Basai dhankot railway station",
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Chiranjiv Hospital",
+   "Satyam Hospital Gurgaon",
+   "Shri Gobind Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School",
+   "Govt Sec School",
+   "School of Inspired Leadership SOIL"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "sector 28": {
+  "Metro": [
+   "Mg road metro station",
+   "Iffco chowk metro station",
+   "PVR Metropolitan"
+  ],
+  "Hospital": [
+   "Sidhesh Hospital Gurgaon",
+   "Lord Krishna Hospital",
+   "Privat Hospital"
+  ]
+ },
+ "sector 14": {
+  "Hospital": [
+   "Kalyani Hospital Gurgaon",
+   "Saraswati Hospital Gurgaon",
+   "Lotus Hospital Gurgaon"
+  ],
+  "School": [
+   "Salvan Public School",
+   "Lieutenant Atul Kataria School",
+   "Govt Sec School"
+  ]
+ },
+ "nirvana country": {
+  "Metro": [
+   "Sector 55-56 Metro Station",
+   "Rapid Metro Station Sector 55 56",
+   "Huda Metro Station (Gurugram)"
+  ],
+  "Railway": [
+   "Basai Dhankot Railway Station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport",
+   "IGI Airport",
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "M3M Cosmopolitan Mall",
+   "Raheja Mall",
+   "Airia Mall"
+  ],
+  "Hospital": [
+   "Park Hospital",
+   "Park Hospital Gurgaon",
+   "Sukhmani Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "Amity Global School",
+   "Manav Rachna School"
+  ],
+  "College": [
+   "Gurugram University",
+   "Sushant University"
+  ],
+  "Leisure": [
+   "Oyster's Water Park",
+   "DLF Golf and Country Club"
+  ]
+ },
+ "dlf phase 2": {
+  "Metro": [
+   "Vodafone belvedere towers metro station",
+   "Dlf phase 2 metro station",
+   "Sikandarpur metro station"
+  ],
+  "Railway": [
+   "Basai dhankot railway station"
+  ],
+  "Airport": [
+   "IGI Airport"
+  ],
+  "Mall": [
+   "Sahara Mall"
+  ],
+  "Hospital": [
+   "Uma Sanjeevani Health Centre And Hospital",
+   "Privat Hospital",
+   "Lord Krishna Hospital"
+  ],
+  "School": [
+   "Delhi Public School",
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "sector 59": {
+  "Metro": [
+   "Rapid Metro Station Sector 55",
+   "Sector 55-56 Metro Station",
+   "Metro World Mall"
+  ],
+  "Railway": [
+   "Gurugram Railway Station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Paras Trinity Mall Sector 63",
+   "Pioneer Park Shopping Mall"
+  ],
+  "Hospital": [
+   "W Pratiksha Hospital Sector 56",
+   "W Pratiksha Hospital",
+   "Govt Veterinary Hospital"
+  ],
+  "School": [
+   "DPS International School Sector 50",
+   "Unicosmos School",
+   "Lovely Public School"
+  ],
+  "College": [
+   "Gurugram University Sector 51",
+   "Sushant University",
+   "Sushant College of Arts & Architecture"
+  ],
+  "Leisure": [
+   "ZEN Golf Range & Academy"
+  ]
+ },
+ "park view residency": {
+  "Metro": [
+   "Dwarka Sector 21 Metro Station"
+  ],
+  "Railway": [
+   "Gurgaon Railway Station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Ambience Mall"
+  ],
+  "Hospital": [
+   "Chirag Hospital"
+  ],
+  "School": [
+   "GAV Public School"
+  ],
+  "College": [
+   "The NorthCap University"
+  ]
+ },
+ "dlf phase 3": {
+  "Metro": [
+   "Dlf phase 3 metro station",
+   "Micromax moulsari avenue metro station",
+   "Indusind bank cyber city metro station"
+  ],
+  "Hospital": [
+   "Shri Ram Memorial Hospital",
+   "St Stephen's Hospital Health Care Facility",
+   "Anahat Hospital"
+  ],
+  "School": [
+   "Suncity School",
+   "Govt Sec School"
+  ],
+  "College": [
+   "Iilm University",
+   "Sushant College of Arts & Architecture",
+   "Dronacharya Government College"
+  ]
+ },
+ "heritage city": {
+  "Metro": [
+   "Mg road metro station",
+   "Iffco chowk metro station",
+   "Sikandarpur metro station"
+  ],
+  "Hospital": [
+   "Privat Hospital",
+   "Lord Krishna Hospital",
+   "Sidhesh Hospital Gurgaon"
+  ]
+ },
+ "sector 38": {
+  "Hospital": [
+   "Sukhmani Hospital Pvt. Ltd",
+   "Airforce Hospital",
+   "Pushpanjali Hospital Gurgaon"
+  ],
+  "School": [
+   "CR Model Public School",
+   "Delhi Public School Primary Section",
+   "Manav Rachna School"
+  ]
+ },
+ "ambience island": {
+  "Metro": [
+   "Micromax moulsari avenue metro station",
+   "Indusind bank cyber city metro station",
+   "Dlf phase 3 metro station"
+  ],
+  "Hospital": [
+   "Shri Ram Memorial Hospital"
+  ]
+ },
+ "sector 112": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon",
+   "Dwarka Sector 21 Metro station"
+  ],
+  "Railway": [
+   "Gurgaon Railway Station",
+   "Palam vihar railway station"
+  ],
+  "Airport": [
+   "IGI Airport",
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "Pacific D21 Mall"
+  ],
+  "Hospital": [
+   "Jai Sai Ram Hospital",
+   "Park Hospital",
+   "Kalyan Hospital Gurgaon"
+  ],
+  "School": [
+   "First Step Play School",
+   "Chiranjiv Bharati School",
+   "Euro Intl School, Sector- 109"
+  ],
+  "College": [
+   "The NorthCap University"
+  ],
+  "Leisure": [
+   "Hamoni Golf Camp"
+  ]
+ },
+ "sector 45": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Shivam Hospital Gurgaon",
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Sukhmani Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL",
+   "Manav Rachna School",
+   "Amity Global School"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "sector 74": {
+  "Airport": [
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "Omaxe Gurgaon Mall",
+   "Omaxe Celebration Mall"
+  ],
+  "Hospital": [
+   "Park Hospital"
+  ],
+  "School": [
+   "Kunskapsskolan School"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "sector 60": {
+  "Metro": [
+   "Sector 55-56 Metro",
+   "Sector 55-56 Rapid Metro"
+  ],
+  "Airport": [
+   "IGI Airport",
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Paras Trinity Mall"
+  ],
+  "Hospital": [
+   "Swastik Hospital Sec 66",
+   "Indira Gandhi Eye Hospital",
+   "Swastik Hospital"
+  ],
+  "School": [
+   "Adarsh Senior Secondary School",
+   "Heritage School",
+   "Scottish International School"
+  ],
+  "College": [
+   "Sushant University"
+  ],
+  "Leisure": [
+   "Yonex Badminton Stadium",
+   "Teri Golf Course"
+  ]
+ },
+ "sector 2": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon",
+   "Metro Hospital"
+  ],
+  "Railway": [
+   "Palam vihar railway station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "Omaxe Gurgaon Mall",
+   "Global Foyer Mall"
+  ],
+  "Hospital": [
+   "Vardaan Hospital & Trauma Centre",
+   "Kalyan Hospital Gurgaon",
+   "Civil Hospital"
+  ],
+  "School": [
+   "GD Goenka World School",
+   "Chiranjiv Bharati School",
+   "Swiss Cottage school"
+  ],
+  "College": [
+   "K. R. Mangalam University",
+   "THE NORTHCAP UNIVERSITY",
+   "K.R. Mangalam University"
+  ]
+ },
+ "sector 51": {
+  "Metro": [
+   "Rapid Metro Sector 55-56"
+  ],
+  "Airport": [
+   "IGI Airport"
+  ],
+  "Hospital": [
+   "Sukhmani Hospital Pvt. Ltd",
+   "Anand Hospital Gurgaon",
+   "Park Hospital Gurgaon"
+  ],
+  "School": [
+   "Amity Global School",
+   "Manav Rachna School",
+   "Delhi Public School Primary Section"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "sector 50": {
+  "Metro": [
+   "Sector 55-56 Metro Station",
+   "Chawri bazaar metro station",
+   "Chandni chowk metro station"
+  ],
+  "Railway": [
+   "Gurgaon Railway Station",
+   "Delhi junction railway station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport",
+   "IGI Airport"
+  ],
+  "Mall": [
+   "Sapphire Mall",
+   "Good Earth City Center Mall",
+   "Airia Mall"
+  ],
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Ekta Hospital",
+   "Sukhmani Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "Amity Global School",
+   "Manav Rachna School"
+  ],
+  "College": [
+   "Gurugram University"
+  ],
+  "Leisure": [
+   "TERI Golf Course",
+   "Tau DeviLal Sports Complex"
+  ]
+ },
+ "suncity": {
+  "Metro": [
+   "Sector 54 chowk metro station",
+   "Sector 53-54 metro station"
+  ],
+  "Hospital": [
+   "Arunodaya Deseret Eye Hospital",
+   "Surgicare Hospital Gurgaon",
+   "Kriti Hospital"
+  ],
+  "School": [
+   "Suncity School"
+  ],
+  "College": [
+   "Iilm University",
+   "Sushant College of Arts & Architecture"
+  ]
+ },
+ "sector 110a": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "Global Foyer Mall, Palam Vihar"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon",
+   "Park Hospital, Palam Vihar"
+  ],
+  "School": [
+   "Chiranjiv Bharati School",
+   "Swiss Cottage school",
+   "Red Roses Public School"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY",
+   "The NorthCap University"
+  ]
+ },
+ "16floor": {
+  "Metro": [
+   "Sector 55-56 Metro Station"
+  ],
+  "Railway": [
+   "Basai Dhankot Railway Station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport"
+  ],
+  "Hospital": [
+   "Park Hospital"
+  ],
+  "School": [
+   "Lotus Valley International School"
+  ],
+  "College": [
+   "Sushant University"
+  ]
+ },
+ "sector 39": {
+  "Hospital": [
+   "Sukhmani Hospital Pvt. Ltd",
+   "Pushpanjali Hospital Gurgaon",
+   "Pushpanjali Hospital"
+  ],
+  "School": [
+   "CR Model Public School",
+   "Delhi Public School Primary Section",
+   "Manav Rachna School"
+  ]
+ },
+ "sai kunj": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station",
+   "Bijwasan railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon",
+   "Chirag Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "Chiranjiv Bharati School",
+   "Swiss Cottage school"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "manesar": {
+  "Hospital": [
+   "Prakash Hospital",
+   "Dental Hospital"
+  ]
+ },
+ "sector 58": {
+  "Metro": [
+   "Sector 55-56 Rapid Metro"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Paras Trinity Mall"
+  ],
+  "Hospital": [
+   "W Pratiksha Hospital"
+  ],
+  "School": [
+   "Shalom Presidency School"
+  ],
+  "College": [
+   "Sushant University"
+  ],
+  "Leisure": [
+   "TERI Golf Course",
+   "Tau DeviLal Sports Complex"
+  ]
+ },
+ "paras quartier": {
+  "Metro": [
+   "Sector 55-56 Metro Station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "South point Mall"
+  ],
+  "Hospital": [
+   "Janki Max Hospital",
+   "Arunodaya Deseret Eye Hospital",
+   "Paras Hospitals, Gurgaon"
+  ],
+  "School": [
+   "GOVERNMENT SCHOOL",
+   "Suncity School",
+   "Pathways School Gurgaon"
+  ],
+  "College": [
+   "Sushant College of Arts & Architecture",
+   "Sushant University"
+  ],
+  "Leisure": [
+   "Oyster's Water Park",
+   "Teri Golf Course"
+  ]
+ },
+ "tower q": {
+  "Metro": [
+   "Sector 55-56 Metro Station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Ambience Mall"
+  ],
+  "Hospital": [
+   "CK Birla Hospital"
+  ],
+  "School": [
+   "Pathways School"
+  ],
+  "Leisure": [
+   "Teri Golf Course"
+  ]
+ },
+ "tower 3-601": {
+  "Airport": [
+   "Indira Gandhi Intl Airport"
+  ],
+  "Hospital": [
+   "Vardaan Hospital & Trauma Centre"
+  ],
+  "School": [
+   "Sohna Public School Pathane Ware"
+  ],
+  "College": [
+   "GD Goenka University, Gurugram"
+  ]
+ },
+ "imt manesar": {
+  "Hospital": [
+   "Prakash Hospital",
+   "Rathore Imt Hospital",
+   "Nidan Hospital and Trauma Centre"
+  ]
+ },
+ "sector 80": {
+  "Hospital": [
+   "Prakash Hospital"
+  ],
+  "School": [
+   "Laxmi International School",
+   "Bal Bharati Public School",
+   "Ompee Global School"
+  ]
+ },
+ "mg road": {
+  "Metro": [
+   "MGF Metropolitan Mall"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "Plaza Mall"
+  ],
+  "Hospital": [
+   "Umkal Hospital",
+   "Paras Hospitals, Gurgaon"
+  ],
+  "School": [
+   "Lancers International School"
+  ],
+  "College": [
+   "Sushant University",
+   "The NorthCap University"
+  ]
+ },
+ "sector 55": {
+  "Metro": [
+   "Sector 54 chowk metro station"
+  ],
+  "Hospital": [
+   "Arunodaya Deseret Eye Hospital",
+   "Surgicare Hospital Gurgaon",
+   "Pracksht Hospital"
+  ],
+  "School": [
+   "Suncity School"
+  ],
+  "College": [
+   "Sushant College of Arts & Architecture",
+   "Iilm University"
+  ]
+ },
+ "sultanpur": {
+  "Hospital": [
+   "Pracksht Hospital",
+   "Kriti Hospital",
+   "Anand Hospital Gurgaon"
+  ],
+  "College": [
+   "Gurugram University",
+   "Iilm University"
+  ]
+ },
+ "other": {
+  "Metro": [
+   "Basai Metro Station",
+   "Huda Metro Station",
+   "Civil lines metro station"
+  ],
+  "Railway": [
+   "Gurgaon railway station",
+   "Gurugram Railway Station",
+   "Railway Hospital"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport",
+   "Indira Gandhi International Airport",
+   "IGI Airport"
+  ],
+  "Mall": [
+   "Sapphire 83 Mall",
+   "Global Foyer Mall"
+  ],
+  "Hospital": [
+   "Chirag Hospital Pvt. Ltd",
+   "Sneh Hospital Gurgaon",
+   "R K Hospital Gurgaon"
+  ],
+  "School": [
+   "Govt Sec School",
+   "Knowledge Tree World School",
+   "Royal Oak International School"
+  ],
+  "College": [
+   "The NorthCap University",
+   "Dronacharya Government College",
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "higher floor": {
+  "Metro": [
+   "Sector 55-56 Metro Station"
+  ],
+  "Railway": [
+   "Basai Dhankot Railway Station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport"
+  ],
+  "Hospital": [
+   "Park Hospital"
+  ],
+  "School": [
+   "Lotus Valley International School"
+  ],
+  "College": [
+   "Sushant University"
+  ]
+ },
+ "sector 23a": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon",
+   "Apollo Cradle Hospital Gurgaon"
+  ],
+  "School": [
+   "Swiss Cottage school",
+   "Chiranjiv Bharati School"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "sector 36a": {
+  "Metro": [
+   "Sector 54 Chowk Metro Station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport",
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "The Esplanade Mall",
+   "Elan Miracle Mall"
+  ],
+  "Hospital": [
+   "S.R.S. Hospital and Critical Care Unit",
+   "Shri Balaji Hospital and Trauma Center",
+   "Park Hospital"
+  ],
+  "School": [
+   "Euro International School, Sector 84",
+   "Delhi Public School, Sector 84"
+  ],
+  "College": [
+   "Gurugram University",
+   "DPG Degree College"
+  ],
+  "Leisure": [
+   "Tau DeviLal Sports Complex"
+  ]
+ },
+ "p10 3rd floor": {
+  "Metro": [
+   "Sector 55-56 metro"
+  ],
+  "Railway": [
+   "Garhi harsaru railway station Gurgaon"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport"
+  ],
+  "Hospital": [
+   "Vardaan hospital and trauma centre"
+  ],
+  "School": [
+   "Maharana pratap school"
+  ],
+  "College": [
+   "Gd goenka university"
+  ]
+ },
+ "3rd floor": {
+  "Hospital": [
+   "Pushpanjali Hospital Gurgaon",
+   "Pushpanjali Hospital",
+   "Aarvy Hospital"
+  ],
+  "School": [
+   "Govt Sec School",
+   "CR Model Public School"
+  ]
+ },
+ "sector 76": {
+  "Metro": [
+   "Huda Metro Station",
+   "Sector 54 Chowk Metro Station"
+  ],
+  "Railway": [
+   "Gurgaon Railway Station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport",
+   "IGI Airport",
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Entertainland Mall",
+   "Omaxe Gurgaon Mall"
+  ],
+  "Hospital": [
+   "Park Hospital",
+   "Indian School of Hospitality",
+   "Aatish Hospital"
+  ],
+  "School": [
+   "Kunskapsskolan School",
+   "Vega School",
+   "Euro International School, Sector 84"
+  ],
+  "College": [
+   "Gurugram University",
+   "Sushant University"
+  ],
+  "Leisure": [
+   "Golden Greens Golf and Resorts"
+  ]
+ },
+ "sector 95a": {
+  "Airport": [
+   "Indira Gandhi International Airport",
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "Newtown Square Mall",
+   "Sapphire 83 Mall",
+   "RELIANCE TRENDS Newtown Square Mall"
+  ],
+  "Hospital": [
+   "Aarvy Healthcare Hospital",
+   "Arc Multi Speciality hospital",
+   "Mangalam Hospital and Heart Centre Gurgaon"
+  ],
+  "School": [
+   "RPS International School"
+  ],
+  "College": [
+   "SGT University",
+   "Gurugram University Sector 87"
+  ]
+ },
+ "sector 31": {
+  "Metro": [
+   "Huda Metro Station"
+  ],
+  "Airport": [
+   "Star Mall, NH 8 Gandhi Airport"
+  ],
+  "Mall": [
+   "Gurgaon Dreamz Mall"
+  ],
+  "Hospital": [
+   "Shivam Hospital Gurgaon",
+   "Ahmed Hospital Multi Speciality",
+   "Pushpanjali Hospital"
+  ],
+  "School": [
+   "CR Model Public School",
+   "Salvan Public School",
+   "Manav Rachna School"
+  ]
+ },
+ "lajpat nagar": {
+  "Hospital": [
+   "Jackson Hospital",
+   "M Goel Hospital",
+   "Verma E.N.T. Hospital"
+  ],
+  "School": [
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "sector 89a": {
+  "Railway": [
+   "Garhi harsaru junction railway station",
+   "Farrukh Nagar Railway Station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "Reliance Trends Newtown Square Mall",
+   "Newtown Square Mall"
+  ],
+  "Hospital": [
+   "Genesis Hospital",
+   "Shri Balaji\u2019s Multispeciality Hospital"
+  ],
+  "School": [
+   "Euro Int School, Sector 37D, Gurugram",
+   "Euro Intl School, Sector 37D, Gurugram",
+   "Euro International School"
+  ],
+  "College": [
+   "SGT University"
+  ]
+ },
+ "new gurgaon": {
+  "Railway": [
+   "Maharauli ghaziabad railway station"
+  ],
+  "Hospital": [
+   "Shri Balaji Hospital and Trauma Center",
+   "S.R.S. Hospital and Critical Care Unit",
+   "Government Hospital"
+  ],
+  "School": [
+   "Air Force School"
+  ],
+  "College": [
+   "Vidyavati Mukand Lal Girls College"
+  ]
+ },
+ "sector 6": {
+  "Hospital": [
+   "Mamta Hospital",
+   "Sparsh Hospital Gurgaon",
+   "Jackson Hospital"
+  ],
+  "School": [
+   "Govt.Sr.Sec School(boys)",
+   "Lieutenant Atul Kataria School",
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Jindal College",
+   "Dronacharya Government College"
+  ]
+ },
+ "m3 fourth floor": {
+  "Metro": [
+   "Sector 55-56 metro"
+  ],
+  "Railway": [
+   "Garhi harsaru railway station Gurgaon"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport"
+  ],
+  "Hospital": [
+   "Vardaan hospital and trauma centre"
+  ],
+  "School": [
+   "Maharana pratap school"
+  ],
+  "College": [
+   "Gd goenka university"
+  ]
+ },
+ "1-c row house surya vihar near udyog vihar phase 1": {
+  "Hospital": [
+   "Deepan Hospital"
+  ]
+ },
+ "near pataudi chowk": {
+  "Hospital": [
+   "Sharma Hospital Gurgaon",
+   "Aarvy Hospital",
+   "Rama Hospital & Nursing Home"
+  ],
+  "School": [
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "cyber city": {
+  "Metro": [
+   "Vodafone belvedere towers metro station",
+   "Indusind bank cyber city metro station",
+   "Dlf phase 3 metro station"
+  ],
+  "Hospital": [
+   "Shri Ram Memorial Hospital",
+   "Uma Sanjeevani Health Centre And Hospital"
+  ]
+ },
+ "new colony": {
+  "Hospital": [
+   "Chiranjiv Hospital",
+   "Taneja Hospital",
+   "Aryan Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "subhash nagar": {
+  "Hospital": [
+   "Gupta Hospital Gurgaon",
+   "Triveni Hospital Gurgaon",
+   "M.S Hospital"
+  ],
+  "School": [
+   "Govt Sec School",
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "ats marigold": {
+  "Airport": [
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "Reliance Trends Newtown Square Mall"
+  ],
+  "Hospital": [
+   "Genesis Hospital"
+  ],
+  "School": [
+   "Euro Int School, Sector 37D, Gurugram"
+  ],
+  "College": [
+   "SGT University"
+  ]
+ },
+ "flat t2 -1801": {
+  "Railway": [
+   "Basai Dhankot Railway Station"
+  ],
+  "Hospital": [
+   "Polaris Hospital"
+  ],
+  "School": [
+   "Vaels Ravindra Bharathi Global School"
+  ]
+ },
+ "sohna gurgaon road": {
+  "Mall": [
+   "Airia Mall"
+  ],
+  "Hospital": [
+   "Civil Hospital",
+   "Park Hospital Gurgaon",
+   "Sukhmani Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "GD Goenka School",
+   "Delhi Public School Primary Section"
+  ],
+  "College": [
+   "KR Mangalam University",
+   "GD Goenka University"
+  ]
+ },
+ "adarsh nagar": {
+  "Hospital": [
+   "Ahooja Eye and Dental Institute Hospital",
+   "Verma E.N.T. Hospital",
+   "Gupta Hospital Gurgaon"
+  ],
+  "School": [
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "sector 37a": {
+  "Railway": [
+   "Basai dhankot railway station"
+  ],
+  "Hospital": [
+   "Kamla Hospital Gurgaon",
+   "Shri Multispeciality Hospital",
+   "Shri Balaji Hospital and Trauma Center"
+  ]
+ },
+ "sushant lok phase 3": {
+  "Metro": [
+   "Sector 54 chowk metro station"
+  ],
+  "Hospital": [
+   "Anand Hospital Gurgaon",
+   "Kriti Hospital",
+   "Surgicare Hospital Gurgaon"
+  ],
+  "School": [
+   "Amity Global School",
+   "Suncity School",
+   "Manav Rachna School"
+  ],
+  "College": [
+   "Gurugram University",
+   "Iilm University",
+   "Sushant College of Arts & Architecture"
+  ]
+ },
+ "carterpuri village": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station"
+  ],
+  "Hospital": [
+   "Apollo Cradle Hospital Gurgaon",
+   "Kalyan Hospital Gurgaon",
+   "Thukral Hospital"
+  ],
+  "School": [
+   "Swiss Cottage school",
+   "Chiranjiv Bharati School",
+   "Lieutenant Atul Kataria School"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "valley view estate": {
+  "Hospital": [
+   "Janki Max Hospital",
+   "Arunodaya Deseret Eye Hospital"
+  ],
+  "School": [
+   "GOVERNMENT SCHOOL",
+   "Suncity School"
+  ],
+  "College": [
+   "Sushant College of Arts & Architecture"
+  ]
+ },
+ "shanti nagar": {
+  "Hospital": [
+   "Vinayak Hospital Gurgaon",
+   "Rajendra Hospital",
+   "Parashar Hospital"
+  ],
+  "School": [
+   "Govt Sec School"
+  ]
+ },
+ "sushant lok": {
+  "Metro": [
+   "Huda city centre metro station",
+   "Iffco chowk metro station",
+   "Mg road metro station"
+  ],
+  "Hospital": [
+   "Max Hospital",
+   "Sidhesh Hospital Gurgaon",
+   "Umkal Hospital"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "mehrauli gurgaon road": {
+  "Metro": [
+   "Mg road metro station",
+   "Iffco chowk metro station",
+   "Sikandarpur metro station"
+  ],
+  "Hospital": [
+   "Privat Hospital",
+   "Sidhesh Hospital Gurgaon",
+   "Lord Krishna Hospital"
+  ]
+ },
+ "laxman vihar phase 2": {
+  "Railway": [
+   "Gurgaon railway station",
+   "Basai dhankot railway station"
+  ],
+  "Hospital": [
+   "Shree Krishna Hospital Gurgaon",
+   "Esic Hospital Gurugram",
+   "Bhardwaj Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "faridabad gurgaon road": {
+  "Hospital": [
+   "Janki Max Hospital",
+   "Arunodaya Deseret Eye Hospital"
+  ],
+  "School": [
+   "GOVERNMENT SCHOOL",
+   "Suncity School"
+  ],
+  "College": [
+   "Sushant College of Arts & Architecture"
+  ]
+ },
+ "eden landmark": {
+  "Hospital": [
+   "Prakash Hospital",
+   "Dental Hospital"
+  ]
+ },
+ "sector 21": {
+  "Hospital": [
+   "Deepan Hospital"
+  ],
+  "School": [
+   "Swiss Cottage school"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "sector 5": {
+  "Railway": [
+   "Gurgaon railway station",
+   "Gurgaon Railway Station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport"
+  ],
+  "Hospital": [
+   "Sarvodya Hospital",
+   "Jain Sant Phool Chand Ji Charitable Hospital",
+   "Sneh Hospital Gurgaon"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School",
+   "Lieutenant Atul Kataria School",
+   "Vedas International School"
+  ],
+  "College": [
+   "Dronacharya Government College",
+   "GD Goenka University",
+   "K. R. Mangalam University"
+  ]
+ },
+ "dayanand colony": {
+  "Hospital": [
+   "Verma E.N.T. Hospital",
+   "M Goel Hospital",
+   "Gupta Hospital Gurgaon"
+  ],
+  "School": [
+   "Govt Sec School",
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "5th floor": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Sukhmani Hospital Pvt. Ltd",
+   "Anand Hospital Gurgaon"
+  ],
+  "School": [
+   "Amity Global School",
+   "Delhi Public School Primary Section",
+   "Manav Rachna School"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "m g road": {
+  "Metro": [
+   "Iffco chowk metro station",
+   "Mg road metro station"
+  ],
+  "Hospital": [
+   "Umkal Hospital",
+   "Privat Hospital",
+   "Sidhesh Hospital Gurgaon"
+  ]
+ },
+ "patel nagar": {
+  "Hospital": [
+   "Ahooja Eye and Dental Institute Hospital",
+   "Aarvy Hospital",
+   "Sharma Hospital Gurgaon"
+  ],
+  "School": [
+   "Govt Sec School",
+   "Salvan Public School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "surat nagar 1": {
+  "Railway": [
+   "Gurgaon railway station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Ardee Mall"
+  ],
+  "Hospital": [
+   "Tomar Hospital",
+   "Bhardwaj Hospital",
+   "Sneh Hospital Gurgaon"
+  ],
+  "School": [
+   "Mps World School",
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ],
+  "Leisure": [
+   "Oyster's Water Park",
+   "HUDA Mini Golf Course"
+  ]
+ },
+ "golf course ext road": {
+  "Hospital": [
+   "Ekta Hospital",
+   "Sanjeevani Hospital Gurgaon",
+   "Sona Devi Memorial Hospital and Trauma Centre"
+  ]
+ },
+ "shankar vihar": {
+  "Railway": [
+   "Gurgaon railway station",
+   "Basai dhankot railway station"
+  ],
+  "Hospital": [
+   "Bhardwaj Hospital",
+   "R K Hospital Gurgaon",
+   "Shree Krishna Hospital Gurgaon"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ]
+ },
+ "f block": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon",
+   "Mg road metro station",
+   "Iffco chowk metro station"
+  ],
+  "Railway": [
+   "Palam vihar railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon",
+   "Chirag Hospital Pvt. Ltd",
+   "R K Hospital Gurgaon"
+  ],
+  "School": [
+   "Chiranjiv Bharati School"
+  ]
+ },
+ "tower 14": {
+  "Hospital": [
+   "Janki Max Hospital",
+   "Arunodaya Deseret Eye Hospital"
+  ],
+  "School": [
+   "GOVERNMENT SCHOOL",
+   "Suncity School"
+  ],
+  "College": [
+   "Sushant College of Arts & Architecture"
+  ]
+ },
+ "house no 79": {
+  "Hospital": [
+   "Shri Bhartimalya Memorial Foundation Bharat Cancer Hospital and Nirali Memorial Radiation Centre",
+   "Dr. Chhotala's Shayona Hospital",
+   "Siya Ayurvedic Panchkarm Hospital"
+  ]
+ },
+ "palam vihar extension": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon",
+   "Apollo Cradle Hospital Gurgaon",
+   "Jeevan Jyoti Hospital Gurgaon"
+  ],
+  "School": [
+   "Swiss Cottage school",
+   "Chiranjiv Bharati School",
+   "Lieutenant Atul Kataria School"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "saroop garden rajendra park": {
+  "Hospital": [
+   "Sharma Hospital Gurgaon",
+   "Aarvy Hospital",
+   "Rama Hospital & Nursing Home"
+  ],
+  "School": [
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "bptp": {
+  "Railway": [
+   "Gurgaon Old Railway Station"
+  ],
+  "Airport": [
+   "IGI Airport"
+  ],
+  "Mall": [
+   "Conscient One Mall"
+  ],
+  "Hospital": [
+   "Yashroop Hospital"
+  ],
+  "School": [
+   "Imperial Heritage School"
+  ]
+ },
+ "sector 105": {
+  "Railway": [
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Chirag Hospital Pvt. Ltd",
+   "R K Hospital Gurgaon",
+   "Bhardwaj Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School",
+   "Lieutenant Atul Kataria School",
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "1401 tower 4": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital",
+   "Shivam Hospital Gurgaon"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "first floor": {
+  "Hospital": [
+   "Sarvodya Hospital",
+   "Jain Sant Phool Chand Ji Charitable Hospital",
+   "Aryan Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "sector 9": {
+  "Railway": [
+   "Basai dhankot railway station",
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Esic Hospital Gurugram",
+   "Taneja Hospital",
+   "Shri Multispeciality Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "sushant lok phase - 3": {
+  "Hospital": [
+   "Anand Hospital Gurgaon",
+   "Kriti Hospital",
+   "Pracksht Hospital"
+  ],
+  "School": [
+   "Amity Global School"
+  ],
+  "College": [
+   "Gurugram University",
+   "Iilm University",
+   "Sushant College of Arts & Architecture"
+  ]
+ },
+ "tower 2": {
+  "Airport": [
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Raheja Mall"
+  ],
+  "Hospital": [
+   "Polaris Hospital"
+  ],
+  "School": [
+   "GD Goenka Public School"
+  ],
+  "Leisure": [
+   "DLF Golf and Country Club"
+  ]
+ },
+ "sector 40": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Shivam Hospital Gurgaon",
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Sukhmani Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL",
+   "CR Model Public School",
+   "Manav Rachna School"
+  ]
+ },
+ "flat no 9 balaji apartment 2 shiv temple road dharam colony": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station",
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon",
+   "Chirag Hospital Pvt. Ltd",
+   "R K Hospital Gurgaon"
+  ],
+  "School": [
+   "Chiranjiv Bharati School",
+   "Swiss Cottage school",
+   "Lieutenant Atul Kataria School"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "d block": {
+  "Hospital": [
+   "Kamal Hospital and Maternity Centre",
+   "Gobind Hospital",
+   "Sona Devi Memorial Hospital and Trauma Centre"
+  ],
+  "School": [
+   "Amity Global School"
+  ],
+  "College": [
+   "Gurugram University",
+   "Iilm University",
+   "Sushant College of Arts & Architecture"
+  ]
+ },
+ "rajendra park": {
+  "Railway": [
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "R K Hospital Gurgaon",
+   "Chirag Hospital Pvt. Ltd",
+   "Bhardwaj Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ]
+ },
+ "cosmos executive appartments": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon",
+   "Chirag Hospital Pvt. Ltd",
+   "R K Hospital Gurgaon"
+  ],
+  "School": [
+   "Chiranjiv Bharati School",
+   "Swiss Cottage school"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "dharam colony": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station",
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon",
+   "Chirag Hospital Pvt. Ltd",
+   "Jeevan Jyoti Hospital Gurgaon"
+  ],
+  "School": [
+   "Chiranjiv Bharati School",
+   "Swiss Cottage school",
+   "Lieutenant Atul Kataria School"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "c block small nos": {
+  "Metro": [
+   "Huda city centre metro station",
+   "Sector 42-43 metro station"
+  ],
+  "Hospital": [
+   "Paras Hospital Gurgaon",
+   "Arihant Hospital",
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "dlf phase 1": {
+  "Metro": [
+   "Guru dronacharya metro station",
+   "Dlf phase 1 metro station",
+   "Sikandarpur rmrg metro station"
+  ],
+  "Airport": [
+   "Indira Gandhi Intl Airport"
+  ],
+  "Mall": [
+   "Grand Mall"
+  ],
+  "Hospital": [
+   "Anahat Hospital",
+   "St Stephen's Hospital Health Care Facility",
+   "Lord Krishna Hospital"
+  ],
+  "School": [
+   "Lancers International School"
+  ],
+  "College": [
+   "The NorthCap University"
+  ]
+ },
+ "new palam vihar phase 1": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Gurgaon railway station",
+   "Palam vihar railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon",
+   "Chirag Hospital Pvt. Ltd",
+   "R K Hospital Gurgaon"
+  ],
+  "School": [
+   "Chiranjiv Bharati School"
+  ]
+ },
+ "uppals southend": {
+  "Mall": [
+   "Airia Mall"
+  ],
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Ekta Hospital",
+   "Sai Dharamraj Hospital"
+  ],
+  "School": [
+   "Vega Schools"
+  ]
+ },
+ "c block": {
+  "Metro": [
+   "Huda city centre metro station",
+   "Sector 42-43 metro station",
+   "Sector 53-54 metro station"
+  ],
+  "Hospital": [
+   "Arihant Hospital",
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL",
+   "Delhi Public School Primary Section",
+   "Amity Global School"
+  ],
+  "College": [
+   "Gurugram University",
+   "Iilm University",
+   "Sushant College of Arts & Architecture"
+  ]
+ },
+ "house no. 4": {
+  "Hospital": [
+   "S.R.S. Hospital and Critical Care Unit"
+  ]
+ },
+ "c block sushant lok phase 1": {
+  "Metro": [
+   "Sector 42-43 metro station",
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Paras Hospital Gurgaon",
+   "Arihant Hospital",
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "greenwood city": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Shivam Hospital Gurgaon",
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Sukhmani Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL",
+   "Manav Rachna School",
+   "Amity Global School"
+  ]
+ },
+ "sector 23": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station",
+   "Bijwasan railway station"
+  ],
+  "School": [
+   "Swiss Cottage school",
+   "Chiranjiv Bharati School"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "espace nirvana country gurgaon": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Sanjeevani Hospital Gurgaon",
+   "Ekta Hospital"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "Amity Global School"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "sector 17c": {
+  "Metro": [
+   "Iffco chowk metro station"
+  ],
+  "Hospital": [
+   "Sangwan Hospital Gurgaon",
+   "Thukral Hospital",
+   "Umkal Hospital"
+  ]
+ },
+ "house no 58 gali no 11": {
+  "Railway": [
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Chirag Hospital Pvt. Ltd",
+   "Kalyan Hospital Gurgaon",
+   "R K Hospital Gurgaon"
+  ],
+  "School": [
+   "Lieutenant Atul Kataria School"
+  ]
+ },
+ "hira nagar": {
+  "Hospital": [
+   "Rajendra Hospital",
+   "Vinayak Hospital Gurgaon",
+   "Parashar Hospital"
+  ],
+  "School": [
+   "Govt Sec School"
+  ]
+ },
+ "gopal nagar": {
+  "Hospital": [
+   "Ahooja Eye and Dental Institute Hospital",
+   "Verma E.N.T. Hospital",
+   "Sharma Hospital Gurgaon"
+  ],
+  "School": [
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "jat colony": {
+  "Hospital": [
+   "Sharma Hospital Gurgaon",
+   "Aarvy Hospital",
+   "Rama Hospital & Nursing Home"
+  ],
+  "School": [
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "south city 1": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital",
+   "Shivam Hospital Gurgaon"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "madanpuri": {
+  "Hospital": [
+   "Satyam Hospital Gurgaon",
+   "Chiranjiv Hospital",
+   "Shri Gobind Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "opp.kiit college": {
+  "Hospital": [
+   "Sukhmani Hospital Pvt. Ltd",
+   "Airforce Hospital",
+   "Park Hospital Gurgaon"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "CR Model Public School",
+   "Manav Rachna School"
+  ]
+ },
+ "new railway road near fire station": {
+  "Hospital": [
+   "Sparsh Hospital Gurgaon",
+   "Aryan Hospital",
+   "Sarvodya Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "house no 15 n block gali no 2 mohan nagar maruti kunj gurgaon": {
+  "Hospital": [
+   "Astha Hospital"
+  ]
+ },
+ "ashok vihar phase 3 extension": {
+  "Railway": [
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Chirag Hospital Pvt. Ltd",
+   "Kalyan Hospital Gurgaon",
+   "R K Hospital Gurgaon"
+  ],
+  "School": [
+   "Lieutenant Atul Kataria School"
+  ]
+ },
+ "new basti": {
+  "Hospital": [
+   "Sharma Hospital Gurgaon",
+   "Triveni Hospital Gurgaon",
+   "Gupta Hospital Gurgaon"
+  ],
+  "School": [
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "sector 8": {
+  "Hospital": [
+   "Satyam Hospital Gurgaon",
+   "Tirath Ram Hospitals Pvt Ltd",
+   "Shubham Hospital Gurgaon"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "mohan nagar": {
+  "Hospital": [
+   "Astha Hospital",
+   "Kamal Hospital and Maternity Centre"
+  ]
+ },
+ "sector 9b": {
+  "Railway": [
+   "Basai dhankot railway station"
+  ],
+  "Hospital": [
+   "Shri Multispeciality Hospital",
+   "Kamla Hospital Gurgaon",
+   "Esic Hospital Gurugram"
+  ]
+ },
+ "saraswati vihar": {
+  "Metro": [
+   "Mg road metro station",
+   "Iffco chowk metro station",
+   "PVR Metropolitan"
+  ],
+  "Hospital": [
+   "Sidhesh Hospital Gurgaon",
+   "Lord Krishna Hospital",
+   "Uma Sanjeevani Health Centre And Hospital"
+  ]
+ },
+ "near nand hospital": {
+  "Hospital": [
+   "Sharma Hospital Gurgaon",
+   "Aarvy Hospital",
+   "Rama Hospital & Nursing Home"
+  ],
+  "School": [
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "shivpuri": {
+  "Hospital": [
+   "M.S Hospital",
+   "Triveni Hospital Gurgaon",
+   "Satyam Hospital Gurgaon"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School",
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "house no 26": {
+  "Hospital": [
+   "Sharma Hospital Gurgaon",
+   "Aarvy Hospital",
+   "Rama Hospital & Nursing Home"
+  ],
+  "School": [
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "800 lane 8 ashok vihar part 1": {
+  "Railway": [
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Sneh Hospital Gurgaon",
+   "Sarvodya Hospital",
+   "Jain Sant Phool Chand Ji Charitable Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School",
+   "Lieutenant Atul Kataria School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "arjun nagar": {
+  "Hospital": [
+   "Tirath Ram Hospitals Pvt Ltd",
+   "Shubham Hospital Gurgaon",
+   "Sethi Hospital Gurgaon"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "Amity Global School",
+   "Manav Rachna School"
+  ],
+  "College": [
+   "Gurugram University",
+   "Dronacharya Government College"
+  ]
+ },
+ "41 ashok vihar phase 3 ext h block": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Gurgaon railway station",
+   "Palam vihar railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon",
+   "Chirag Hospital Pvt. Ltd",
+   "R K Hospital Gurgaon"
+  ],
+  "School": [
+   "Lieutenant Atul Kataria School",
+   "Chiranjiv Bharati School"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "surat nagar": {
+  "Railway": [
+   "Gurgaon railway station",
+   "Basai dhankot railway station"
+  ],
+  "Hospital": [
+   "Shree Krishna Hospital Gurgaon",
+   "Bhardwaj Hospital",
+   "Sneh Hospital Gurgaon"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "khandsa": {
+  "Hospital": [
+   "Ayushman Hospital And Trauma Centre",
+   "Gautam Hospital",
+   "Yadav Hospital Gurgoan"
+  ]
+ },
+ "ashok vihar phase 3": {
+  "Railway": [
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Chirag Hospital Pvt. Ltd",
+   "Kalyan Hospital Gurgaon",
+   "R K Hospital Gurgaon"
+  ],
+  "School": [
+   "Lieutenant Atul Kataria School"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "new palam vihar phase 2": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon",
+   "Chirag Hospital Pvt. Ltd",
+   "R K Hospital Gurgaon"
+  ],
+  "School": [
+   "Chiranjiv Bharati School"
+  ]
+ },
+ "near khandsa road": {
+  "Hospital": [
+   "Sharma Hospital Gurgaon",
+   "Aarvy Hospital",
+   "Rama Hospital & Nursing Home"
+  ],
+  "School": [
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "ward no 9": {
+  "Hospital": [
+   "Shri Bala G Hospital and Trauma Centre",
+   "Civil Hospital Farrukh Nagar",
+   "Radha Kishan Hospital"
+  ]
+ },
+ "ravi nagar": {
+  "Hospital": [
+   "Navjeevan Hospital and Maternity Centre",
+   "Esic Hospital Gurugram",
+   "Mangalam Hospital and Heart Centre Gurgaon"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ]
+ },
+ "lucknow": {
+  "Airport": [
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Sapphire 83 Mall"
+  ],
+  "Hospital": [
+   "Greenway Hospital"
+  ],
+  "School": [
+   "Pranavananda International School"
+  ]
+ },
+ "surya vihar": {
+  "Railway": [
+   "Basai dhankot railway station",
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Shree Krishna Hospital Gurgaon",
+   "Esic Hospital Gurugram",
+   "Taneja Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ]
+ },
+ "15/2 gali no 3": {
+  "Hospital": [
+   "Sharma Hospital Gurgaon",
+   "Aarvy Hospital",
+   "Rama Hospital & Nursing Home"
+  ],
+  "School": [
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "jyoti park": {
+  "Hospital": [
+   "Taneja Hospital",
+   "Navjeevan Hospital and Maternity Centre",
+   "Satyam Hospital Gurgaon"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School",
+   "Amity Global School",
+   "Delhi Public School Primary Section"
+  ],
+  "College": [
+   "Dronacharya Government College",
+   "Gurugram University"
+  ]
+ },
+ "vishnu garden": {
+  "Railway": [
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Chirag Hospital Pvt. Ltd",
+   "R K Hospital Gurgaon",
+   "Bhardwaj Hospital"
+  ]
+ },
+ "veer nagar": {
+  "Hospital": [
+   "Lal Superspeciality Hospital",
+   "Shri Gobind Hospital",
+   "Tirath Ram Hospitals Pvt Ltd"
+  ]
+ },
+ "bhim nagar": {
+  "Hospital": [
+   "Sparsh Hospital Gurgaon",
+   "Aryan Hospital",
+   "M Goel Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "sector 13": {
+  "Hospital": [
+   "Jeevan Jyoti Hospital Gurgaon",
+   "Children Hospital",
+   "Apollo Cradle Hospital Gurgaon"
+  ],
+  "School": [
+   "Lieutenant Atul Kataria School",
+   "Salvan Public School"
+  ]
+ },
+ "sector 17a": {
+  "Metro": [
+   "Iffco chowk metro station"
+  ],
+  "Hospital": [
+   "Sangwan Hospital Gurgaon",
+   "Thukral Hospital",
+   "Apollo Cradle Hospital Gurgaon"
+  ]
+ },
+ "sector 3a": {
+  "Railway": [
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Sneh Hospital Gurgaon",
+   "Bhardwaj Hospital",
+   "R K Hospital Gurgaon"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School",
+   "Lieutenant Atul Kataria School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "17/1 nai basti": {
+  "Hospital": [
+   "Pasricha Hospital and Maternity Home",
+   "Rama Hospital & Nursing Home",
+   "Shubham Hospital Gurgaon"
+  ],
+  "School": [
+   "Govt Sec School"
+  ]
+ },
+ "house no 32 block a gali no 5 sheetla enclave near global hospital gurgaon": {
+  "Railway": [
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Sarvodya Hospital",
+   "Jain Sant Phool Chand Ji Charitable Hospital",
+   "Sneh Hospital Gurgaon"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School",
+   "Lieutenant Atul Kataria School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "pratap nagar": {
+  "Hospital": [
+   "M.S Hospital",
+   "Triveni Hospital Gurgaon",
+   "Chiranjiv Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "sector 17": {
+  "Metro": [
+   "Iffco chowk metro station",
+   "Mg road metro station",
+   "PVR Metropolitan"
+  ],
+  "Hospital": [
+   "Thukral Hospital",
+   "Sangwan Hospital Gurgaon",
+   "Privat Hospital"
+  ]
+ },
+ "farukhnagar": {
+  "Airport": [
+   "Indira Gandhi Intl Airport"
+  ],
+  "Hospital": [
+   "Shri Bala G Hospital and Trauma Centre",
+   "Radha Kishan Hospital",
+   "Sai Ram Hospital"
+  ],
+  "School": [
+   "Wesley International School"
+  ],
+  "College": [
+   "SGT University"
+  ]
+ },
+ "om nagar": {
+  "Hospital": [
+   "Rajendra Hospital",
+   "Kathuria Hospital",
+   "Parashar Hospital"
+  ]
+ },
+ "ansal's palam vihar": {
+  "Hospital": [
+   "Sharma Hospital Gurgaon",
+   "Aarvy Hospital",
+   "Rama Hospital & Nursing Home"
+  ],
+  "School": [
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "gali no.3": {
+  "Hospital": [
+   "Esic Hospital Gurugram",
+   "Taneja Hospital",
+   "Shree Krishna Hospital Gurgaon"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "prem nagar": {
+  "Hospital": [
+   "Lotus Hospital Gurgaon",
+   "Mamta Hospital Gurgaon",
+   "Saraswati Hospital Gurgaon"
+  ],
+  "School": [
+   "Govt Sec School",
+   "Lieutenant Atul Kataria School",
+   "Salvan Public School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "520/8 jacobpura gurugram gali number 2": {
+  "Hospital": [
+   "Sharma Hospital Gurgaon",
+   "Gupta Hospital Gurgaon",
+   "Verma E.N.T. Hospital"
+  ],
+  "School": [
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "rajiv nagar": {
+  "Hospital": [
+   "Children Hospital",
+   "Jeevan Jyoti Hospital Gurgaon",
+   "Mamta Hospital Gurgaon"
+  ],
+  "School": [
+   "Lieutenant Atul Kataria School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "near daultabaad flyover": {
+  "Railway": [
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Bhardwaj Hospital",
+   "R K Hospital Gurgaon",
+   "Chirag Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "devilal colony": {
+  "Hospital": [
+   "Esic Hospital Gurugram",
+   "Taneja Hospital",
+   "Shree Krishna Hospital Gurgaon"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ]
+ },
+ "house no 394/3/22": {
+  "Hospital": [
+   "Nutan Dental Hospital",
+   "Sunrise Hospital Gurgaon",
+   "Mangalam Hospital and Heart Centre Gurgaon"
+  ]
+ },
+ "near tiokna park": {
+  "Hospital": [
+   "Mangalam Hospital and Heart Centre Gurgaon",
+   "Kathuria Hospital",
+   "Parashar Hospital"
+  ]
+ },
+ "mianwali colony": {
+  "Hospital": [
+   "M Goel Hospital",
+   "Jackson Hospital",
+   "Verma E.N.T. Hospital"
+  ],
+  "School": [
+   "Govt Sec School",
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "baldev nagar": {
+  "Hospital": [
+   "Navjeevan Hospital and Maternity Centre",
+   "Shri Gobind Hospital",
+   "Lal Superspeciality Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ]
+ },
+ "mahalaxmi garden": {
+  "Hospital": [
+   "Sharma Hospital Gurgaon",
+   "Aarvy Hospital",
+   "Rama Hospital & Nursing Home"
+  ],
+  "School": [
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "jacobpura": {
+  "Hospital": [
+   "Sharma Hospital Gurgaon",
+   "Gupta Hospital Gurgaon",
+   "Ahooja Eye and Dental Institute Hospital"
+  ],
+  "School": [
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "rattan garden": {
+  "Hospital": [
+   "Aryan Hospital",
+   "Sparsh Hospital Gurgaon",
+   "Chiranjiv Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "sadar bazar": {
+  "Hospital": [
+   "Sharma Hospital Gurgaon",
+   "Aarvy Hospital",
+   "Ahooja Eye and Dental Institute Hospital"
+  ],
+  "School": [
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "8 biswa": {
+  "Hospital": [
+   "Sparsh Hospital Gurgaon",
+   "Aryan Hospital",
+   "Sarvodya Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "gali no 15": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon",
+   "Apollo Cradle Hospital Gurgaon",
+   "Jeevan Jyoti Hospital Gurgaon"
+  ],
+  "School": [
+   "Swiss Cottage school",
+   "Chiranjiv Bharati School",
+   "Lieutenant Atul Kataria School"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "shakti nagar": {
+  "Hospital": [
+   "Lal Superspeciality Hospital",
+   "Shri Gobind Hospital",
+   "Tirath Ram Hospitals Pvt Ltd"
+  ]
+ },
+ "sector 11": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Gurgaon railway station",
+   "Palam vihar railway station",
+   "Basai dhankot railway station"
+  ],
+  "Hospital": [
+   "Vinayak Hospital Gurgaon",
+   "Nangia Hospital Ent and Maternity",
+   "Parashar Hospital"
+  ],
+  "School": [
+   "Govt Sec School",
+   "Lieutenant Atul Kataria School",
+   "Chiranjiv Bharati School"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY",
+   "GD Goenka University",
+   "Nirankari Baba College"
+  ]
+ },
+ "ashok vihar phase 3 extension block h": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Gurgaon railway station",
+   "Palam vihar railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon",
+   "Chirag Hospital Pvt. Ltd",
+   "R K Hospital Gurgaon"
+  ],
+  "School": [
+   "Lieutenant Atul Kataria School",
+   "Chiranjiv Bharati School"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "67028 jyoti park gurgaon": {
+  "Hospital": [
+   "Esic Hospital Gurugram",
+   "Taneja Hospital",
+   "Navjeevan Hospital and Maternity Centre"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ]
+ },
+ "shivaji nagar": {
+  "Hospital": [
+   "Sharma Hospital Gurgaon",
+   "Ahooja Eye and Dental Institute Hospital",
+   "Rama Hospital & Nursing Home"
+  ],
+  "School": [
+   "Govt Sec School",
+   "CR Model Public School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "sector 37b": {
+  "Railway": [
+   "Basai dhankot railway station"
+  ],
+  "Hospital": [
+   "Shri Balaji Hospital and Trauma Center",
+   "Kamla Hospital Gurgaon",
+   "Yadav Hospital Gurgoan"
+  ]
+ },
+ "manohar nagar": {
+  "Hospital": [
+   "Navjeevan Hospital and Maternity Centre",
+   "Shri Gobind Hospital",
+   "Lal Superspeciality Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "267/7 subhash nagar gurgaon": {
+  "Hospital": [
+   "Aryan Hospital",
+   "Sparsh Hospital Gurgaon",
+   "M.S Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "ravi nager basai road": {
+  "Hospital": [
+   "Sharma Hospital Gurgaon",
+   "Aarvy Hospital",
+   "Rama Hospital & Nursing Home"
+  ],
+  "School": [
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "begampur khatola": {
+  "Hospital": [
+   "Ayushman Hospital And Trauma Centre",
+   "Airforce Hospital",
+   "S.R.S. Hospital and Critical Care Unit"
+  ]
+ },
+ "gandhi nagar": {
+  "Hospital": [
+   "Mangalam Hospital and Heart Centre Gurgaon",
+   "Navjeevan Hospital and Maternity Centre",
+   "Lal Superspeciality Hospital"
+  ]
+ },
+ "rajiv chowk": {
+  "Hospital": [
+   "Pushpanjali Hospital Gurgaon",
+   "Pushpanjali Hospital",
+   "Rajendra Hospital"
+  ],
+  "School": [
+   "CR Model Public School",
+   "Govt Sec School"
+  ]
+ },
+ "devi lal colony gali no 12 gurgaon nr omkar public school": {
+  "Hospital": [
+   "Sharma Hospital Gurgaon",
+   "Aarvy Hospital",
+   "Rama Hospital & Nursing Home"
+  ],
+  "School": [
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "phase 3 extn.": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station",
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon",
+   "Chirag Hospital Pvt. Ltd",
+   "R K Hospital Gurgaon"
+  ],
+  "School": [
+   "Chiranjiv Bharati School",
+   "Lieutenant Atul Kataria School",
+   "Swiss Cottage school"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "om vihar": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon",
+   "Apollo Cradle Hospital Gurgaon",
+   "Jeevan Jyoti Hospital Gurgaon"
+  ],
+  "School": [
+   "Swiss Cottage school",
+   "Chiranjiv Bharati School",
+   "Lieutenant Atul Kataria School"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "house no.183": {
+  "Railway": [
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Chirag Hospital Pvt. Ltd",
+   "Kalyan Hospital Gurgaon",
+   "R K Hospital Gurgaon"
+  ],
+  "School": [
+   "Lieutenant Atul Kataria School"
+  ]
+ },
+ "block b": {
+  "Metro": [
+   "Huda city centre metro station",
+   "Iffco chowk metro station"
+  ],
+  "Hospital": [
+   "Max Hospital",
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Umkal Hospital"
+  ],
+  "School": [
+   "Amity Global School",
+   "Manav Rachna School",
+   "Delhi Public School Primary Section"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "saraswati enclave": {
+  "Railway": [
+   "Basai dhankot railway station"
+  ],
+  "Hospital": [
+   "Kamla Hospital Gurgaon",
+   "Yadav Hospital Gurgoan",
+   "Gautam Hospital"
+  ]
+ },
+ "gali no 1": {
+  "Railway": [
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Chirag Hospital Pvt. Ltd",
+   "R K Hospital Gurgaon",
+   "Bhardwaj Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School",
+   "Lieutenant Atul Kataria School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "near euro international school": {
+  "Railway": [
+   "Basai dhankot railway station"
+  ],
+  "Hospital": [
+   "Shri Multispeciality Hospital",
+   "Kamla Hospital Gurgaon",
+   "Yadav Hospital Gurgoan"
+  ]
+ },
+ "west rajiv nagar": {
+  "Hospital": [
+   "Children Hospital",
+   "Mamta Hospital Gurgaon",
+   "Jackson Hospital"
+  ],
+  "School": [
+   "Lieutenant Atul Kataria School",
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "bhimgarh kheri phase 3": {
+  "Railway": [
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Chirag Hospital Pvt. Ltd",
+   "R K Hospital Gurgaon",
+   "Bhardwaj Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School",
+   "Lieutenant Atul Kataria School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "acharya puri": {
+  "Hospital": [
+   "Jackson Hospital",
+   "M Goel Hospital",
+   "Verma E.N.T. Hospital"
+  ],
+  "School": [
+   "Govt Sec School",
+   "Lieutenant Atul Kataria School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "g1 block": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Gurgaon railway station",
+   "Palam vihar railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon",
+   "Chirag Hospital Pvt. Ltd",
+   "R K Hospital Gurgaon"
+  ],
+  "School": [
+   "Lieutenant Atul Kataria School"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "rbsm colony": {
+  "Hospital": [
+   "Sukhmani Hospital Pvt. Ltd",
+   "Airforce Hospital",
+   "Park Hospital Gurgaon"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "CR Model Public School",
+   "Manav Rachna School"
+  ]
+ },
+ "12 min distance from iffco chowk": {
+  "Hospital": [
+   "Sharma Hospital Gurgaon",
+   "Aarvy Hospital",
+   "Rama Hospital & Nursing Home"
+  ],
+  "School": [
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "house no. 5215": {
+  "Hospital": [
+   "Aryan Hospital",
+   "Sparsh Hospital Gurgaon",
+   "M.S Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "cedar drive": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Sukhmani Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "Amity Global School",
+   "Manav Rachna School"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "ansal plaza": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station",
+   "Bijwasan railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon"
+  ],
+  "School": [
+   "Swiss Cottage school",
+   "Chiranjiv Bharati School"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "a block sushant lok phase 1": {
+  "Metro": [
+   "Mg road metro station",
+   "Iffco chowk metro station",
+   "PVR Metropolitan"
+  ],
+  "Hospital": [
+   "Sidhesh Hospital Gurgaon",
+   "Lord Krishna Hospital",
+   "Privat Hospital"
+  ]
+ },
+ "sushant lok phase 2": {
+  "Metro": [
+   "Mg road metro station",
+   "Iffco chowk metro station",
+   "PVR Metropolitan"
+  ],
+  "Hospital": [
+   "Privat Hospital",
+   "Umkal Hospital",
+   "Sidhesh Hospital Gurgaon"
+  ],
+  "School": [
+   "Amity Global School"
+  ],
+  "College": [
+   "Gurugram University",
+   "Iilm University"
+  ]
+ },
+ "block ansals palam vihar": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station",
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon",
+   "Chirag Hospital Pvt. Ltd",
+   "R K Hospital Gurgaon"
+  ],
+  "School": [
+   "Chiranjiv Bharati School",
+   "Swiss Cottage school",
+   "Lieutenant Atul Kataria School"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "sushant lok 1": {
+  "Metro": [
+   "Huda city centre metro station",
+   "Iffco chowk metro station",
+   "Sector 42-43 metro station"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital",
+   "Arihant Hospital"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "sector 27": {
+  "Metro": [
+   "Dlf phase 1 metro station",
+   "Sector 42-43 metro station",
+   "Sikandarpur rmrg metro station"
+  ],
+  "Hospital": [
+   "Sidhesh Hospital Gurgaon",
+   "Lord Krishna Hospital",
+   "Max Hospital"
+  ]
+ },
+ "corner villa": {
+  "Hospital": [
+   "Anand Hospital Gurgaon",
+   "Kriti Hospital",
+   "Surgicare Hospital Gurgaon"
+  ],
+  "School": [
+   "Amity Global School"
+  ],
+  "College": [
+   "Gurugram University",
+   "Iilm University",
+   "Sushant College of Arts & Architecture"
+  ]
+ },
+ "north east": {
+  "Hospital": [
+   "Anand Hospital Gurgaon",
+   "Kriti Hospital",
+   "Surgicare Hospital Gurgaon"
+  ],
+  "School": [
+   "Amity Global School"
+  ],
+  "College": [
+   "Gurugram University",
+   "Iilm University",
+   "Sushant College of Arts & Architecture"
+  ]
+ },
+ "block-a facing 1000yd belt": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Shivam Hospital Gurgaon",
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Sukhmani Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL",
+   "Manav Rachna School",
+   "Amity Global School"
+  ]
+ },
+ "sector 46": {
+  "Hospital": [
+   "Sukhmani Hospital Pvt. Ltd",
+   "Park Hospital Gurgaon",
+   "Shivam Hospital Gurgaon"
+  ],
+  "School": [
+   "Manav Rachna School",
+   "Amity Global School",
+   "Delhi Public School Primary Section"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "m-block": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital",
+   "Shivam Hospital Gurgaon"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "c 1 block": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station",
+   "Bijwasan railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon"
+  ],
+  "School": [
+   "Swiss Cottage school",
+   "Chiranjiv Bharati School"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "block-a park facing": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Shivam Hospital Gurgaon",
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Sukhmani Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL",
+   "Manav Rachna School",
+   "Amity Global School"
+  ]
+ },
+ "block-a": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Shivam Hospital Gurgaon",
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Sukhmani Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL",
+   "Manav Rachna School",
+   "Amity Global School"
+  ]
+ },
+ "c-block": {
+  "Hospital": [
+   "Anand Hospital Gurgaon",
+   "Kriti Hospital",
+   "Surgicare Hospital Gurgaon"
+  ],
+  "School": [
+   "Amity Global School",
+   "Manav Rachna School",
+   "Delhi Public School Primary Section"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "e-block": {
+  "Metro": [
+   "Sector 54 chowk metro station"
+  ],
+  "Hospital": [
+   "Anand Hospital Gurgaon",
+   "Kriti Hospital",
+   "Surgicare Hospital Gurgaon"
+  ],
+  "School": [
+   "Amity Global School",
+   "Suncity School"
+  ],
+  "College": [
+   "Iilm University",
+   "Gurugram University",
+   "Sushant College of Arts & Architecture"
+  ]
+ },
+ "s-block": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Ekta Hospital",
+   "Sai Dharamraj Hospital"
+  ]
+ },
+ "b-block": {
+  "Metro": [
+   "Huda city centre metro station",
+   "Sector 42-43 metro station"
+  ],
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Ekta Hospital",
+   "Sai Dharamraj Hospital"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "block m brand new floors": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital",
+   "Shivam Hospital Gurgaon"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "mayfield garden": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Sukhmani Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "Amity Global School",
+   "Manav Rachna School"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "sector 42": {
+  "Metro": [
+   "Sector 42-43 metro station",
+   "Sector 53-54 metro station",
+   "Dlf phase 1 metro station"
+  ],
+  "Hospital": [
+   "Paras Hospital Gurgaon",
+   "Arihant Hospital",
+   "Sharma Hospital Gurgaon"
+  ],
+  "School": [
+   "Suncity School",
+   "Govt Sec School"
+  ],
+  "College": [
+   "Iilm University",
+   "Sushant College of Arts & Architecture",
+   "Dronacharya Government College"
+  ]
+ },
+ "b block sushant lok phase 1": {
+  "Metro": [
+   "Iffco chowk metro station",
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Max Hospital",
+   "Umkal Hospital",
+   "Sidhesh Hospital Gurgaon"
+  ]
+ },
+ "sector 26": {
+  "Metro": [
+   "Sikandarpur rmrg metro station",
+   "Sikanderpur metro station",
+   "Sikandarpur metro station"
+  ],
+  "Hospital": [
+   "Uma Sanjeevani Health Centre And Hospital",
+   "Lord Krishna Hospital",
+   "Sidhesh Hospital Gurgaon"
+  ]
+ },
+ "south city": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Ekta Hospital",
+   "Sukhmani Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "Amity Global School",
+   "Manav Rachna School"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "b block": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Arihant Hospital",
+   "Anand Hospital Gurgaon",
+   "Kriti Hospital"
+  ],
+  "School": [
+   "Amity Global School",
+   "School of Inspired Leadership SOIL"
+  ],
+  "College": [
+   "Gurugram University",
+   "Iilm University",
+   "Sushant College of Arts & Architecture"
+  ]
+ },
+ "built up house": {
+  "Metro": [
+   "Iffco chowk metro station",
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Max Hospital",
+   "Umkal Hospital",
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital"
+  ]
+ },
+ "3 bhk with 3 bath independent villa for sale at rosewood city gurgaon haryana": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Ekta Hospital",
+   "Sanjeevani Hospital Gurgaon"
+  ],
+  "School": [
+   "Delhi Public School Primary Section"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "4 bhk villa for sale in rosewood 151 sqyd": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Ekta Hospital",
+   "Sanjeevani Hospital Gurgaon"
+  ],
+  "School": [
+   "Delhi Public School Primary Section"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "block a": {
+  "Metro": [
+   "Mg road metro station",
+   "Iffco chowk metro station",
+   "PVR Metropolitan"
+  ],
+  "Railway": [
+   "Delhi junction railway station"
+  ],
+  "Hospital": [
+   "Privat Hospital",
+   "Umkal Hospital",
+   "Sidhesh Hospital Gurgaon"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "independent house": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station",
+   "Bijwasan railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon"
+  ],
+  "School": [
+   "Swiss Cottage school",
+   "Chiranjiv Bharati School"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "36b spaze itech park": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Sukhmani Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "Amity Global School",
+   "Manav Rachna School"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "j-block": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station",
+   "Bijwasan railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon"
+  ],
+  "School": [
+   "Chiranjiv Bharati School",
+   "Swiss Cottage school"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "block-e": {
+  "Hospital": [
+   "Anand Hospital Gurgaon",
+   "Kriti Hospital",
+   "Surgicare Hospital Gurgaon"
+  ],
+  "School": [
+   "Amity Global School"
+  ],
+  "College": [
+   "Gurugram University",
+   "Iilm University",
+   "Sushant College of Arts & Architecture"
+  ]
+ },
+ "luxury villa": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital",
+   "Arihant Hospital"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "360 yards duplex villa espace nirvana country": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Sanjeevani Hospital Gurgaon",
+   "Ekta Hospital"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "Amity Global School"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "240 yards espace nirvana country villa": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Sanjeevani Hospital Gurgaon",
+   "Ekta Hospital"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "Amity Global School"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "sector 17b": {
+  "Metro": [
+   "Iffco chowk metro station",
+   "Mg road metro station",
+   "PVR Metropolitan"
+  ],
+  "Hospital": [
+   "Thukral Hospital",
+   "Privat Hospital",
+   "Sangwan Hospital Gurgaon"
+  ]
+ },
+ "240 sq yd": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Sukhmani Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "Amity Global School",
+   "Manav Rachna School"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "good location villa on sale": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Sanjeevani Hospital Gurgaon",
+   "Ekta Hospital"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "Amity Global School"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "240 sq.yrd old siplex 3 bhk villa in gated block with guard park facing at sushant lok 3 gurgaon": {
+  "Hospital": [
+   "Anand Hospital Gurgaon",
+   "Kriti Hospital",
+   "Surgicare Hospital Gurgaon"
+  ],
+  "School": [
+   "Amity Global School"
+  ],
+  "College": [
+   "Gurugram University",
+   "Iilm University",
+   "Sushant College of Arts & Architecture"
+  ]
+ },
+ "block k1 new palam vihar phase 1": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station",
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon",
+   "Chirag Hospital Pvt. Ltd",
+   "R K Hospital Gurgaon"
+  ],
+  "School": [
+   "Chiranjiv Bharati School"
+  ]
+ },
+ "pataudi": {
+  "Metro": [
+   "Upcoming Metro station RRTS"
+  ],
+  "Hospital": [
+   "Tilak Hospital",
+   "Joshi Hospital",
+   "Smile Plus Dental Hospital"
+  ],
+  "School": [
+   "Delhi Public School"
+  ]
+ },
+ "phase 1plot no.a29": {
+  "Mall": [
+   "Airia Mall"
+  ],
+  "Hospital": [
+   "Vardaan Hospital"
+  ],
+  "School": [
+   "Acme School"
+  ],
+  "College": [
+   "K.R. Mangalam University"
+  ]
+ },
+ "sector 22b": {
+  "Hospital": [
+   "Thukral Hospital"
+  ],
+  "School": [
+   "Swiss Cottage school"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "kblock": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Gurgaon railway station",
+   "Palam vihar railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon",
+   "Chirag Hospital Pvt. Ltd",
+   "R K Hospital Gurgaon"
+  ],
+  "School": [
+   "Chiranjiv Bharati School"
+  ]
+ },
+ "sector 81a": {
+  "Hospital": [
+   "Prakash Hospital"
+  ]
+ },
+ "farrukh nagar": {
+  "Hospital": [
+   "Shri Bala G Hospital and Trauma Centre",
+   "Radha Kishan Hospital",
+   "Kalawati Hospital and Maternity Center"
+  ]
+ },
+ "vrindavan phase iii jamtha nagpur": {
+  "Metro": [
+   "Sector 54 chowk metro station"
+  ],
+  "Hospital": [
+   "Kriti Hospital",
+   "Anand Hospital Gurgaon",
+   "Pracksht Hospital"
+  ],
+  "School": [
+   "Suncity School"
+  ],
+  "College": [
+   "Iilm University",
+   "Sushant College of Arts & Architecture",
+   "Gurugram University"
+  ]
+ },
+ "sector 35": {
+  "Airport": [
+   "Indira Gandhi Intl Airport",
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "Airia Mall"
+  ],
+  "Hospital": [
+   "Vardaan Hospital & Trauma Centre",
+   "S.R.S. Hospital and Critical Care Unit",
+   "Ayushman Hospital And Trauma Centre"
+  ],
+  "School": [
+   "GD Goenka Signature School",
+   "GD Goenka High School"
+  ],
+  "College": [
+   "K. R. Mangalam University",
+   "K.R. Mangalam University"
+  ]
+ },
+ "ram vihar": {
+  "Railway": [
+   "Gurgaon railway station",
+   "Basai dhankot railway station"
+  ],
+  "Hospital": [
+   "Shree Krishna Hospital Gurgaon",
+   "Esic Hospital Gurugram",
+   "Bhardwaj Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ]
+ },
+ "park drive": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Sukhmani Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "Amity Global School",
+   "Manav Rachna School"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "heera nagar": {
+  "Hospital": [
+   "Rajendra Hospital",
+   "Kathuria Hospital",
+   "Parashar Hospital"
+  ]
+ },
+ "vijay vihar": {
+  "Hospital": [
+   "Shivam Hospital Gurgaon",
+   "Ahmed Hospital Multi Speciality",
+   "Kalyani Hospital Gurgaon"
+  ],
+  "School": [
+   "Salvan Public School"
+  ]
+ },
+ "huda sector": {
+  "Metro": [
+   "Sector 54 chowk metro station"
+  ],
+  "Hospital": [
+   "Arunodaya Deseret Eye Hospital",
+   "Pracksht Hospital",
+   "Kriti Hospital"
+  ],
+  "School": [
+   "Suncity School"
+  ],
+  "College": [
+   "Sushant College of Arts & Architecture",
+   "Iilm University"
+  ]
+ },
+ "block c": {
+  "Metro": [
+   "Huda city centre metro station",
+   "Sector 42-43 metro station"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital",
+   "Arihant Hospital"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "badshahpur": {
+  "Hospital": [
+   "Sona Devi Memorial Hospital and Trauma Centre",
+   "Sanjeevani Hospital Gurgaon",
+   "Gobind Hospital"
+  ]
+ },
+ "nihali colony": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station",
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon",
+   "Chirag Hospital Pvt. Ltd",
+   "R K Hospital Gurgaon"
+  ],
+  "School": [
+   "Chiranjiv Bharati School",
+   "Swiss Cottage school"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "huda colony": {
+  "Railway": [
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Shree Krishna Hospital Gurgaon",
+   "Esic Hospital Gurugram",
+   "Jain Sant Phool Chand Ji Charitable Hospital"
+  ],
+  "School": [
+   "St. Michaels Sr. Sec. School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "near back gate in front of good earth mall": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Sukhmani Hospital Pvt. Ltd",
+   "Airforce Hospital"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "Manav Rachna School",
+   "Amity Global School"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "shiv colony": {
+  "Hospital": [
+   "Gobind Hospital",
+   "Kamal Hospital and Maternity Centre",
+   "Sai Dharamraj Hospital"
+  ]
+ },
+ "sector 24": {
+  "Metro": [
+   "Guru dronacharya metro station",
+   "Dlf phase 2 metro station",
+   "Sikandarpur rmrg metro station"
+  ],
+  "Hospital": [
+   "St Stephen's Hospital Health Care Facility",
+   "Anahat Hospital",
+   "Shri Ram Memorial Hospital"
+  ]
+ },
+ "huda": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon"
+  ],
+  "School": [
+   "Swiss Cottage school",
+   "Chiranjiv Bharati School"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "pataudi road": {
+  "Railway": [
+   "Basai dhankot railway station"
+  ],
+  "Hospital": [
+   "Shri Balaji Hospital and Trauma Center",
+   "Kamla Hospital Gurgaon",
+   "Shri Multispeciality Hospital"
+  ]
+ },
+ "250 north facing": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station",
+   "Gurgaon railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon",
+   "Chirag Hospital Pvt. Ltd",
+   "R K Hospital Gurgaon"
+  ],
+  "School": [
+   "Chiranjiv Bharati School",
+   "Swiss Cottage school",
+   "Lieutenant Atul Kataria School"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "150 mtr. from delhi mumbai express way": {
+  "Railway": [
+   "Delhi cantonment railway station",
+   "Nasirpur railway station",
+   "Brar square railway station"
+  ],
+  "Hospital": [
+   "Bhagat Hospital",
+   "Jasrotia Hospital",
+   "Bhagat Chandra Hospital"
+  ],
+  "School": [
+   "Doctor APJ Abdul Kalam Senior Secondary School"
+  ],
+  "College": [
+   "Central Sanskrit University"
+  ]
+ },
+ "raj nagar": {
+  "Hospital": [
+   "Nutan Dental Hospital",
+   "Rajendra Hospital",
+   "Sunrise Hospital Gurgaon"
+  ]
+ },
+ "golf course road": {
+  "Metro": [
+   "Sector 42-43 metro station",
+   "Sector 53-54 metro station",
+   "Dlf phase 1 metro station"
+  ],
+  "Hospital": [
+   "Paras Hospital Gurgaon",
+   "Arihant Hospital"
+  ]
+ },
+ "defence colony": {
+  "Metro": [
+   "Iffco chowk metro station"
+  ],
+  "Hospital": [
+   "Sangwan Hospital Gurgaon",
+   "Thukral Hospital",
+   "Apollo Cradle Hospital Gurgaon"
+  ]
+ },
+ "sector 10": {
+  "Hospital": [
+   "Mangalam Hospital and Heart Centre Gurgaon",
+   "Navjeevan Hospital and Maternity Centre",
+   "Shri Multispeciality Hospital"
+  ]
+ },
+ "south city 2": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Sukhmani Hospital Pvt. Ltd",
+   "Ekta Hospital"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "Amity Global School",
+   "Manav Rachna School"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "b block sushant lok 1": {
+  "Metro": [
+   "Iffco chowk metro station",
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Max Hospital",
+   "Umkal Hospital",
+   "Sidhesh Hospital Gurgaon"
+  ]
+ },
+ "park facing gated power backup": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Shivam Hospital Gurgaon",
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Sukhmani Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL",
+   "Manav Rachna School",
+   "Amity Global School"
+  ]
+ },
+ "m block": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital",
+   "Shivam Hospital Gurgaon"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "k block": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital",
+   "Shivam Hospital Gurgaon"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "p block": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital",
+   "Shivam Hospital Gurgaon"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "southern peripheral road": {
+  "Hospital": [
+   "S.R.S. Hospital and Critical Care Unit"
+  ]
+ },
+ "a block gated locality": {
+  "Metro": [
+   "Mg road metro station",
+   "Iffco chowk metro station",
+   "PVR Metropolitan"
+  ],
+  "Hospital": [
+   "Sidhesh Hospital Gurgaon",
+   "Lord Krishna Hospital",
+   "Privat Hospital"
+  ]
+ },
+ "corner plot": {
+  "Hospital": [
+   "Anand Hospital Gurgaon",
+   "Kriti Hospital",
+   "Surgicare Hospital Gurgaon"
+  ],
+  "School": [
+   "Amity Global School"
+  ],
+  "College": [
+   "Gurugram University",
+   "Iilm University",
+   "Sushant College of Arts & Architecture"
+  ]
+ },
+ "golf course extn. road": {
+  "Railway": [
+   "Gurgaon Railway Station"
+  ],
+  "Hospital": [
+   "Samvit Hospital",
+   "Sukhmani Hospital Pvt. Ltd",
+   "Airforce Hospital"
+  ],
+  "School": [
+   "KLAY Preschool and DayCare",
+   "Delhi Public School Primary Section",
+   "CR Model Public School"
+  ],
+  "Leisure": [
+   "HUDA Mini Golf Course",
+   "Tau Devi Lal Stadium"
+  ]
+ },
+ "sector 88": {
+  "Railway": [
+   "Garhi harsaru junction railway station"
+  ],
+  "Airport": [
+   "Indira Gandhi International Airport"
+  ],
+  "Mall": [
+   "The Esplanade Mall"
+  ],
+  "Hospital": [
+   "Halson Hospital Gurugram",
+   "Shri Balaji Hospital and Trauma Center"
+  ],
+  "School": [
+   "R.D. Public School"
+  ]
+ },
+ "sai kunj block e": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station",
+   "Bijwasan railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon"
+  ],
+  "School": [
+   "Chiranjiv Bharati School",
+   "Swiss Cottage school"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "golf course extn road facing": {
+  "Hospital": [
+   "Anand Hospital Gurgaon",
+   "Kriti Hospital",
+   "Surgicare Hospital Gurgaon"
+  ],
+  "School": [
+   "Amity Global School"
+  ],
+  "College": [
+   "Gurugram University",
+   "Iilm University",
+   "Sushant College of Arts & Architecture"
+  ]
+ },
+ "24 meter road": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Shivam Hospital Gurgaon",
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Sukhmani Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL",
+   "Manav Rachna School",
+   "Amity Global School"
+  ]
+ },
+ "block g": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital",
+   "Shivam Hospital Gurgaon"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "block -b sushant lok-1": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital",
+   "Arihant Hospital"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "sector 72a": {
+  "Hospital": [
+   "Sukhmani Hospital Pvt. Ltd",
+   "Park Hospital Gurgaon",
+   "Airforce Hospital"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "CR Model Public School",
+   "Manav Rachna School"
+  ]
+ },
+ "subhash chowk": {
+  "Hospital": [
+   "Sukhmani Hospital Pvt. Ltd",
+   "Park Hospital Gurgaon",
+   "Airforce Hospital"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "CR Model Public School",
+   "Manav Rachna School"
+  ]
+ },
+ "near huda metro station": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital",
+   "Shivam Hospital Gurgaon"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "main road (opp spaze it park)": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Ekta Hospital",
+   "Sai Dharamraj Hospital"
+  ]
+ },
+ "phase 1": {
+  "Mall": [
+   "Airia Mall"
+  ],
+  "Hospital": [
+   "Vardaan Hospital"
+  ],
+  "School": [
+   "GD Goenka High School"
+  ],
+  "College": [
+   "K.R. Mangalam University"
+  ]
+ },
+ "gated society at g block": {
+  "Hospital": [
+   "Anand Hospital Gurgaon",
+   "Kriti Hospital",
+   "Surgicare Hospital Gurgaon"
+  ],
+  "School": [
+   "Amity Global School"
+  ],
+  "College": [
+   "Gurugram University",
+   "Iilm University",
+   "Sushant College of Arts & Architecture"
+  ]
+ },
+ "a block": {
+  "Hospital": [
+   "Anand Hospital Gurgaon",
+   "Kriti Hospital",
+   "Surgicare Hospital Gurgaon"
+  ],
+  "School": [
+   "Amity Global School",
+   "Delhi Public School Primary Section",
+   "Manav Rachna School"
+  ],
+  "College": [
+   "Gurugram University",
+   "Iilm University",
+   "Sushant College of Arts & Architecture"
+  ]
+ },
+ "palm wood": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Sukhmani Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "Amity Global School",
+   "Manav Rachna School"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "block n": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital",
+   "Shivam Hospital Gurgaon"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "plot no": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital",
+   "Shivam Hospital Gurgaon"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "badashapur": {
+  "Railway": [
+   "Gurgaon Railway Station"
+  ],
+  "Hospital": [
+   "Samvit Hospital"
+  ],
+  "School": [
+   "KLAY Preschool and DayCare"
+  ],
+  "Leisure": [
+   "HUDA Mini Golf Course",
+   "Tau Devi Lal Stadium"
+  ]
+ },
+ "200 yards corner": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Sukhmani Hospital Pvt. Ltd",
+   "Airforce Hospital"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "Manav Rachna School",
+   "Amity Global School"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "36b spaze i tech park shona road": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Sukhmani Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "Amity Global School",
+   "Manav Rachna School"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "36b b1 spaze i tech park shona road": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Sukhmani Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "Amity Global School",
+   "Manav Rachna School"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "h-block": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital",
+   "Shivam Hospital Gurgaon"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "j-blcok": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station",
+   "Bijwasan railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon"
+  ],
+  "School": [
+   "Chiranjiv Bharati School",
+   "Swiss Cottage school"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "experion westerlies": {
+  "Hospital": [
+   "Sharma Hospital Gurgaon",
+   "Aarvy Hospital",
+   "Rama Hospital & Nursing Home"
+  ],
+  "School": [
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "block t new palam vihar phase 2": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon",
+   "Chirag Hospital Pvt. Ltd",
+   "R K Hospital Gurgaon"
+  ],
+  "School": [
+   "Chiranjiv Bharati School"
+  ]
+ },
+ "g block": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital",
+   "Shivam Hospital Gurgaon"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "prime location": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Sukhmani Hospital Pvt. Ltd",
+   "Airforce Hospital"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "Manav Rachna School",
+   "Amity Global School"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "nirvana": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Sukhmani Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "Amity Global School",
+   "Manav Rachna School"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "behrampur": {
+  "Hospital": [
+   "Ekta Hospital",
+   "Park Hospital Gurgaon",
+   "Airforce Hospital"
+  ]
+ },
+ "east facing": {
+  "Metro": [
+   "Mg road metro station",
+   "Iffco chowk metro station",
+   "PVR Metropolitan"
+  ],
+  "Hospital": [
+   "Privat Hospital",
+   "Umkal Hospital",
+   "Sidhesh Hospital Gurgaon"
+  ]
+ },
+ "plot size 240 sq.yd south facing plot in south city 2 gurgaon": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Sukhmani Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "Amity Global School",
+   "Manav Rachna School"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "plot no -2": {
+  "Hospital": [
+   "Chauhan Hospital",
+   "Rajeev Hospital",
+   "Joshi Hospital"
+  ]
+ },
+ "near market": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital",
+   "Shivam Hospital Gurgaon"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "block": {
+  "Metro": [
+   "Chawri bazaar metro station",
+   "Chandni chowk metro station",
+   "Lal quila metro station"
+  ],
+  "Railway": [
+   "Delhi junction railway station"
+  ],
+  "Hospital": [
+   "Jain Bird Hospital",
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "block b1 sushant lok phase 3": {
+  "Hospital": [
+   "Anand Hospital Gurgaon",
+   "Kriti Hospital",
+   "Surgicare Hospital Gurgaon"
+  ],
+  "School": [
+   "Amity Global School",
+   "Manav Rachna School",
+   "Delhi Public School Primary Section"
+  ],
+  "College": [
+   "Gurugram University",
+   "Iilm University"
+  ]
+ },
+ "plot no.....": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital",
+   "Shivam Hospital Gurgaon"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "civil lines": {
+  "Hospital": [
+   "Aarvy Hospital",
+   "Pushpanjali Hospital",
+   "Pushpanjali Hospital Gurgaon"
+  ],
+  "School": [
+   "Govt Sec School"
+  ]
+ },
+ "block m": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital",
+   "Shivam Hospital Gurgaon"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "block o": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital",
+   "Shivam Hospital Gurgaon"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "subhash chwok": {
+  "Hospital": [
+   "Sukhmani Hospital Pvt. Ltd",
+   "Park Hospital Gurgaon",
+   "Airforce Hospital"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "CR Model Public School",
+   "Manav Rachna School"
+  ]
+ },
+ "nkv plots": {
+  "Railway": [
+   "Gurgaon Railway Station"
+  ],
+  "Hospital": [
+   "Samvit Hospital"
+  ],
+  "School": [
+   "KLAY Preschool and DayCare"
+  ],
+  "Leisure": [
+   "HUDA Mini Golf Course",
+   "Tau Devi Lal Stadium"
+  ]
+ },
+ "naurangpur": {
+  "Hospital": [
+   "Prakash Hospital"
+  ]
+ },
+ "sector 34": {
+  "Hospital": [
+   "Ayushman Hospital And Trauma Centre",
+   "Airforce Hospital",
+   "Sunrise Hospital Gurgaon"
+  ]
+ },
+ "g00xxx12": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station",
+   "Bijwasan railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon"
+  ],
+  "School": [
+   "Chiranjiv Bharati School",
+   "Swiss Cottage school"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "jxxxxx1": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station",
+   "Bijwasan railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon"
+  ],
+  "School": [
+   "Chiranjiv Bharati School",
+   "Swiss Cottage school"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "sec-54 suncity": {
+  "Hospital": [
+   "Sharma Hospital Gurgaon",
+   "Aarvy Hospital",
+   "Rama Hospital & Nursing Home"
+  ],
+  "School": [
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ },
+ "noble enclave": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Hospital": [
+   "Thukral Hospital",
+   "Privat Hospital",
+   "Apollo Cradle Hospital Gurgaon"
+  ],
+  "School": [
+   "Swiss Cottage school"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "block j south city 1": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Shivam Hospital Gurgaon",
+   "Max Hospital"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "south of gurgoan": {
+  "Airport": [
+   "IGI Airport"
+  ],
+  "School": [
+   "GD Goenka World School"
+  ]
+ },
+ "jharsa village": {
+  "Hospital": [
+   "Sukhmani Hospital Pvt. Ltd",
+   "Shivam Hospital Gurgaon",
+   "Pushpanjali Hospital Gurgaon"
+  ],
+  "School": [
+   "CR Model Public School",
+   "Manav Rachna School",
+   "Delhi Public School Primary Section"
+  ]
+ },
+ "dhumaspur": {
+  "Hospital": [
+   "Kamal Hospital and Maternity Centre",
+   "Gobind Hospital"
+  ]
+ },
+ "267sqyd": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Sukhmani Hospital Pvt. Ltd"
+  ],
+  "School": [
+   "Delhi Public School Primary Section",
+   "Amity Global School",
+   "Manav Rachna School"
+  ],
+  "College": [
+   "Gurugram University"
+  ]
+ },
+ "vyapar kendra 001": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital",
+   "Arihant Hospital"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "susant lok1": {
+  "Metro": [
+   "Huda city centre metro station"
+  ],
+  "Hospital": [
+   "Fortis Memorial Research Institute Fortis Vivekanand Hospital",
+   "Max Hospital",
+   "Arihant Hospital"
+  ],
+  "School": [
+   "School of Inspired Leadership SOIL"
+  ]
+ },
+ "plot no d 2015": {
+  "Metro": [
+   "Metro Hospital and Heart Institute Gurgaon"
+  ],
+  "Railway": [
+   "Palam vihar railway station",
+   "Bijwasan railway station"
+  ],
+  "Hospital": [
+   "Kalyan Hospital Gurgaon"
+  ],
+  "School": [
+   "Chiranjiv Bharati School",
+   "Swiss Cottage school"
+  ],
+  "College": [
+   "THE NORTHCAP UNIVERSITY"
+  ]
+ },
+ "fazilpur jharsa": {
+  "Hospital": [
+   "Park Hospital Gurgaon",
+   "Ekta Hospital",
+   "Sai Dharamraj Hospital"
+  ],
+  "School": [
+   "Delhi Public School Primary Section"
+  ]
+ },
+ "block f": {
+  "Metro": [
+   "Mg road metro station",
+   "Iffco chowk metro station",
+   "PVR Metropolitan"
+  ],
+  "Hospital": [
+   "Privat Hospital",
+   "Umkal Hospital",
+   "Sidhesh Hospital Gurgaon"
+  ]
+ },
+ "mohammadpur village": {
+  "Hospital": [
+   "Sharma Hospital Gurgaon",
+   "Aarvy Hospital",
+   "Rama Hospital & Nursing Home"
+  ],
+  "School": [
+   "Govt Sec School"
+  ],
+  "College": [
+   "Dronacharya Government College"
+  ]
+ }
+}

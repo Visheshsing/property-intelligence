@@ -36,6 +36,17 @@ stages:
       - reports/data_quality.json:
           cache: false
 
+  landmarks:
+    cmd: python src/data/landmarks_stage.py
+    deps:
+      - src/data/landmarks_stage.py
+      - src/landmarks.py
+      - data/raw
+      - data/cleaned
+    outs:
+      - reports/landmarks.json:
+          cache: false
+
   features:
     cmd: python src/features/featureeng.py
     deps:

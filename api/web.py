@@ -40,6 +40,10 @@ def _records(df: pd.DataFrame) -> list[dict]:
     return json.loads(df.to_json(orient="records"))  # NaN becomes null
 
 
+def _places(sector: str) -> dict:
+    return read_report("landmarks.json").get(sector, {})
+
+
 def _lac(x) -> float | None:
     return None if x is None or pd.isna(x) else round(float(cr_to_lac(x)), 1)
 
@@ -95,7 +99,8 @@ def area(sector: str, listings: pd.DataFrame = Depends(get_listings)):
         raise HTTPException(status_code=404, detail="We have no listings in that area.")
     return {"sector": sector, "median_price_lac": _lac(here["price_cr"].median()),
             "median_per_sqft": round(float(here["price_per_sqft"].median())), "listings": len(here),
-            "by_type": {t: int(n) for t, n in here["property_type"].value_counts().items()}}
+            "by_type": {t: int(n) for t, n in here["property_type"].value_counts().items()},
+            "landmarks": _places(sector)}
 
 
 class EstimateRequest(PredictRequest):
@@ -121,7 +126,7 @@ def estimate_price(req: EstimateRequest, listings: pd.DataFrame = Depends(get_li
     return {
         "price_lac": _lac(est.price_cr), "low_lac": _lac(est.low_cr), "high_lac": _lac(est.high_cr),
         "coverage": metrics["conformal"]["coverage"], "budget_message": budget_message(budget, est.price_cr),
-        "warnings": warnings,
+        "warnings": warnings, "landmarks": _places(req.sector),
         "drivers": [{"label": d["label"], "effect_lac": _lac(d["effect_cr"]), "direction": d["direction"]} for d in est.drivers],
         "nearby": [{"sector": r.sector, "price_lac": _lac(r.price_cr), "diff_pct": round(float(r.diff_pct), 1), "listings": int(r.listings)}
                    for r in nearby.itertuples()],
