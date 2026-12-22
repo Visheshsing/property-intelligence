@@ -129,12 +129,7 @@ cython_debug/
 *.sqlite3
 
 # DVC files & folders
-*.dvc
-*.dvc.lock
-*.dvc.tmp
-.dvc/
 .dvc_cache/
-.dvc/config.local
 
 # Ignore full models directory
 /models/
@@ -151,3 +146,8 @@ cython_debug/
 mlruns/
 .pytest_cache/
 mlflow.db
+
+# DVC: keep dvc.yaml/dvc.lock/.dvc/config tracked; ignore only local state
+.dvc/config.local
+.dvc/tmp/
+.dvc/cache/

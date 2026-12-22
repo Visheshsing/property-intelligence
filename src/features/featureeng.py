@@ -5,8 +5,8 @@ from pathlib import Path
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-from src.features.schema import FEATURES, TARGET, add_engineered  # noqa: E402
-from src.paths import INTERIM_DIR, PROCESSED_DIR, make_logger  # noqa: E402
+from src.features.schema import FEATURES, TARGET, add_engineered
+from src.paths import INTERIM_DIR, PROCESSED_DIR, make_logger
 
 logger = make_logger("featureeng", "featureeng.log")
 

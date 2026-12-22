@@ -5,11 +5,11 @@ import plotly.graph_objects as go
 import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from common import (listing_fair_prices, load_listings, load_metrics, load_model, sector_options,  # noqa: E402
-                    setup)
-from src.predict import AGES, FACINGS, FURNISH_LEVELS, budget_message, estimate  # noqa: E402
-from src.recommend import recommend  # noqa: E402
-from streamlit_app.ui import GOOD, PRIMARY, BAD, deal_badge, empty_state, friendly_error, hero, takeaway  # noqa: E402
+from common import listing_fair_prices, load_listings, load_metrics, load_model, sector_options, setup
+
+from src.predict import AGES, FACINGS, FURNISH_LEVELS, budget_message, estimate
+from src.recommend import recommend
+from streamlit_app.ui import BAD, GOOD, deal_badge, empty_state, friendly_error, hero, takeaway
 
 setup("Price estimate", "🔮")
 hero("Price estimate", "Tell us about the property. Everything below updates as you change it.")

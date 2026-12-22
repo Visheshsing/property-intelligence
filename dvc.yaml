@@ -1,58 +1,86 @@
 stages:
-  dataingetion:
+  ingest:
     cmd: python src/data/dataingetion.py
     deps:
-    - src/data/dataingetion.py
-    - data/external
+      - src/data/dataingetion.py
+      - src/paths.py
+      - data/external
+    params:
+      - data.sources
     outs:
-    - data/raw
+      - data/raw
 
-  datacleaning:
+  clean:
     cmd: python src/data/datacleaning.py
     deps:
-    - data/raw
-    - src/data/datacleaning.py
+      - src/data/datacleaning.py
+      - src/data/contract.py
+      - src/data/projects.py
+      - src/config.py
+      - data/raw
+      - data/external
+    params:
+      - data
+      - split
     outs:
-    - data/cleaned
-    - data/interim
+      - data/cleaned
+      - data/interim
 
-  featureeng:
+  quality:
+    cmd: python src/data/quality_stage.py
+    deps:
+      - src/data/quality_stage.py
+      - src/quality
+      - data/cleaned
+    outs:
+      - reports/data_quality.json
+
+  features:
     cmd: python src/features/featureeng.py
     deps:
-    - data/interim
-    - src/features/featureeng.py
-    - src/features/schema.py
+      - src/features
+      - data/interim
     outs:
-    - data/processed
+      - data/processed
 
-  model_building:
+  train:
     cmd: python src/models/train.py
     deps:
-    - data/processed
-    - src/models/train.py
-    - src/features/schema.py
+      - src/models/train.py
+      - src/models/builders.py
+      - src/models/tracking.py
+      - src/features/schema.py
+      - data/processed/train.csv
     params:
-    - models
+      - models
+      - tuning
     outs:
-    - models/
+      - models/ridge.joblib
+      - models/lightgbm.joblib
+      - models/xgboost.joblib
+      - models/catboost.joblib
+      - models/best_params.json
 
-  evaluation:
+  evaluate:
     cmd: python src/models/evaluation.py
     deps:
-    - data/processed
-    - data/interim
-    - models/
-    - src/models/evaluation.py
+      - src/models/evaluation.py
+      - src/models/conformal.py
+      - src/models/builders.py
+      - src/analytics.py
+      - data/processed
+      - data/interim
+      - models/ridge.joblib
+      - models/lightgbm.joblib
+      - models/xgboost.joblib
+      - models/catboost.joblib
+      - models/best_params.json
     params:
-    - evaluation
+      - models
+      - conformal
     outs:
-    - run_information.json
+      - models/best_model.joblib
+      - reports/model_card.json
     metrics:
-    - metrics.json:
-        cache: false
-
-  model_register:
-    cmd: python src/models/resister_model.py
-    deps:
-    - run_information.json
-    - src/models/resister_model.py
+      - metrics.json:
+          cache: false

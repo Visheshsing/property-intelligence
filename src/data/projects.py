@@ -15,7 +15,7 @@ def parse_price_range_cr(text) -> tuple[float, float]:
     nan = (np.nan, np.nan)
     if not isinstance(text, str):
         return nan
-    found = re.findall(r"([\d.,]+)\s*(cr|crore|lac|lakh|l)?\b", text.replace("₹", " "), re.I)
+    found = re.findall(r"([\d.,]+)\s*(cr|crore|lac|lakh|l)?\b", text.replace("₹", " "), re.IGNORECASE)
     found = [(n.replace(",", ""), (u or "").lower()) for n, u in found if re.search(r"\d", n)]
     if not found:
         return nan
@@ -33,8 +33,8 @@ def _parse_area_range(text) -> tuple[float, float]:
     nums = [float(x.replace(",", "")) for x in re.findall(r"[\d,]*\.?\d+", text)]
     if not nums:
         return nan
-    factor = SQM_TO_SQFT if re.search(r"sq\.?\s*m", text, re.I) and not re.search(r"sq\.?\s*(ft|yd)", text, re.I) else 1.0
-    if re.search(r"sq\.?\s*yd", text, re.I):
+    factor = SQM_TO_SQFT if re.search(r"sq\.?\s*m", text, re.IGNORECASE) and not re.search(r"sq\.?\s*(ft|yd)", text, re.IGNORECASE) else 1.0
+    if re.search(r"sq\.?\s*yd", text, re.IGNORECASE):
         factor = 9.0
     nums = [n * factor for n in nums[:2]]
     return (min(nums), max(nums))
@@ -52,7 +52,7 @@ def load_projects(path) -> pd.DataFrame:
         if not isinstance(details, dict):
             continue
         for key, info in details.items():
-            m = re.match(r"\s*(\d+)\s*BHK", str(key), re.I)
+            m = re.match(r"\s*(\d+)\s*BHK", str(key), re.IGNORECASE)
             if not m or not isinstance(info, dict):
                 continue
             lo, hi = parse_price_range_cr(info.get("price-range"))

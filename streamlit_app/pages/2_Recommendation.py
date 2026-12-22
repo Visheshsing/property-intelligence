@@ -4,9 +4,10 @@ from pathlib import Path
 import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from common import (listing_fair_prices, load_listings, load_model, load_projects, sector_options, setup)  # noqa: E402
-from src.recommend import new_launches, recommend  # noqa: E402
-from streamlit_app.ui import deal_badge, empty_state, hero, takeaway  # noqa: E402
+from common import listing_fair_prices, load_listings, load_model, load_projects, sector_options, setup
+
+from src.recommend import new_launches, recommend
+from streamlit_app.ui import deal_badge, empty_state, hero, takeaway
 
 setup("Find listings", "💡")
 hero("Find listings that fit you", "Real listings ranked by how well they match your budget and needs, with a label for good deals.")

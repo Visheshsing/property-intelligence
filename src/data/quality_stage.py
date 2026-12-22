@@ -6,8 +6,8 @@ from pathlib import Path
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-from src.paths import CLEANED_DIR, REPORTS_DIR, make_logger  # noqa: E402
-from src.quality.report import build_report  # noqa: E402
+from src.paths import CLEANED_DIR, REPORTS_DIR, make_logger
+from src.quality.report import build_report
 
 logger = make_logger("quality", "quality.log")
 

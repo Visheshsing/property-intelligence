@@ -14,8 +14,8 @@ REPO = Path(__file__).resolve().parent.parent
 if str(REPO) not in sys.path:
     sys.path.insert(0, str(REPO))
 
-from src.predict import fair_prices  # noqa: E402
-from streamlit_app.ui import friendly_error, inject_css  # noqa: E402
+from src.predict import fair_prices
+from streamlit_app.ui import friendly_error, inject_css
 
 HINT = "Run the pipeline first: `make pipeline` (or `dvc repro`), then reload this page."
 

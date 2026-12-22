@@ -1,4 +1,5 @@
 import pandas as pd
+
 from src.analytics import filter_listings, sector_table, summarize
 
 
@@ -49,13 +50,14 @@ def test_value_sectors_are_cheapest_and_need_enough_listings():
 
 
 def test_sector_takeaway_mentions_top_area_and_premium():
-    from src.analytics import sector_takeaway, sector_table
+    from src.analytics import sector_table, sector_takeaway
     text = sector_takeaway(sector_table(_market(), min_listings=10), _market())
     assert "sector 1" in text and "%" in text
 
 
 def test_takeaways_are_empty_not_errors_on_tiny_data():
     import pandas as pd
+
     from src.analytics import age_takeaway, bhk_takeaway, sector_takeaway, type_takeaway
     empty = pd.DataFrame(columns=["sector", "price_per_sqft", "price_cr", "bedrooms", "property_type", "age"])
     assert sector_takeaway(empty, empty) == "" and bhk_takeaway(empty) == "" and age_takeaway(empty) == ""

@@ -42,6 +42,11 @@ include = ["src*", "api*"]
 line-length = 120
 extend-exclude = ["venv", "mlruns"]
 
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+ignore = ["B008", "E501", "B905"]  # B008: FastAPI uses Depends() by design; long lines and zip strictness are style only
+per-file-ignores = { "streamlit_app/**" = ["E402"], "tests/**" = ["E402"] }
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 filterwarnings = ["ignore::DeprecationWarning"]

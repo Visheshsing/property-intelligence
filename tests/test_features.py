@@ -1,8 +1,16 @@
 import numpy as np
 import pandas as pd
 
-from src.features.schema import (CATEGORICAL, FEATURES, LEAKY, NUMERIC, add_engineered, build_linear_preprocessor,
-                                 catboost_columns, make_X_and_y)
+from src.features.schema import (
+    CATEGORICAL,
+    FEATURES,
+    LEAKY,
+    NUMERIC,
+    add_engineered,
+    build_linear_preprocessor,
+    catboost_columns,
+    make_X_and_y,
+)
 
 
 def _df(sectors):

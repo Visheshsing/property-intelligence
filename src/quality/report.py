@@ -47,7 +47,7 @@ def build_report(df: pd.DataFrame) -> dict:
     price = df["price_cr"]
     numeric = [c for c in ("price_cr", "area_sqft", "bedrooms") if c in df]
     return {
-        "rows": int(len(df)),
+        "rows": len(df),
         "missing": missing_report(df).to_dict("records"),
         "outliers_price_cr": {"iqr": int(iqr_outliers(price).sum()), "zscore": int(zscore_outliers(price).sum()),
                               "isolation": int(isolation_outliers(df, numeric).sum())},

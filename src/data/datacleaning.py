@@ -9,9 +9,9 @@ import pandas as pd
 from sklearn.model_selection import train_test_split
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-from src.config import load_config  # noqa: E402
-from src.data.contract import validate_cleaned  # noqa: E402
-from src.paths import CLEANED_DIR, EXTERNAL_DIR, INTERIM_DIR, RAW_DIR, make_logger  # noqa: E402
+from src.config import load_config
+from src.data.contract import validate_cleaned
+from src.paths import CLEANED_DIR, EXTERNAL_DIR, INTERIM_DIR, RAW_DIR, make_logger
 
 logger = make_logger("cleaning", "cleaning.log")
 
@@ -34,7 +34,7 @@ def parse_price_cr(value) -> float:
     """'45 Lac' -> 0.45, '5.25 Crore' -> 5.25, 'Price on Request'/NaN -> NaN."""
     if not isinstance(value, str):
         return np.nan
-    m = re.match(r"\s*([\d.,]+)\s*(crore|cr|lac|lakh|l)\b", value, re.I)
+    m = re.match(r"\s*([\d.,]+)\s*(crore|cr|lac|lakh|l)\b", value, re.IGNORECASE)
     if not m:
         return np.nan
     number, unit = _num(m.group(1)), m.group(2).lower()
@@ -51,7 +51,7 @@ def parse_area_sqft(value) -> tuple[float, str]:
     if not isinstance(value, str):
         return np.nan, "unknown"
     for kind, label in _AREA_LABELS:
-        m = re.search(label + r"[^()]*?\(\s*([\d.,]+)\s*sq\.?\s*m", value, re.I)
+        m = re.search(label + r"[^()]*?\(\s*([\d.,]+)\s*sq\.?\s*m", value, re.IGNORECASE)
         if m:
             return _num(m.group(1)) * SQM_TO_SQFT, kind
     return np.nan, "unknown"
@@ -61,7 +61,7 @@ def parse_plot_area_sqft(value) -> float:
     """'(209 sq.m.) Plot Area' -> 2249.7 sq.ft.; a range '(100-200 sq.m.)' uses its mean."""
     if not isinstance(value, str):
         return np.nan
-    m = re.search(r"\(\s*([\d.,]+)(?:\s*-\s*([\d.,]+))?\s*sq\.?\s*m", value, re.I)
+    m = re.search(r"\(\s*([\d.,]+)(?:\s*-\s*([\d.,]+))?\s*sq\.?\s*m", value, re.IGNORECASE)
     if not m:
         return np.nan
     lo = _num(m.group(1))

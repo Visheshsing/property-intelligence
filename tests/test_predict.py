@@ -3,8 +3,15 @@ import pandas as pd
 import pytest
 
 from src.features.schema import FEATURES
-from src.predict import (Estimate, apply_filters, budget_message, build_input_row, estimate, slider_bounds,
-                         unusual_combination)
+from src.predict import (
+    Estimate,
+    apply_filters,
+    budget_message,
+    build_input_row,
+    estimate,
+    slider_bounds,
+    unusual_combination,
+)
 from tests.helpers import METRICS, tiny_model
 
 

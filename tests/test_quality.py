@@ -1,8 +1,14 @@
 import numpy as np
 import pandas as pd
 
-from src.quality.report import (build_report, group_difference, iqr_outliers, isolation_outliers, missing_report,
-                                zscore_outliers)
+from src.quality.report import (
+    build_report,
+    group_difference,
+    iqr_outliers,
+    isolation_outliers,
+    missing_report,
+    zscore_outliers,
+)
 
 
 def test_iqr_flags_the_extreme_value():

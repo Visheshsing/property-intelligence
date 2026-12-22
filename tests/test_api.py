@@ -42,7 +42,7 @@ def test_flat_without_bhk_is_422(client):
 
 def test_missing_artifacts_gives_503_with_instruction():
     app.dependency_overrides.clear()
-    import api.main as main
+    from api import main
     original = main.MODEL_PATH
     main.MODEL_PATH = main.MODEL_PATH.with_name("does_not_exist.joblib")
     try:

@@ -5,10 +5,21 @@ import plotly.express as px
 import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from common import load_listings, setup  # noqa: E402
-from src.analytics import (BHK_OPTIONS, BUDGET_BANDS, age_takeaway, bhk_takeaway, filter_listings, sector_table,  # noqa: E402
-                           sector_takeaway, summarize, type_takeaway, value_sectors)
-from streamlit_app.ui import hero, takeaway  # noqa: E402
+from common import load_listings, setup
+
+from src.analytics import (
+    BHK_OPTIONS,
+    BUDGET_BANDS,
+    age_takeaway,
+    bhk_takeaway,
+    filter_listings,
+    sector_table,
+    sector_takeaway,
+    summarize,
+    type_takeaway,
+    value_sectors,
+)
+from streamlit_app.ui import hero, takeaway
 
 setup("Market insights", "📊")
 hero("Market insights", "See where properties are cheap or expensive and what moves the price. Click the filters to narrow things down.")

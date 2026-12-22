@@ -7,7 +7,7 @@ import pandas as pd
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-from src.paths import EXTERNAL_DIR, RAW_DIR, ROOT, make_logger  # noqa: E402
+from src.paths import EXTERNAL_DIR, RAW_DIR, ROOT, make_logger
 
 logger = make_logger("ingestion", "ingestion.log")
 
