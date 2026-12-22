@@ -1,5 +1,7 @@
 # Property Intelligence
 
+_By Vishesh Singh._
+
 Estimate what a flat or independent house should cost, then see real listings that fit your budget.
 Built on 99acres listings (flats + independent houses). The data currently supplied is for Gurgaon (~3,650 usable rows after cleaning); the code is city-neutral: add another city's files to `data/external/`, list them under `data.sources` in `params.yaml`, and rerun the pipeline.
 
