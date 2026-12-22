@@ -8,9 +8,6 @@ pipeline:
 	$(PY) -m dvc repro
 
 app:
-	$(PY) -m streamlit run streamlit_app/app.py
-
-api:
 	$(PY) -m uvicorn api.main:app --reload
 
 mlflow-ui:
@@ -22,4 +19,4 @@ test:
 lint:
 	$(PY) -m ruff check .
 
-.PHONY: install pipeline app api mlflow-ui test lint
+.PHONY: install pipeline app mlflow-ui test lint

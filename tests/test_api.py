@@ -42,7 +42,7 @@ def test_flat_without_bhk_is_422(client):
 
 def test_missing_artifacts_gives_503_with_instruction():
     app.dependency_overrides.clear()
-    from api import main
+    from api import deps as main
     original = main.MODEL_PATH
     main.MODEL_PATH = main.MODEL_PATH.with_name("does_not_exist.joblib")
     try:
@@ -60,3 +60,25 @@ def test_recommend_returns_listings(client):
     app.dependency_overrides[get_listings] = lambda: listings
     r = client.post("/recommend", json={"city": "x", "property_type": "flat", "bhk": 3, "budget_cr": 2.0, "top_n": 2})
     assert r.status_code == 200 and len(r.json()["listings"]) == 2
+
+
+def test_site_is_served(client):
+    r = client.get("/")
+    assert r.status_code == 200 and "PropIQ" in r.text and "app.js" in r.text
+
+
+def test_estimate_endpoint_returns_lac_nearby_and_recommendations(client, monkeypatch):
+    import pandas as pd
+
+    from api import web
+
+    listings = pd.DataFrame({"city": ["x"] * 4, "sector": ["sector 5", "sector 6", "sector 6", "sector 6"], "property_type": ["flat"] * 4,
+                             "bedrooms": [3.0] * 4, "area_sqft": [1500.0] * 4, "price_cr": [1.5, 2.0, 2.2, 1.0], "price_per_sqft": [1.0] * 4,
+                             "link": ["https://e.x/1"] * 4, "age": ["1-5 yrs"] * 4})
+    monkeypatch.setattr(web, "_fair", lambda model, df: df["price_cr"])
+    app.dependency_overrides[get_listings] = lambda: listings
+    r = client.post("/api/estimate", json={**BODY, "sector": "sector 6", "budget_lac": 200})
+    assert r.status_code == 200
+    out = r.json()
+    assert out["low_lac"] < out["price_lac"] < out["high_lac"]
+    assert out["recommendations"] and "art" in out["recommendations"][0]

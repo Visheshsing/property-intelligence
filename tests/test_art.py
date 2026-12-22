@@ -1,4 +1,4 @@
-from streamlit_app.art import hero_art, property_art
+from src.art import hero_art, property_art
 
 
 def test_art_is_valid_looking_svg_and_deterministic():

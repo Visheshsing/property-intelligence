@@ -6,7 +6,7 @@ _Built by Vishesh Singh._
 
 Estimate what a flat, independent house or plot should cost, understand **why**, and see real listings that fit your budget.
 An end-to-end, reproducible ML project: data cleaning and validation, tuned models, calibrated price ranges, SHAP
-explanations, a local prediction API and a Streamlit app.
+explanations, a local prediction API and a plain HTML/CSS/JS website.
 
 ## What you can do in the app
 The home page has a drawn banner and a catalog of featured listings; the pages sit in a horizontal bar at the top.
@@ -38,8 +38,7 @@ The budget never feeds the price model; it only filters and ranks listings.
 python -m venv venv
 venv\Scripts\python -m pip install -e ".[dev]"
 venv\Scripts\python -m dvc repro            # or: make pipeline   (ingest -> clean -> quality -> features -> train -> evaluate)
-venv\Scripts\python -m streamlit run streamlit_app/app.py    # make app
-venv\Scripts\python -m uvicorn api.main:app --reload          # make api  (docs at /docs)
+venv\Scripts\python -m uvicorn api.main:app    # make app, then open http://localhost:8000
 venv\Scripts\python -m mlflow ui --backend-store-uri sqlite:///mlflow.db   # make mlflow-ui
 venv\Scripts\python -m pytest -q            # make test
 ```
@@ -68,8 +67,8 @@ estimates. Plots and 5 Cr+ houses are the hardest to estimate (see the accuracy 
 
 ## Layout
 `src/data` cleaning, validation, projects · `src/features` schema · `src/models` builders, tuning, evaluation, conformal ·
-`src/explain.py` SHAP · `src/predict.py`, `src/recommend.py`, `src/analytics.py` app logic · `streamlit_app/` UI ·
-`api/` FastAPI · `tests/` · `dvc.yaml`, `params.yaml` pipeline.
+`src/explain.py` SHAP · `src/predict.py`, `src/recommend.py`, `src/analytics.py` app logic · `web/` website (HTML, CSS, JS) ·
+`api/` FastAPI server and JSON API · `tests/` · `dvc.yaml`, `params.yaml` pipeline.
 
 ## License
 MIT, © 2026 Vishesh Singh.
