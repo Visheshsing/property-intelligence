@@ -2,7 +2,7 @@
 import numpy as np
 import pandas as pd
 
-from src.features.schema import FEATURES
+from src.features.schema import FEATURES, add_engineered
 
 FURNISH_LEVELS = {"Unfurnished": 0, "Semi-furnished": 4, "Fully furnished": 10}  # ~ median / 75th pct of items listed
 AGES = ["0-1 yrs", "1-5 yrs", "5-10 yrs", "10+ yrs", "under construction", "unknown"]
@@ -12,7 +12,7 @@ FACINGS = ["unknown", "north", "south", "east", "west", "north-east", "north-wes
 def build_input_row(*, city: str, sector: str, property_type: str, bhk: int, area_sqft: float, bathrooms: int | None = None,
                     balconies: int = 1, floor: int | None = None, total_floors: int | None = None,
                     furnishing: str = "Unfurnished", age: str = "1-5 yrs", facing: str = "unknown",
-                    servant_room: bool = False) -> pd.DataFrame:
+                    servant_room: bool = False, society: str | None = None) -> pd.DataFrame:
     """One row with exactly the model's feature columns, in training order."""
     if property_type not in ("flat", "house"):
         raise ValueError(f"property_type must be 'flat' or 'house', got {property_type!r}")
@@ -24,11 +24,11 @@ def build_input_row(*, city: str, sector: str, property_type: str, bhk: int, are
         "floor": np.nan if floor is None else float(floor),
         "total_floors": np.nan if total_floors is None else float(total_floors),
         "furnish_items": float(FURNISH_LEVELS[furnishing]), "feature_count": np.nan,
-        "has_servant_room": int(servant_room), "has_study_room": 0, "has_pooja_room": 0, "has_store_room": 0,
-        "city": city.lower(), "property_type": property_type, "sector": sector.lower(),
+        "open_sides": np.nan, "has_servant_room": int(servant_room), "has_study_room": 0, "has_pooja_room": 0, "has_store_room": 0,
+        "city": city.lower(), "society": np.nan if not society else society.lower(), "property_type": property_type, "sector": sector.lower(),
         "area_kind": "super" if property_type == "flat" else "built", "age": age, "facing": facing,
     }
-    return pd.DataFrame([row])[FEATURES]
+    return add_engineered(pd.DataFrame([row]))[FEATURES]
 
 
 def estimate_with_range(model, row: pd.DataFrame, metrics: dict) -> tuple[float, float, float]:
