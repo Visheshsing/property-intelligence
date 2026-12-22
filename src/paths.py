@@ -10,6 +10,7 @@ CLEANED_DIR = ROOT / "data" / "cleaned"
 INTERIM_DIR = ROOT / "data" / "interim"
 PROCESSED_DIR = ROOT / "data" / "processed"
 MODELS_DIR = ROOT / "models"
+REPORTS_DIR = ROOT / "reports"
 
 
 def make_logger(name: str, log_file: str) -> logging.Logger:
