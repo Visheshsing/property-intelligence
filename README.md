@@ -67,6 +67,28 @@ test score is not inflated; SHAP values are grouped into friendly factors.
 Asking prices, not sale prices. Only the cities in the training data. Areas with few listings (the app warns) give rougher
 estimates. Plots and 5 Cr+ houses are the hardest to estimate (see the accuracy page).
 
+## Future recommendations
+Ideas for taking the project further, roughly in order of payoff. None of these are built yet.
+
+**Better data and accuracy**
+- Add coordinates, the builder or project, and the exact floor. They are the biggest limit on accuracy today, and they would also allow true distances to metro and railway stations and a map view.
+- Cover more cities by adding listing files under `data.sources` in `params.yaml`.
+- Make the price range adaptive: narrower for common properties (a 3 BHK in a busy sector) and wider for rare ones, instead of the same percentage for every property.
+- Extract distances from listing descriptions ("2 km from metro"). The wording is messy, so it needs careful checking first.
+
+**Product**
+- A compare view for 2–3 listings side by side (price, fair price, size, landmarks).
+- Shareable estimates: put the inputs in the page address so a result can be bookmarked or sent.
+- Sorting and filters on the listings pages, such as by deal, price or size.
+- A phone-sized layout check and keyboard and screen-reader accessibility.
+- Browser tests (for example Playwright) covering the search bar and the estimate flow.
+
+**MLOps**
+- Data drift and quality checks that compare new listings with the training data, as a pipeline stage.
+- Register the winning model in the local MLflow registry and have the API load it by name and version.
+- API hardening: request logging, a rate limit and a version endpoint, plus a CI status badge.
+- A short architecture write-up with a pipeline diagram.
+
 ## Layout
 `src/data` cleaning, validation, projects · `src/features` schema · `src/models` builders, tuning, evaluation, conformal ·
 `src/explain.py` SHAP · `src/predict.py`, `src/recommend.py`, `src/analytics.py` app logic · `web/` website (HTML, CSS, JS) ·
