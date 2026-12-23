@@ -8,6 +8,8 @@ Estimate what a flat, independent house or plot should cost, understand **why**,
 An end-to-end, reproducible ML project: data cleaning and validation, tuned models, calibrated price ranges, SHAP
 explanations, a local prediction API and a plain HTML/CSS/JS website.
 
+![PropIQ home page](docs/screenshots/home.png)
+
 ## What you can do in the app
 The home page has a drawn banner and a catalog of featured listings; the pages sit in a horizontal bar at the top.
 
