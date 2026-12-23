@@ -100,14 +100,19 @@ def new_launches(projects: pd.DataFrame, budget_cr: float, bhk: int, sector: str
     return df.sort_values(["rank", "closeness"]).head(top_n).drop(columns=["rank", "closeness"]).reset_index(drop=True)
 
 
+MAX_PLAUSIBLE_DISCOUNT = 0.35  # a listing more than 35% below fair price is far more likely a data error than a bargain
+
+
 def featured_listings(listings: pd.DataFrame, fair_price: pd.Series, n: int = 6) -> pd.DataFrame:
-    """Showcase picks for the home page: the biggest discounts to fair price, taking one of each property type first."""
+    """Showcase picks for the home page: the biggest plausible discounts to fair price (not absurd ones, which are usually data errors), taking one of each
+    property type first."""
     if listings.empty:
         return listings.assign(fair_price_cr=pd.Series(dtype=float), discount=pd.Series(dtype=float))
     df = listings.copy()
     df["fair_price_cr"] = fair_price.reindex(df.index)
     df = df[df["link"].notna() & (df["fair_price_cr"] > 0)]
     df["discount"] = (df["fair_price_cr"] - df["price_cr"]) / df["fair_price_cr"]
+    df = df[df["discount"] <= MAX_PLAUSIBLE_DISCOUNT]
     ranked = {t: g.sort_values("discount", ascending=False) for t, g in df.groupby("property_type")}
     picks, depth = [], 0
     while len(picks) < n and any(depth < len(g) for g in ranked.values()):

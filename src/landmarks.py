@@ -63,6 +63,28 @@ def listing_landmarks(raw: pd.DataFrame, per_kind: int = 2) -> dict[str, dict[st
     return out
 
 
+def area_profile(raw: pd.DataFrame, cleaned: pd.DataFrame, shrink: float = 5.0) -> dict:
+    """What listings in each area say is nearby, as numbers a model can use: the share of an area's listings naming a metro,
+    railway, airport, mall, hospital, school, college or leisure place, plus the average number of places named.
+    Areas with few listings are pulled toward the all-area average (`shrink` = how many listings' worth of pull).
+    Built from listing text only, never prices. Returns {"global": {...}, "sectors": {sector: {...}}}."""
+    sector_of = cleaned.drop_duplicates("property_id").set_index("property_id")["sector"]
+    rows = []
+    for pid, text in zip(raw["property_id"], raw["nearbyLocations"]):
+        sector = sector_of.get(pid)
+        if sector is None:
+            continue
+        places = parse_places(text)
+        kinds = {categorize(p) for p in places}
+        rows.append({"sector": sector, **{f"area_{k.lower()}": float(k in kinds) for k in CATEGORIES}, "area_total": float(len(places))})
+    df = pd.DataFrame(rows)
+    glob = df.drop(columns="sector").mean()
+    sums, counts = df.groupby("sector").sum(), df.groupby("sector").size()
+    smoothed = sums.add(glob * shrink, axis=1).div(counts + shrink, axis=0)
+    return {"global": {k: float(v) for k, v in glob.items()},
+            "sectors": {s: {k: float(v) for k, v in row.items()} for s, row in smoothed.iterrows()}}
+
+
 def build_landmarks(raw: pd.DataFrame, cleaned: pd.DataFrame, per_kind: int = 3) -> dict[str, dict[str, list[str]]]:
     """{sector: {kind: [most-mentioned places]}} for every sector with at least one landmark."""
     sector_of = cleaned.drop_duplicates("property_id").set_index("property_id")["sector"]

@@ -7,7 +7,7 @@ import pandas as pd
 import shap
 from catboost import Pool
 
-from src.features.schema import CATEGORICAL, FEATURES
+from src.features.schema import AREA_FEATURES, CATEGORICAL, FEATURES
 
 FRIENDLY_LABELS = {
     "area_sqft": "Size of the property", "log_area": "Size of the property", "room_density": "Size of the property",
@@ -18,6 +18,7 @@ FRIENDLY_LABELS = {
     "has_store_room": "Extra rooms", "city": "City", "property_type": "Type of property", "sector": "Location",
     "society": "Society / project", "area_kind": "How the area is measured", "age": "Age of the property",
     "facing": "Facing direction",
+    **{f: "Nearby landmarks" for f in AREA_FEATURES},
 }
 
 

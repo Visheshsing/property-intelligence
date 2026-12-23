@@ -26,14 +26,14 @@ The budget never feeds the price model; it only filters and ranks listings.
 ## Results (held-out test split, `metrics.json`)
 | | Typical % error | Average error (₹ Lac) |
 |---|---|---|
-| **XGBoost (best by cross-validation)** | **11.9%** | **66** |
+| **XGBoost (best by cross-validation)** | **11.2%** | **59** |
 | Simple baseline (area's median ₹/sq ft × size) | 11.7% | 74 |
 
-- The "likely range" covers **80.8%** of unseen listings (target 80%): split-conformal prediction, calibrated on its own split.
-- Models compared (CV error / test error, ₹ Lac): Ridge 99 / 98, LightGBM 69 / 66, **XGBoost 67 / 66**, CatBoost 77 / 71. Prices are shown in Lac below 1 Cr and in Cr from 1 Cr up (100 Lac = 1 Cr).
+- The "likely range" covers **80.3%** of unseen listings (target 80%): split-conformal prediction, calibrated on its own split.
+- Models compared (CV error / test error, ₹ Lac): Ridge 95 / 93, LightGBM 62 / 61, **XGBoost 62 / 59**, CatBoost 64 / 62. Prices are shown in Lac below 1 Cr and in Cr from 1 Cr up (100 Lac = 1 Cr).
 - Honest reading: for a _typical_ listing the model is about as close as a strong area-average baseline. It is better on
-  unusual and expensive properties (11% lower average error), and it adds a reliable range and the reasons behind each
-  estimate. Listing prices are **asking prices**, which limits how accurate any model can be on this data.
+  unusual and expensive properties (20% lower average error), and it adds a reliable range and the reasons behind each
+  estimate. Landmark information (which metro, railway, mall and similar places listings in an area name as nearby) is a model input and cut the average error by about 10%. Listing prices are **asking prices**, which limits how accurate any model can be on this data.
 
 ## Quick start (Windows PowerShell shown; use `venv/bin` on Linux/macOS)
 ```powershell

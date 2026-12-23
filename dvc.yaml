@@ -53,12 +53,15 @@ stages:
           cache: false
       - reports/listing_landmarks.json:
           cache: false
+      - reports/area_profile.json:
+          cache: false
 
   features:
     cmd: python src/features/featureeng.py
     deps:
       - src/features
       - data/interim
+      - reports/area_profile.json
     outs:
       - data/processed
 

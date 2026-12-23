@@ -77,13 +77,21 @@ def test_new_launches_empty_when_nothing_fits_and_safe_on_empty_input():
 def test_featured_listings_mix_types_and_prefer_biggest_discounts():
     from src.recommend import featured_listings
     df = pd.DataFrame({"property_type": ["flat"] * 4 + ["house"] * 2 + ["plot"] * 2,
-                       "price_cr": [1.0, 1.5, 2.0, 2.5, 3.0, 4.0, 2.0, 5.0], "link": [f"u{i}" for i in range(8)]})
+                       "price_cr": [1.4, 1.5, 2.0, 2.5, 3.0, 4.0, 2.0, 5.0], "link": [f"u{i}" for i in range(8)]})
     fair = pd.Series([2.0, 1.6, 2.1, 2.5, 3.3, 4.0, 2.1, 5.0], index=df.index)
     out = featured_listings(df, fair, n=3)
     assert set(out["property_type"]) == {"flat", "house", "plot"}  # one of each first
-    assert out[out["property_type"] == "flat"].iloc[0]["price_cr"] == 1.0  # flat with the biggest discount
+    assert out[out["property_type"] == "flat"].iloc[0]["price_cr"] == 1.4  # flat with the biggest discount
 
 
 def test_featured_listings_safe_on_empty_and_small_input():
     from src.recommend import featured_listings
     assert featured_listings(pd.DataFrame(columns=["property_type", "price_cr", "link"]), pd.Series(dtype=float)).empty
+
+
+def test_featured_listings_skip_discounts_too_big_to_be_real():
+    from src.recommend import featured_listings
+    df = pd.DataFrame({"property_type": ["flat", "flat", "flat"], "price_cr": [0.1, 1.4, 1.9], "link": ["a", "b", "c"]})
+    fair = pd.Series([2.45, 2.0, 2.0], index=df.index)  # first is 96% below fair: almost certainly a data error
+    out = featured_listings(df, fair, n=3)
+    assert "a" not in set(out["link"]) and out.iloc[0]["link"] == "b"
