@@ -173,9 +173,11 @@ function renderEstimate(r, b) {
       <div class="note">${esc(r.budget_message)}</div>${r.warnings.map(w => `<div class="note warn">${esc(w)}</div>`).join("")}</div>
     <div class="card"><b>What drives this estimate</b>${bars(r.drivers, d => d.label, d => d.effect_lac, d => `${d.effect_lac > 0 ? "+" : "−"}${money(Math.abs(d.effect_lac))}`, d => d.direction === "up" ? "pos" : "neg")}
       ${top ? `<div class="note">${esc(top.label)} is the biggest factor here: it ${top.direction === "up" ? "adds about" : "takes off about"} ${lac(Math.abs(top.effect_lac))} compared with a typical property.</div>` : ""}</div></div>
-    <h2>3. Nearby landmarks <small>(metro, railway, airport and more)</small></h2>${places(r.landmarks, b.sector)}
-    <h2>4. Nearby areas <small>(same property, same size)</small></h2>${near}
-    <h2>5. Recommended for you <small>(same filters)</small></h2>
+    <h2>3. Listings in ${title(b.sector)} <small>(${r.area_listing_count} in this area${r.area_listing_count > r.area_listings.length ? `, closest in size shown` : ""})</small></h2>
+    <div class="grid g3">${r.area_listings.map(listingCard).join("") || empty("We have no listings of this type in this area.")}</div>
+    <h2>4. Nearby landmarks <small>(metro, railway, airport and more)</small></h2>${places(r.landmarks, b.sector)}
+    <h2>5. Nearby areas <small>(same property, same size)</small></h2>${near}
+    <h2>6. Recommended for you <small>(same filters)</small></h2>
     ${r.nothing_in_budget ? `<div class="note warn">Nothing fits this budget right now. These are the closest matches, shown above your budget.</div>` : ""}
     <div class="grid g3">${r.recommendations.map(listingCard).join("") || empty("No listings found for these filters.")}</div>
     <p class="sub">🟢 Good deal = asking price at least 10% below the model's fair price. 🔴 Above market = more than 10% above it.</p>`;

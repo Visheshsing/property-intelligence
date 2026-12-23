@@ -123,10 +123,15 @@ def estimate_price(req: EstimateRequest, listings: pd.DataFrame = Depends(get_li
     n_area = int((listings["sector"] == req.sector).sum())
     warnings = list(est.warnings)
     if n_area < 10:
-        warnings.append(f"We only have {n_area} listings in this area, so treat the estimate as a rough guide.")
+        warnings.append(f"We only have {n_area} listing{'s' if n_area != 1 else ''} in this area, so treat the estimate as a rough guide. They are shown below.")
     nearby = nearby_estimates(model, listings, inputs, est.price_cr)
     pool = listings[(listings["property_type"] == req.property_type) & (listings["city"] == req.city)]
-    recs = recommend(pool, budget, req.bhk or 3, req.area_sqft, req.sector, top_n=6, fair_price=_fair(model, listings))
+    fair = _fair(model, listings)
+    here = pool[pool["sector"] == req.sector]
+    here = here.assign(fair_price_cr=fair.reindex(here.index))
+    here = here.assign(deal_label=[deal_label(a, f) for a, f in zip(here["price_cr"], here["fair_price_cr"])])
+    here = here.iloc[(here["area_sqft"] - req.area_sqft).abs().argsort()].head(6)  # closest in size first
+    recs = recommend(pool, budget, req.bhk or 3, req.area_sqft, req.sector, top_n=6, fair_price=fair)
     return {
         "price_lac": _lac(est.price_cr), "low_lac": _lac(est.low_cr), "high_lac": _lac(est.high_cr),
         "core_low_lac": _lac(est.core_low_cr), "core_high_lac": _lac(est.core_high_cr),
@@ -136,6 +141,7 @@ def estimate_price(req: EstimateRequest, listings: pd.DataFrame = Depends(get_li
         "drivers": [{"label": d["label"], "effect_lac": _lac(d["effect_cr"]), "direction": d["direction"]} for d in est.drivers],
         "nearby": [{"sector": r.sector, "price_lac": _lac(r.price_cr), "diff_pct": round(float(r.diff_pct), 1), "listings": int(r.listings)}
                    for r in nearby.itertuples()],
+        "area_listings": _listing_cards(here), "area_listing_count": n_area,
         "recommendations": _listing_cards(recs), "nothing_in_budget": bool(len(recs) and not recs["within_budget"].any()),
     }
 

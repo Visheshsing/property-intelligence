@@ -82,6 +82,9 @@ def test_estimate_endpoint_returns_lac_nearby_and_recommendations(client, monkey
     out = r.json()
     assert out["low_lac"] < out["price_lac"] < out["high_lac"]
     assert out["recommendations"] and "art" in out["recommendations"][0]
+    assert out["area_listing_count"] == 3 and len(out["area_listings"]) == 3
+    assert {c["sector"] for c in out["area_listings"]} == {"sector 6"}
+    assert any("shown below" in w for w in out["warnings"])
 
 
 def test_predict_returns_a_tighter_core_range_inside_the_wide_one(client):
